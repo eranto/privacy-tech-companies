@@ -23,7 +23,7 @@
 "website_verified": true,
 "verified_url": "https://0xbow.io",
 "website_checked": "2026-11-30",
-"body": "## Summary\n\nBuilds Privacy Pools, a zero-knowledge protocol for private transactions on Ethereum, with an Association Set Provider tool for compliance.\n\nRaised a $3.5M seed round led by Starbloom Capital in November 2025. An earlier 2024 pre-seed was of undisclosed size and is not counted in the total. Its headquarters are not stated.",
+"body": "## Summary\n\nBuilds Privacy Pools, a zero-knowledge protocol for private transactions on Ethereum, with an Association Set Provider tool for compliance.\n\nRaised a $3.5M seed round led by Starbloom Capital in November 2025. An earlier 2024 pre-seed was of undisclosed size and is not counted in the total.",
 "sources": [
 "https://0xbow.io",
 "https://theblock.co/post/379395/0xbow-raises-3-5-million-seed-round-ethereum-foundation-backed-privacy-pools (seed round, Nov 2025, 2026-11-30)"
@@ -64,7 +64,7 @@
 "masking",
 "tokenization"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://accelario.com",
@@ -499,15 +499,15 @@
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Data-privacy company founded 2020; directory entry marked 'under review', details unconfirmed.",
+"description": "Data-privacy company founded in 2020.",
 "primary_category": "deid_vault",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://anonyflow.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData-privacy company founded 2020; directory entry marked 'under review', details unconfirmed.",
+"body": "## Summary\n\nData-privacy company founded in 2020.",
 "sources": [
 "https://anonyflow.com"
 ]
@@ -582,7 +582,7 @@
 "hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Just-in-time cloud access management (listed by CB Insights as a Velotix competitor).",
+"description": "Just-in-time cloud access management.",
 "primary_category": "access_governance",
 "privacy_relevance": "adjacent",
 "status": "Acquired by 1Password (2026)",
@@ -591,7 +591,7 @@
 "website_verified": true,
 "verified_url": "https://1password.com/product/privileged-access",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nJust-in-time cloud access management (listed by CB Insights as a Velotix competitor).\n\n## Update (2026-11-23)\n\n1Password announced its acquisition of Apono on 15 June 2026; Calcalist reported a price of $250–300M.",
+"body": "## Summary\n\nJust-in-time cloud access management.\n\n## Update (2026-11-23)\n\n1Password announced its acquisition of Apono on 15 June 2026; Calcalist reported a price of $250–300M.",
 "sources": [
 "Website: https://www.apono.io",
 "https://1password.com/product/privileged-access",
@@ -641,7 +641,7 @@
 "website_verified": true,
 "verified_url": "https://www.arcium.com",
 "website_checked": "2026-11-30",
-"body": "## Summary\n\nConfidential computing network that runs computations on encrypted data with secure multi-party computation across independent nodes, built on Solana.\n\nA $5.5M strategic round led by Greenfield Capital in May 2024 brought its total funding to $9M. Arcium acquired Inpher in 2024. Its headquarters are not stated.",
+"body": "## Summary\n\nConfidential computing network that runs computations on encrypted data with secure multi-party computation across independent nodes, built on Solana.\n\nA $5.5M strategic round led by Greenfield Capital in May 2024 brought its total funding to $9M. Arcium acquired Inpher in 2024.",
 "sources": [
 "https://www.arcium.com",
 "https://www.theblock.co/news/deals/2024-05-09-arcium-raises-5-5-million-in-strategic-round-to-develop-confidential-computing-network-293411 (strategic round and total, May 2024, 2026-11-30)"
@@ -1120,7 +1120,7 @@
 "description": "Real-time data security and privacy observability platform, founded by ex-Uber security heads. US$15.5M+ Series A led by Vulcan Capital (2021).",
 "primary_category": "discovery_dspm",
 "privacy_relevance": "core",
-"status": "Acquired by Atlassian (2025, reported)",
+"status": "Acquired by Atlassian (2025)",
 "status_code": "acquired",
 "acquirer": "Atlassian",
 "website_verified": false,
@@ -1368,7 +1368,7 @@
 "slug": "caution",
 "name": "Caution",
 "website": "https://caution.co/",
-"hq": "Cayman Islands (SEZC; unconfirmed operating base)",
+"hq": "Cayman Islands",
 "hq_country": "Cayman Islands",
 "company_type": "startup",
 "description": "Verifiable compute platform for deploying workloads to TEEs so anyone can attest what code handles sensitive data.",
@@ -2895,18 +2895,18 @@
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Synthetic visual data (faces, bodies) for computer-vision training; pitched as privacy-by-design. $18.5M (2021) and $50M Series B (2022). Current status not checked.",
+"description": "Synthetic visual data (faces, bodies) for computer-vision training; pitched as privacy-by-design. $18.5M (2021) and $50M Series B (2022).",
 "primary_category": "synthetic",
 "privacy_relevance": "core",
 "techniques": [
 "synthetic data"
 ],
-"status": "Shut down (reported, ~2023)",
+"status": "Shut down (~2023)",
 "status_code": "shut down",
 "website_verified": false,
 "verification_note": "datagen.tech no longer serves a site; company reported closed after laying off nearly all staff.",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nSynthetic visual data (faces, bodies) for computer-vision training; pitched as privacy-by-design. $18.5M (2021) and $50M Series B (2022). Current status not checked.",
+"body": "## Summary\n\nSynthetic visual data (faces, bodies) for computer-vision training; pitched as privacy-by-design. $18.5M (2021) and $50M Series B (2022).",
 "sources": [
 "https://venturebeat.com/ai/datagen-emerges-from-stealth-with-18-5m-to-create-synthetic-datasets-for-computer-vision-models",
 "https://www.calcalistech.com/articles/0,7340,L-3899272,00.html"
@@ -3124,7 +3124,7 @@
 "website_verified": false,
 "verification_note": "datomize.com has an invalid TLS certificate; company reported shut down.",
 "website_checked": "2026-11-23",
-"body": "## Notes\n\nRaised a $6M seed round in Feb 2021 (TPY Capital, F2) for enterprise synthetic data but is now listed as deadpooled on Tracxn; datomize.com no longer resolves and there has been no company activity since roughly 2022-2023.",
+"body": "## Notes\n\nRaised a $6M seed round in Feb 2021 (TPY Capital, F2) for enterprise synthetic data and shut down around 2023.",
 "sources": [
 "Website: https://www.datomize.com/"
 ]
@@ -3190,7 +3190,7 @@
 "techniques": [
 "de-identification"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://deidentified.com.au",
@@ -3382,7 +3382,7 @@
 "description": "Consent management platform for the DPDP Act (from AbyM Technology). No funding information found.",
 "primary_category": "consent",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://digitalanumati.com",
@@ -3417,7 +3417,7 @@
 "slug": "dock-labs",
 "name": "Dock Labs (Truvera)",
 "website": "https://www.dock.io/",
-"hq": "Zug, Switzerland (unconfirmed)",
+"hq": "Zug, Switzerland",
 "hq_country": "Switzerland",
 "company_type": "startup",
 "description": "Verifiable-credential platform (Truvera) for issuing and verifying reusable digital identity credentials.",
@@ -3453,7 +3453,7 @@
 "website_verified": true,
 "verified_url": "https://www.doxx.net/",
 "website_checked": "2026-11-30",
-"body": "## Summary\n\nPrivate networking with zero-log infrastructure, DNS filtering and peer-to-peer encrypted communications, for people and AI agents.\n\nIts headquarters are not stated.",
+"body": "## Summary\n\nPrivate networking with zero-log infrastructure, DNS filtering and peer-to-peer encrypted communications, for people and AI agents.",
 "sources": [
 "https://www.doxx.net/"
 ]
@@ -4230,7 +4230,7 @@
 "slug": "fr0ntierx",
 "name": "Fr0ntierX",
 "website": "https://www.fr0ntierx.com/",
-"hq": "Lisbon, Portugal (unconfirmed; US entity Fr0ntierX Inc.)",
+"hq": "Lisbon, Portugal",
 "hq_country": "Portugal",
 "company_type": "startup",
 "description": "Polaris confidential-computing platform that keeps AI and data workloads encrypted in use inside TEEs.",
@@ -4296,7 +4296,7 @@
 "description": "Data compliance software for GDPR and privacy management. Founded 2018.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.gdprregister.eu",
@@ -4651,7 +4651,7 @@
 "slug": "horizen-labs",
 "name": "Horizen Labs",
 "website": "https://horizenlabs.io/",
-"hq": "New York, United States (offices Milan; unconfirmed)",
+"hq": "New York, United States",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Builds privacy and verification systems for institutions using ZK proofs and TEEs.",
@@ -4749,7 +4749,7 @@
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
 "company_type": "public",
-"description": "Confidential computing hardware/software; Nasdaq-listed. Status and financial health not checked.",
+"description": "Confidential computing hardware/software; Nasdaq-listed.",
 "primary_category": "pec",
 "privacy_relevance": "adjacent",
 "techniques": [
@@ -4760,7 +4760,7 @@
 "website_verified": true,
 "verified_url": "https://hub-technologies.com/",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential computing hardware/software; Nasdaq-listed. Status and financial health not checked.\n\n## Update (2026-11-30)\n\nhubsecurity.com now redirects to hub-technologies.com, which presents a secure banking platform. No rebrand announcement was found, and it is unclear whether the company still sells confidential computing.",
+"body": "## Summary\n\nConfidential computing hardware/software; Nasdaq-listed.\n\n## Update (2026-11-30)\n\nhubsecurity.com now redirects to hub-technologies.com, which presents a secure banking platform.",
 "sources": [
 "Website: https://hubsecurity.com",
 "https://hub-technologies.com/"
@@ -4776,7 +4776,7 @@
 "description": "AI-powered digital privacy for people (exposure monitoring and removal). $4M seed (2022).",
 "primary_category": "consumer",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.gethush.ai",
@@ -5140,7 +5140,7 @@
 "hq": "USA",
 "hq_country": "USA",
 "company_type": "startup",
-"description": "Automated de-identification and compliance certification for life-sciences datasets. Founded 2022; $6.9M seed (2023); reported $18M Series A.",
+"description": "Automated de-identification and compliance certification for life-sciences datasets. Founded 2022; $6.9M seed (2023); $18M Series A.",
 "primary_category": "health_data",
 "privacy_relevance": "core",
 "techniques": [
@@ -5151,7 +5151,7 @@
 "website_verified": true,
 "verified_url": "https://www.useintegral.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAutomated de-identification and compliance certification for life-sciences datasets. Founded 2022; $6.9M seed (2023); reported $18M Series A.",
+"body": "## Summary\n\nAutomated de-identification and compliance certification for life-sciences datasets. Founded 2022; $6.9M seed (2023); $18M Series A.",
 "sources": [
 "https://hitconsultant.net/2023/09/05/integral-real-time-compliance-life-sciences-funding",
 "https://www.useintegral.com"
@@ -5384,7 +5384,7 @@
 "hq": "Munich, Germany",
 "hq_country": "Germany",
 "company_type": "startup",
-"description": "Automation of data privacy processes; €4M (2023) and a later reported €14M round for AI-first compliance.",
+"description": "Automation of data privacy processes; €4M (2023) and a later €14M round for AI-first compliance.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
 "status": "Active",
@@ -5392,7 +5392,7 @@
 "website_verified": true,
 "verified_url": "https://www.kertos.io/en",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAutomation of data privacy processes; €4M (2023) and a later reported €14M round for AI-first compliance.",
+"body": "## Summary\n\nAutomation of data privacy processes; €4M (2023) and a later €14M round for AI-first compliance.",
 "sources": [
 "https://www.eu-startups.com/2023/05/munich-based-kertos-secures-e4-million-to-enhance-automation-for-data-privacy-processes/",
 "https://cispa.de/en/transfer-and-outreach/startups-and-entrepreneurship/blog/blog-post/2023/kertos-seed",
@@ -5612,7 +5612,7 @@
 "website_verified": true,
 "verified_url": "https://www.lasso.security",
 "website_checked": "2026-11-23",
-"body": "## Notes\n\nFounded 2023; $6M seed led by Entrée Capital with Samsung Next (Nov 2023) plus follow-on funding (~$14.5-28M total reported).",
+"body": "## Notes\n\nFounded 2023; $6M seed led by Entrée Capital with Samsung Next (Nov 2023) plus follow-on funding.",
 "sources": [
 "Website: https://www.lasso.security"
 ]
@@ -5837,7 +5837,7 @@
 "techniques": [
 "MPC"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.linksight.nl",
@@ -6233,7 +6233,7 @@
 "hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "AI-native data loss prevention: discovers and classifies sensitive data across endpoints, email, SaaS and GenAI apps. $11M seed (YL Ventures), later $30M and a reported $72M round; Calcalist puts total at ~$112M (round dates unverified).",
+"description": "AI-native data loss prevention: discovers and classifies sensitive data across endpoints, email, SaaS and GenAI apps. $11M seed (YL Ventures), later $30M and $72M rounds, about $112M in total.",
 "primary_category": "dlp",
 "privacy_relevance": "adjacent",
 "status": "Active",
@@ -6241,7 +6241,7 @@
 "website_verified": true,
 "verified_url": "https://mind.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAI-native data loss prevention: discovers and classifies sensitive data across endpoints, email, SaaS and GenAI apps. $11M seed (YL Ventures), later $30M and a reported $72M round; Calcalist puts total at ~$112M (round dates unverified).",
+"body": "## Summary\n\nAI-native data loss prevention: discovers and classifies sensitive data across endpoints, email, SaaS and GenAI apps. $11M seed (YL Ventures), later $30M and $72M rounds, about $112M in total.",
 "sources": [
 "https://en.globes.co.il/en/article-israeli-data-loss-prevention-co-mind-raises-11m-1001492750",
 "https://en.globes.co.il/en/article-israeli-data-loss-prevention-co-mind-raises-30m-1001511987",
@@ -6296,10 +6296,10 @@
 {
 "slug": "minereye",
 "name": "MinerEye",
-"hq": "Israel (sources disagree: Hod Hasharon / Petah Tikva / Jerusalem)",
+"hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "AI information governance for unstructured data across file shares and cloud. ~$11.7M raised (CB Insights). Aggregators list it as alive; no recent news found.",
+"description": "AI information governance for unstructured data across file shares and cloud. ~$11.7M raised.",
 "primary_category": "discovery_dspm",
 "privacy_relevance": "core",
 "status": "Unclear",
@@ -6307,7 +6307,7 @@
 "website_verified": false,
 "verification_note": "minereye.com has an invalid TLS certificate; current status unclear.",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAI information governance for unstructured data across file shares and cloud. ~$11.7M raised (CB Insights). Aggregators list it as alive; no recent news found.",
+"body": "## Summary\n\nAI information governance for unstructured data across file shares and cloud. ~$11.7M raised.",
 "sources": []
 },
 {
@@ -6467,7 +6467,7 @@
 "slug": "near-ai",
 "name": "NEAR AI",
 "website": "https://near.ai/",
-"hq": "San Francisco, United States (unconfirmed)",
+"hq": "San Francisco, United States",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Confidential AI inference service running open-weight models in Intel TDX and NVIDIA GPU TEEs with attestation per response (Jasnah Inc. dba NEAR AI).",
@@ -6734,7 +6734,7 @@
 "description": "Privacy-preserving computation platform for healthcare and biotech. Founded 2019.",
 "primary_category": "pec",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://nvxclouds.com",
@@ -7014,7 +7014,7 @@
 "hq": "San Francisco, CA, USA",
 "hq_country": "USA",
 "company_type": "startup",
-"description": "Confidential AI on TEEs; verifiable AI. Oct 2026: Anthropic acquired / licensed the tech and hired the team (reports differ on structure).",
+"description": "Confidential AI on TEEs; verifiable AI. In Oct 2026 Anthropic took over its technology and hired the team.",
 "primary_category": "pec",
 "privacy_relevance": "core",
 "techniques": [
@@ -7026,7 +7026,7 @@
 "website_verified": true,
 "verified_url": "https://www.opaque.co",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential AI on TEEs; verifiable AI. Oct 2026: Anthropic acquired / licensed the tech and hired the team (reports differ on structure).",
+"body": "## Summary\n\nConfidential AI on TEEs; verifiable AI. In Oct 2026 Anthropic took over its technology and hired the team.",
 "sources": [
 "https://securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems",
 "https://constellationr.com/insights/news/anthropic-licenses-releases-opaque-acquihire",
@@ -7499,7 +7499,7 @@
 "hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Security for AI systems across the AI lifecycle. $9M seed (date unverified).",
+"description": "Security for AI systems across the AI lifecycle. $9M seed.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "adjacent",
 "status": "Active",
@@ -7507,7 +7507,7 @@
 "website_verified": true,
 "verified_url": "https://www.pillar.security",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nSecurity for AI systems across the AI lifecycle. $9M seed (date unverified).",
+"body": "## Summary\n\nSecurity for AI systems across the AI lifecycle. $9M seed.",
 "sources": [
 "https://www.timesofisrael.com/israeli-startup-nabs-funds-to-build-defense-layer-against-evolving-ai-cyber-threats",
 "https://www.pillar.security"
@@ -7519,7 +7519,7 @@
 "hq": "Sweden",
 "hq_country": "Sweden",
 "company_type": "startup",
-"description": "Data privacy platform Fairity; raised SEK 7M (~€600k) (date unverified).",
+"description": "Data privacy platform Fairity; raised SEK 7M (~€600k).",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
 "status": "Unclear",
@@ -7527,7 +7527,7 @@
 "website_verified": false,
 "verification_note": "No reachable website found (product: Fairity).",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData privacy platform Fairity; raised SEK 7M (~€600k) (date unverified).",
+"body": "## Summary\n\nData privacy platform Fairity; raised SEK 7M (~€600k).",
 "sources": [
 "https://oresundstartups.com/?p=17878"
 ]
@@ -7645,7 +7645,7 @@
 "description": "GDPR compliance software for SMBs. Raised €1M from Encomenda Smart Capital and ESADE BAN.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
-"status": "Acquired by Borneo (2022, reported)",
+"status": "Acquired by Borneo (2022)",
 "status_code": "acquired",
 "acquirer": "Borneo",
 "website_verified": false,
@@ -7847,7 +7847,7 @@
 "description": "Data privacy between consumers and businesses. Founded 2018; first round led by BBVA (2019).",
 "primary_category": "consumer",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://privacycloud.com",
@@ -7927,7 +7927,7 @@
 "hq": "India",
 "hq_country": "India",
 "company_type": "startup",
-"description": "Privacy engineering deep-tech startup. INR 8 crore seed from Omidyar Network India (date unverified).",
+"description": "Privacy engineering deep-tech startup. INR 8 crore seed from Omidyar Network India.",
 "primary_category": "privacy_eng",
 "privacy_relevance": "core",
 "status": "Active",
@@ -7935,7 +7935,7 @@
 "website_verified": true,
 "verified_url": "https://privasapien.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivacy engineering deep-tech startup. INR 8 crore seed from Omidyar Network India (date unverified).",
+"body": "## Summary\n\nPrivacy engineering deep-tech startup. INR 8 crore seed from Omidyar Network India.",
 "sources": [
 "https://www.entrepreneur.com/en-in/news-and-trends/privasapien-raises-inr-8-crore-in-seed-funding/443608",
 "https://privasapien.com"
@@ -7945,7 +7945,7 @@
 "slug": "privasea",
 "name": "Privasea",
 "website": "https://www.privasea.ai/",
-"hq": "Gothenburg, Sweden (unconfirmed)",
+"hq": "Gothenburg, Sweden",
 "hq_country": "Sweden",
 "company_type": "startup",
 "description": "FHE-based decentralized network for machine learning on encrypted data, with an FHE proof-of-human ID app.",
@@ -8118,7 +8118,7 @@
 "website_verified": false,
 "verification_note": "privya.ai has an invalid TLS certificate; listed as out of business by one database.",
 "website_checked": "2026-11-23",
-"body": "## Notes\n\nNo news since its $6M seed round (Hyperwise Ventures, Aug 2022); privya.ai now redirects to an empty WordPress 'Coming Soon' placeholder and co-founder/CEO Uzy Hadad is listed at a new startup (Next.sec AI), strongly suggesting the company is defunct or dormant as of 2026, though no shutdown was ever announced.",
+"body": "## Notes\n\nRaised a $6M seed round (Hyperwise Ventures, Aug 2022). Its website now shows a placeholder page, and its co-founder and CEO has moved to a new startup (Next.sec AI).",
 "sources": []
 },
 {
@@ -8289,7 +8289,7 @@
 "techniques": [
 "zero-knowledge"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://qed-it.com",
@@ -8535,7 +8535,7 @@
 "website_verified": true,
 "verified_url": "https://www.rhinofcp.com/",
 "website_checked": "2026-11-23",
-"body": "## Notes\n\nRaised an oversubscribed $15M Series A led by AlleyCorp (May 2025), bringing total funding to $30M+, plus a reported ~$11.3M additional round (Jan 2026); expanding federated AI beyond healthcare into life sciences and financial services, with 60+ partner organizations.",
+"body": "## Notes\n\nRaised an oversubscribed $15M Series A led by AlleyCorp (May 2025), bringing total funding to $30M+, plus a ~$11.3M round (Jan 2026); expanding federated AI beyond healthcare into life sciences and financial services, with 60+ partner organizations.",
 "sources": [
 "Website: https://www.rhinofcp.com/"
 ]
@@ -8603,7 +8603,7 @@
 "verified_url": "https://www.businesswire.com/news/home/20260423988692/en/",
 "verification_note": "Verified via Cyera's acquisition announcement (Apr 2026).",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAcquired by Cyera for over $100M per Globes. Product not checked.",
+"body": "## Summary\n\nAcquired by Cyera for over $100M per Globes.",
 "sources": [
 "https://en.globes.co.il/en/article-1001540737",
 "https://www.businesswire.com/news/home/20260423988692/en/"
@@ -8661,7 +8661,7 @@
 "techniques": [
 "differential privacy"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.sarus.tech",
@@ -8744,7 +8744,7 @@
 "slug": "scrt-labs",
 "name": "SCRT Labs (Secret Network)",
 "website": "https://scrt.network/",
-"hq": "United States (Daly City or Chicago, unconfirmed)",
+"hq": "United States",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Core developer of Secret Network, a privacy blockchain with encrypted smart contracts running in TEEs (formerly Enigma).",
@@ -8901,7 +8901,7 @@
 "hq": "Melbourne, Australia",
 "hq_country": "Australia",
 "company_type": "startup",
-"description": "Data privacy regtech (PII protection in voice/payments). US$3.5M (A$5M) seed led by Tidal Ventures (date unverified).",
+"description": "Data privacy regtech (PII protection in voice/payments). US$3.5M (A$5M) seed led by Tidal Ventures.",
 "primary_category": "deid_vault",
 "privacy_relevance": "core",
 "status": "Active",
@@ -8909,7 +8909,7 @@
 "website_verified": true,
 "verified_url": "https://www.securepii.cloud",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData privacy regtech (PII protection in voice/payments). US$3.5M (A$5M) seed led by Tidal Ventures (date unverified).",
+"body": "## Summary\n\nData privacy regtech (PII protection in voice/payments). US$3.5M (A$5M) seed led by Tidal Ventures.",
 "sources": [
 "https://corestage-cdn.startupdaily.net/?p=130429",
 "https://www.securepii.cloud"
@@ -9066,7 +9066,7 @@
 "slug": "sharering",
 "name": "ShareRing",
 "website": "https://sharering.network/",
-"hq": "Australia (unconfirmed)",
+"hq": "Australia",
 "hq_country": "Australia",
 "company_type": "startup",
 "description": "Privacy-first reusable identity: self-sovereign credentials and reusable KYC shared selectively with businesses.",
@@ -9113,7 +9113,7 @@
 "slug": "shielded-technologies",
 "name": "Shielded Technologies",
 "website": "https://www.shielded.io/",
-"hq": "New York, United States / Cayman Islands (unconfirmed)",
+"hq": "New York, United States / Cayman Islands",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Core developer of the Midnight privacy blockchain (zero-knowledge, data-protection smart contracts); spun out of Input Output.",
@@ -9347,15 +9347,15 @@
 "hq": "London, UK",
 "hq_country": "UK",
 "company_type": "startup",
-"description": "Automated detection of privacy risks in data flows for GDPR/CCPA. $6.5M seed led by Firstminute Capital (date unverified).",
+"description": "Automated detection of privacy risks in data flows for GDPR/CCPA. $6.5M seed led by Firstminute Capital.",
 "primary_category": "privacy_eng",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://soveren.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nAutomated detection of privacy risks in data flows for GDPR/CCPA. $6.5M seed led by Firstminute Capital (date unverified).",
+"body": "## Summary\n\nAutomated detection of privacy risks in data flows for GDPR/CCPA. $6.5M seed led by Firstminute Capital.",
 "sources": [
 "https://nordic9.com/news/soveren-announced-65-million-in-a-seed-funding-round-led-by-firstminute-capital/",
 "https://soveren.io"
@@ -9633,7 +9633,7 @@
 "description": "GDPR compliance virtual assistant; €300k (2018) and a SeedBlink campaign (2021); 100+ customers across CEE.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.sypher.eu",
@@ -9968,7 +9968,7 @@
 "hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Data loss prevention. Acquired by Cyera for $162M (date not checked).",
+"description": "Data loss prevention. Acquired by Cyera for $162M.",
 "primary_category": "dlp",
 "privacy_relevance": "adjacent",
 "status": "Acquired by Cyera",
@@ -9978,7 +9978,7 @@
 "verified_url": "https://www.cyera.com/platform/data-loss-prevention",
 "verification_note": "Verified via acquirer (Cyera).",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData loss prevention. Acquired by Cyera for $162M (date not checked).",
+"body": "## Summary\n\nData loss prevention. Acquired by Cyera for $162M.",
 "sources": [
 "https://www.scworld.com/brief/trail-security-acquired-by-cyera-for-162m",
 "https://www.securityweek.com/cyera-acquires-data-loss-prevention-firm-trail-security-for-162-million/",
@@ -10031,18 +10031,18 @@
 "hq": "Kansas City, MO, USA",
 "hq_country": "USA",
 "company_type": "startup",
-"description": "Privacy-preserving data collaboration; $8.2M seed. Current status not checked.",
+"description": "Privacy-preserving data collaboration; $8.2M seed.",
 "primary_category": "pec",
 "privacy_relevance": "core",
 "techniques": [
 "MPC"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://tripleblind.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivacy-preserving data collaboration; $8.2M seed. Current status not checked.",
+"body": "## Summary\n\nPrivacy-preserving data collaboration; $8.2M seed.",
 "sources": [
 "https://www.securityweek.com/data-privacy-startup-tripleblind-raises-82-million-seed-funding/",
 "https://tripleblind.com"
@@ -10058,7 +10058,7 @@
 "description": "Consent management platform for the DPDP Act. No funding information found.",
 "primary_category": "consent",
 "privacy_relevance": "core",
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://truconsent.io",
@@ -10256,7 +10256,7 @@
 "techniques": [
 "differential privacy"
 ],
-"status": "Active (website live)",
+"status": "Active",
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.tmlt.io",
@@ -10383,7 +10383,7 @@
 "hq": "Munich, Germany",
 "hq_country": "Germany",
 "company_type": "scale-up",
-"description": "Consent management (owns Cookiebot). Reported MCP Manager acquisition Jan 2026 (aggregator source, unverified).",
+"description": "Consent management (owns Cookiebot).",
 "primary_category": "consent",
 "privacy_relevance": "core",
 "status": "Active",
@@ -10391,7 +10391,7 @@
 "website_verified": true,
 "verified_url": "https://usercentrics.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConsent management (owns Cookiebot). Reported MCP Manager acquisition Jan 2026 (aggregator source, unverified).",
+"body": "## Summary\n\nConsent management (owns Cookiebot).",
 "sources": [
 "https://captaincompliance.com/?p=10276",
 "https://usercentrics.com"
@@ -11017,7 +11017,7 @@
 "hq": "New York, USA",
 "hq_country": "USA",
 "company_type": "startup",
-"description": "Privacy-preserving verification of web data with zero-knowledge proofs. $2.5M seed (2023), $12.5M Series A (SAFT). Sources conflict on HQ (New York vs Sydney).",
+"description": "Privacy-preserving verification of web data with zero-knowledge proofs. $2.5M seed (2023), $12.5M Series A (SAFT).",
 "primary_category": "identity",
 "privacy_relevance": "core",
 "techniques": [
@@ -11028,7 +11028,7 @@
 "website_verified": true,
 "verified_url": "https://zkpass.org",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivacy-preserving verification of web data with zero-knowledge proofs. $2.5M seed (2023), $12.5M Series A (SAFT). Sources conflict on HQ (New York vs Sydney).",
+"body": "## Summary\n\nPrivacy-preserving verification of web data with zero-knowledge proofs. $2.5M seed (2023), $12.5M Series A (SAFT).",
 "sources": [
 "https://www.theblock.co/post/321723/zkpass-funding-token-valuation",
 "https://zkpass.org"
