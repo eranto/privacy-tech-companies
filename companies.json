@@ -48,6 +48,13 @@
 "sources": [
 "Website: https://1touch.io",
 "https://www.1touch.io/"
+],
+"timeline": [
+{
+"date": "2026",
+"kind": "exit",
+"text": "Acquired by Pure Storage/Everpure"
+}
 ]
 },
 {
@@ -98,6 +105,14 @@
 "https://www.jetro.go.jp/en/startup/acceleration/companies/acompany.html",
 "https://speakerdeck.com/acompany/ccsummit2026-a-large-scale-data-clean-room-case-study-in-japan-confidential-computing-and-privacy-regulations",
 "https://www.acompany.tech/en"
+],
+"timeline": [
+{
+"date": "2018-06",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://acompany.tech/about/company"
+}
 ]
 },
 {
@@ -142,6 +157,14 @@
 "body": "## Summary\n\nOpen-source anonymous email forwarding with unlimited aliases.",
 "sources": [
 "https://addy.io"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Launched",
+"source": "https://github.com/anonaddy/anonaddy"
+}
 ]
 },
 {
@@ -185,6 +208,20 @@
 "sources": [
 "https://goadopt.io",
 "https://www.exchangewire.com/blog/2025/02/13/axeptio-acquires-adopt-to-strengthen-global-expansion/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://goadopt.io/en/blog/axeptio-adopt-english"
+},
+{
+"date": "2025-02",
+"kind": "exit",
+"text": "Acquired by Axeptio",
+"source": "https://axept.io/blog/axeptio-adopt-brazil"
+}
 ]
 },
 {
@@ -233,6 +270,14 @@
 "sources": [
 "https://www.ageverif.com/",
 "https://www.ageverif.com/compliance-and-policies-framework (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2021-03",
+"kind": "founded",
+"text": "Launched",
+"source": "https://aiforensics.org/uploads/AgeVerif.pdf"
+}
 ]
 },
 {
@@ -293,6 +338,32 @@
 "body": "## Notes\n\nFounded 2022 by Matan Getz and Adir Gruss; raised ~$28M (YL Ventures, Canonical); acquired Sept 2025, PitchBook estimate ~$375M.",
 "sources": [
 "Website: https://www.aim.security"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.securityweek.com/cato-networks-acquires-ai-security-firm-aim-security/"
+},
+{
+"date": "2024-01",
+"kind": "funding",
+"text": "Seed round of $10M",
+"source": "https://www.securityweek.com/cato-networks-acquires-ai-security-firm-aim-security/"
+},
+{
+"date": "2025-06",
+"kind": "funding",
+"text": "Funding round of $18M",
+"source": "https://www.securityweek.com/cato-networks-acquires-ai-security-firm-aim-security/"
+},
+{
+"date": "2025-09",
+"kind": "exit",
+"text": "Acquired by Cato Networks for a reported $350M",
+"source": "https://www.timesofisrael.com/israeli-cyber-unicorn-cato-snaps-up-tel-aviv-ai-security-startup/"
+}
 ]
 },
 {
@@ -313,6 +384,14 @@
 "body": "## Summary\n\nPDPA compliance platform: cookie banners, data-subject requests, records and AI governance.",
 "sources": [
 "https://aipdpa.com"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://aipdpa.com"
+}
 ]
 },
 {
@@ -336,6 +415,14 @@
 "body": "## Summary\n\nZero-knowledge layer-1 blockchain for private programmable applications and private stablecoin payments.",
 "sources": [
 "https://aleo.org/"
+],
+"timeline": [
+{
+"date": "2022-02",
+"kind": "funding",
+"text": "Series B of $200M",
+"source": "https://www.coindesk.com/business/2022/02/07/aleo-blockchain-raises-200m-for-privacy-minded-defi/"
+}
 ]
 },
 {
@@ -360,6 +447,14 @@
 "body": "## Summary\n\nDeep-tech cryptography company building MPC and homomorphic-encryption solutions for computing on protected data.",
 "sources": [
 "https://www.algemetric.com/"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.algemetric.com/about-us/"
+}
 ]
 },
 {
@@ -406,6 +501,20 @@
 "sources": [
 "https://altr.com",
 "https://www.altr.com/in-the-news/altr-snowflake-native-format-preserving-data-protection-snowpark (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "funding",
+"text": "Series B of $15M",
+"source": "https://altr.com/resource/altr-closes-25-million-series-c-financing-continues-to-set-new-standard-for-data-governance-and-data-security-for-cloud-data-warehouse/"
+},
+{
+"date": "2023-11",
+"kind": "funding",
+"text": "Series C of $25M, led by John Stafford III",
+"source": "https://altr.com/resource/altr-closes-25-million-series-c-financing-continues-to-set-new-standard-for-data-governance-and-data-security-for-cloud-data-warehouse/"
+}
 ]
 },
 {
@@ -448,6 +557,14 @@
 "body": "## Notes\n\nFounded 2018 by Israelis Ayal Yogev and Yan Michalevsky; ~$55M raised incl. $25M Series B2 led by M Ventures and AI Capital Partners (Aug 2024); used by Israeli Ministry of Defense.",
 "sources": [
 "Website: https://www.anjuna.io"
+],
+"timeline": [
+{
+"date": "2024-08",
+"kind": "funding",
+"text": "Series B of $25M, led by M Ventures, SineWave Ventures and AI Capital Partners",
+"source": "https://www.anjuna.io/press/anjuna-raises-25m-funding-to-fuel-momentum-and-expand-confidential-computing-offerings-for-ai"
+}
 ]
 },
 {
@@ -490,6 +607,14 @@
 "sources": [
 "Website: https://www.anonos.com",
 "https://anonos.com/"
+],
+"timeline": [
+{
+"date": "2013",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.anonos.com/"
+}
 ]
 },
 {
@@ -553,6 +678,14 @@
 "body": "## Summary\n\nData control plane that kept sensitive data protected and governed as it flowed into SaaS and AI applications.",
 "sources": [
 "https://techcrunch.com/2026/03/24/databricks-buys-two-startups-lakewatch-antimatter-siftd-ai-security/"
+],
+"timeline": [
+{
+"date": "2026-03",
+"kind": "exit",
+"text": "Acquired by Databricks (closed 2025)",
+"source": "https://techcrunch.com/2026/03/24/databricks-buys-two-startups-lakewatch-antimatter-siftd-ai-security/"
+}
 ]
 },
 {
@@ -573,6 +706,13 @@
 "body": "## Notes\n\nFounded 2023 by Matan Derman and Tomer Avni; raised $8.6M seed co-led by Sequoia and Index with Sam Altman as angel; acquired 2025 for ~$105M.",
 "sources": [
 "Website: https://www.apexsecurity.ai"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by Tenable"
+}
 ]
 },
 {
@@ -597,6 +737,38 @@
 "https://1password.com/product/privileged-access",
 "https://1password.com/press/2026/june/1password-acquires-apono",
 "https://www.securityweek.com/1password-acquires-apono-in-reported-250m-300m-deal/"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/s1bbav611fx"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Seed round of $5M, led by Meron Capital",
+"source": "https://fintech.global/2022/03/23/israel-based-regtech-startup-apono-closes-its-seed-round/"
+},
+{
+"date": "2024-09",
+"kind": "funding",
+"text": "Series A of $15.5M, led by New Era Capital Partners",
+"source": "https://www.helpnetsecurity.com/2024/10/01/apono-funding-15-5-million/"
+},
+{
+"date": "2025-11",
+"kind": "funding",
+"text": "Series B of $34M, led by U.S. Venture Partners",
+"source": "https://www.apono.io/blog/apono-raises-34m-series-b-to-redefine-privileged-access-for-the-agentic-era/"
+},
+{
+"date": "2026-06",
+"kind": "exit",
+"text": "Acquired by 1Password for a reported $250M",
+"source": "https://www.calcalistech.com/ctechnews/article/s1bbav611fx"
+}
 ]
 },
 {
@@ -618,6 +790,20 @@
 "sources": [
 "https://www.zawya.com/en/press-release/companies-news/appknox-launches-privacy-shield-gpw6mqxf",
 "https://www.appknox.com"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2016/08/16/mobile-security-startup-appknox-lands-funding-to-focus-on-southeast-asia"
+},
+{
+"date": "2016-08",
+"kind": "funding",
+"text": "Seed round of $640K, led by SeedPlus",
+"source": "https://techcrunch.com/2016/08/16/mobile-security-startup-appknox-lands-funding-to-focus-on-southeast-asia"
+}
 ]
 },
 {
@@ -770,6 +956,20 @@
 "sources": [
 "https://www.axept.io",
 "https://axept.io/blog/axeptio-adopt-brazil (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.axept.io/about-us"
+},
+{
+"date": "2024",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://www.axept.io/about-us"
+}
 ]
 },
 {
@@ -816,6 +1016,32 @@
 "body": "## Summary\n\nPrivacy-first ZK rollup on Ethereum.",
 "sources": [
 "Website: https://aztec.network"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://fintechfutures.com/?p=15264221"
+},
+{
+"date": "2021-12",
+"kind": "funding",
+"text": "Series A of $17M",
+"source": "https://www.uktech.news/crypto/aztec-network-crypto-20221216"
+},
+{
+"date": "2022-12",
+"kind": "funding",
+"text": "Series B of $100M, led by a16z crypto",
+"source": "https://www.theblock.co/post/195482/a16z-leads-100-million-raise-for-web3-privacy-firm-aztec-network"
+},
+{
+"date": "2025-11",
+"kind": "funding",
+"text": "Token sale",
+"source": "https://aztec.network/blog"
+}
 ]
 },
 {
@@ -840,6 +1066,20 @@
 "body": "## Summary\n\nData-centric encryption, masking and tokenization.",
 "sources": [
 "Website: https://baffle.io"
+],
+"timeline": [
+{
+"date": "2016-10",
+"kind": "funding",
+"text": "Funding round of $3M, led by True Ventures",
+"source": "https://baffle.io/press-releases/baffle-closes-3-million-in-funding/"
+},
+{
+"date": "2021-08",
+"kind": "funding",
+"text": "Series B of $20M, led by Celesta Capital",
+"source": "https://baffle.io/press-releases/seriesb/"
+}
 ]
 },
 {
@@ -862,6 +1102,20 @@
 "body": "## Notes\n\nThe Mimblewimble/Lelantus privacy blockchain remains under active community development into 2026 — Hard Fork 6 security upgrade, the BeamTerminal confidential-DeFi dApp, and biweekly dev updates through June 2026 — though it is a niche project delisted from most major exchanges.",
 "sources": [
 "Website: https://beam.mw"
+],
+"timeline": [
+{
+"date": "2018-03",
+"kind": "founded",
+"text": "Founded",
+"source": "https://en.globes.co.il/en/article-japans-recruit-invests-as-crypto-co-beam-raises-5m-1001274183"
+},
+{
+"date": "2019-02",
+"kind": "funding",
+"text": "Token sale of $5M",
+"source": "https://en.globes.co.il/en/article-japans-recruit-invests-as-crypto-co-beam-raises-5m-1001274183"
+}
 ]
 },
 {
@@ -888,6 +1142,26 @@
 "sources": [
 "https://www.bearer.com",
 "https://techcrunch.com/2024/03/05/cycode-acquires-bearer-to-accelerate-its-move-into-ai-enhanced-security-remediation/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://tech.eu/2022/10/25/data-security-company-bearer-closes-seed-round-at-8-million/"
+},
+{
+"date": "2022-10",
+"kind": "funding",
+"text": "Seed round of $4M, led by Alven",
+"source": "https://tech.eu/2022/10/25/data-security-company-bearer-closes-seed-round-at-8-million/"
+},
+{
+"date": "2024-03",
+"kind": "exit",
+"text": "Acquired by Cycode for a reported $10M",
+"source": "https://www.calcalistech.com/ctechnews/article/by1nsvfp6"
+}
 ]
 },
 {
@@ -975,6 +1249,56 @@
 "body": "## Notes\n\nRemains a private unicorn (>$1B valuation, ~$308M raised; $60M growth round led by Riverwood Capital in Feb 2024 at ~$100M ARR). Launched BigID Next, an AI-powered cloud-native data security/compliance platform, in Feb 2025, made its first acquisition (consent-management startup illow, Jan 2025), and had ~625 employees as of mid-2026.",
 "sources": [
 "Website: https://bigid.com"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://bigid.com/company/"
+},
+{
+"date": "2018-01",
+"kind": "funding",
+"text": "Series A of $14M",
+"source": "https://bigid.com/news/techcrunch-bigid-pulls-14m-series/"
+},
+{
+"date": "2018-06",
+"kind": "funding",
+"text": "Series B of $30M, led by Scale Venture Partners",
+"source": "https://bigid.com/news/businesswire-bigid-adds-30-million-series-b-funding-to-establish-new-data-privacy-automation-standard/"
+},
+{
+"date": "2019-09",
+"kind": "funding",
+"text": "Series C of $50M",
+"source": "https://techcrunch.com/2021/04/22/with-30m-extension-bigid-boosts-series-d-to-100m-at-1-25b-valuation"
+},
+{
+"date": "2020-01",
+"kind": "funding",
+"text": "Funding round of $50M, led by Tiger Global",
+"source": "https://bigid.com/news/bigid-starts-2020-with-50-million-in-new-funding-from-tiger-global/"
+},
+{
+"date": "2020-12",
+"kind": "funding",
+"text": "Series D of $70M, led by Salesforce Ventures and Tiger Global",
+"source": "https://www.securityweek.com/data-protection-firm-bigid-raises-70-million-1-billion-valuation/"
+},
+{
+"date": "2021-04",
+"kind": "funding",
+"text": "Series D of $30M, led by Advent International",
+"source": "https://techcrunch.com/2021/04/22/with-30m-extension-bigid-boosts-series-d-to-100m-at-1-25b-valuation"
+},
+{
+"date": "2024-03",
+"kind": "funding",
+"text": "Growth round of $60M, led by Riverwood Capital",
+"source": "https://siliconangle.com/2024/03/19/data-security-startup-bigid-valued-1b-following-60m-round/"
+}
 ]
 },
 {
@@ -998,6 +1322,14 @@
 "body": "## Summary\n\nPrivacy-preserving identity and trust network for humans and AI agents.",
 "sources": [
 "https://billions.network"
+],
+"timeline": [
+{
+"date": "2024-06",
+"kind": "founded",
+"text": "Launched",
+"source": "https://www.theblock.co/news/ecosystems/2024-06-13-polygon-id-spins-out-from-polygon-labs-as-privado-id-299898"
+}
 ]
 },
 {
@@ -1044,6 +1376,14 @@
 "sources": [
 "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026",
 "https://www.blockpartyapp.com"
+],
+"timeline": [
+{
+"date": "2026-03",
+"kind": "exit",
+"text": "Acquired by DeleteMe",
+"source": "https://www.blockpartyapp.com/blog/block-party-is-joining-deleteme"
+}
 ]
 },
 {
@@ -1129,6 +1469,19 @@
 "body": "## Summary\n\nReal-time data security and privacy observability platform, founded by ex-Uber security heads. US$15.5M+ Series A led by Vulcan Capital (2021).",
 "sources": [
 "https://e27.co/ex-uber-security-heads-startup-borneo-raises-us18m-led-by-vulcan-capital-20210909/"
+],
+"timeline": [
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Series A of $18M, led by Vulcan Capital",
+"source": "https://e27.co/ex-uber-security-heads-startup-borneo-raises-us18m-led-by-vulcan-capital-20210909/"
+},
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by Atlassian"
+}
 ]
 },
 {
@@ -1148,6 +1501,20 @@
 "body": "## Summary\n\nZero-party (consent-based) data platform; US$1.8M pre-A round.",
 "sources": [
 "https://technode.global/?p=26584"
+],
+"timeline": [
+{
+"date": "2019-11",
+"kind": "founded",
+"text": "Founded",
+"source": "https://technode.global/?p=26584"
+},
+{
+"date": "2022-08",
+"kind": "funding",
+"text": "Pre-Series A round of $1.8M, led by SOSV",
+"source": "https://technode.global/?p=26584"
+}
 ]
 },
 {
@@ -1168,6 +1535,26 @@
 "body": "## Summary\n\nPrivacy browser and search.",
 "sources": [
 "Website: https://brave.com"
+],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cnet.com/tech/tech-industry/ex-mozilla-ceo-try-braves-new-browser-for-a-faster-private-web/"
+},
+{
+"date": "2016-08",
+"kind": "funding",
+"text": "Seed round of $4.5M",
+"source": "https://techcrunch.com/2016/08/01/brave-the-ad-blocking-browser-from-former-mozilla-ceo-grabs-4-5-million/"
+},
+{
+"date": "2017-05",
+"kind": "funding",
+"text": "Token sale of $35M",
+"source": "https://techcrunch.com/2017/06/01/brave-ico-35-million-30-seconds-brendan-eich/"
+}
 ]
 },
 {
@@ -1277,6 +1664,14 @@
 "body": "## Summary\n\nConfidential-computing platform (TEE attestation and policy) for processing and sharing sensitive data in the cloud while keeping it private.",
 "sources": [
 "https://www.canarybit.eu/"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.canarybit.eu/about-us/"
+}
 ]
 },
 {
@@ -1317,6 +1712,32 @@
 "body": "## Summary\n\nPrivacy-first mobile carrier that protects subscribers' identity and data.",
 "sources": [
 "https://www.cape.co"
+],
+"timeline": [
+{
+"date": "2024-04",
+"kind": "funding",
+"text": "Series B of $40M, led by A* and Andreessen Horowitz",
+"source": "https://techcrunch.com/2024/04/18/cape-dials-up-61m-from-a16z-more-for-mobile-service-that-doesnt-use-personal-data"
+},
+{
+"date": "2025-03",
+"kind": "funding",
+"text": "Series B of $15M",
+"source": "https://techcrunch.com/2025/03/19/cape-opens-99-month-beta-of-its-privacy-first-mobile-plan-inks-proton-deal-raises-30m"
+},
+{
+"date": "2025-03",
+"kind": "funding",
+"text": "Debt financing of $15M, led by Silicon Valley Bank",
+"source": "https://techcrunch.com/2025/03/19/cape-opens-99-month-beta-of-its-privacy-first-mobile-plan-inks-proton-deal-raises-30m"
+},
+{
+"date": "2026-03",
+"kind": "funding",
+"text": "Series C of $100M, led by Bain Capital Ventures and IVP",
+"source": "https://www.securityweek.com/cape-raises-100-million-for-protection-against-cellular-security-threats/"
+}
 ]
 },
 {
@@ -1342,6 +1763,31 @@
 "sources": [
 "https://capeprivacy.com",
 "https://techcrunch.com/2021/04/20/cape-privacy-announces-20m-series-a-to-help-companies-securely-share-data (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://entrevestor.com/blog/cape-privacy-raises-us20m"
+},
+{
+"date": "2020-06",
+"kind": "funding",
+"text": "Seed round of $5M",
+"source": "https://www.businesswire.com/news/home/20200624005055/en/"
+},
+{
+"date": "2021-04",
+"kind": "funding",
+"text": "Series A of $20M, led by Evolution Equity Partners",
+"source": "https://techcrunch.com/2021/04/20/cape-privacy-announces-20m-series-a-to-help-companies-securely-share-data"
+},
+{
+"date": "2024",
+"kind": "exit",
+"text": "Merged/pivoted: became Cape AI, an agentic-AI business tool"
+}
 ]
 },
 {
@@ -1362,6 +1808,14 @@
 "body": "",
 "sources": [
 "https://captaincompliance.com/education/gartners-first-magic-quadrant-for-privacy-ux-what-it-says-and-what-it-means-for-buyers/"
+],
+"timeline": [
+{
+"date": "2023-08",
+"kind": "founded",
+"text": "Launched",
+"source": "https://refreshmiami.com/news/a-fort-lauderdale-startup-takes-the-crown-at-venture-atlanta-turning-compliance-into-a-growth-story/"
+}
 ]
 },
 {
@@ -1495,6 +1949,14 @@
 "body": "## Notes\n\nAlive after its $70M Series C (2023, ~$115M total), but near-term focus has shifted to Bitcoin-mining silicon: launched the 3nm EL3CTRUM E31 miner line in October 2025 with volume shipments slated for Q3 2026, while continuing to develop its 3PU privacy processors for FHE/encrypted-AI computing as a second product line.",
 "sources": [
 "Website: https://chain-reaction.io"
+],
+"timeline": [
+{
+"date": "2023-02",
+"kind": "funding",
+"text": "Series C of $70M, led by Morgan Creek Digital",
+"source": "https://www.prnewswire.com/news-releases/chain-reaction-raises-70-million-to-disrupt-blockchain-and-privacy-compute-301753539.html"
+}
 ]
 },
 {
@@ -1519,6 +1981,26 @@
 "body": "## Summary\n\nDecentralized identity network with payment rails for verifiable credentials and trusted data.",
 "sources": [
 "https://cheqd.io/"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://startups.co.uk/startups-100/2025/cheqd-2025"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Pre-seed round",
+"source": "https://www.uktech.news/news/london-digital-id-startup-cheqd-funding-20210923"
+},
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Seed round of $2.6M",
+"source": "https://www.uktech.news/news/london-digital-id-startup-cheqd-funding-20210923"
+}
 ]
 },
 {
@@ -1543,6 +2025,26 @@
 "body": "## Summary\n\nCloud access security broker that encrypted or tokenized sensitive data before it reached SaaS applications.",
 "sources": [
 "https://www.prnewswire.com/news-releases/lookout-acquires-ciphercloud-to-deliver-security-from-endpoint-to-cloud-301246849.html"
+],
+"timeline": [
+{
+"date": "2012-12",
+"kind": "funding",
+"text": "Series A of $30M, led by Andreessen Horowitz",
+"source": "https://allthingsd.com/20121205/ciphercloud-lands-30-million-from-andreessen-horowitz/"
+},
+{
+"date": "2014-11",
+"kind": "funding",
+"text": "Series B of $50M, led by Transamerica Ventures",
+"source": "https://techcrunch.com/2014/11/19/ciphercloud-scores-50m-as-cloud-security-comes-to-forefront/"
+},
+{
+"date": "2021-03",
+"kind": "exit",
+"text": "Acquired by Lookout",
+"source": "https://www.prnewswire.com/news-releases/lookout-acquires-ciphercloud-to-deliver-security-from-endpoint-to-cloud-301246849.html"
+}
 ]
 },
 {
@@ -1567,6 +2069,20 @@
 "sources": [
 "https://siliconangle.com/?p=634238",
 "https://cipherstash.com"
+],
+"timeline": [
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Seed round of $3.3M, led by AirTree and Nexus Venture Partners",
+"source": "https://www.startupdaily.net/topic/funding/cyber-security-startup-cipherstash-raises-3-3-million-in-seed-round/"
+},
+{
+"date": "2023-10",
+"kind": "funding",
+"text": "Seed round of $3M, led by Skip Capital",
+"source": "https://www.securityweek.com/cipherstash-raises-3-million-for-encryption-in-use-technology/"
+}
 ]
 },
 {
@@ -1588,6 +2104,14 @@
 "sources": [
 "https://cookiecontrol.com/",
 "https://www.civicuk.com/cookie-control/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2001-08",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://open.endole.co.uk/insight/company/SC221925-civic-computing-limited"
+}
 ]
 },
 {
@@ -1628,6 +2152,14 @@
 "body": "## Summary\n\nConsent management and DPDP Act compliance for Indian businesses.",
 "sources": [
 "https://clearconsent.in"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://clearconsent.in"
+}
 ]
 },
 {
@@ -1648,6 +2180,14 @@
 "body": "## Summary\n\nUses AI to automate security and privacy design reviews and threat modelling of new software features.",
 "sources": [
 "https://clearly-ai.com"
+],
+"timeline": [
+{
+"date": "2026-02",
+"kind": "funding",
+"text": "Seed round of $8.4M, led by Basis Set Ventures",
+"source": "https://www.geekwire.com/2026/seattle-security-startup-led-by-husband-wife-duo-raises-8-4m/"
+}
 ]
 },
 {
@@ -1674,6 +2214,26 @@
 "sources": [
 "https://www.cloaked.com",
 "https://www.securityweek.com/privacy-platform-cloaked-raises-375m-to-expand-consumer-tools-and-enterprise-reach/ (Series B and total, Mar 2026, 2026-11-30)"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cloaked.com/post/cloaked-raises-25m-series-a-to-generate-privacy-friendly-identities-on-the-fly"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Series A of $25M",
+"source": "https://www.cloaked.com/post/cloaked-raises-25m-series-a-to-generate-privacy-friendly-identities-on-the-fly"
+},
+{
+"date": "2026-03",
+"kind": "funding",
+"text": "Series B of $375M, led by General Catalyst and Liberty City Ventures",
+"source": "https://www.cloaked.com/post/announcing-our-375m-series-b-raise"
+}
 ]
 },
 {
@@ -1734,6 +2294,14 @@
 "body": "## Summary\n\nConsent and compliance platform; updated for Israel's Amendment 13.",
 "sources": [
 "https://www.clym.io/blog/amendment-13-israels-updated-privacy-protection-law-and-what-businesses-must-do-now"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.clym.io/about"
+}
 ]
 },
 {
@@ -1755,6 +2323,20 @@
 "sources": [
 "https://en.globes.co.il/en/article-netapp-buys-israeli-data-protection-co-cognigo-1001287298",
 "https://siliconangle.com/2019/05/29/netapp-acquires-israeli-data-protection-startup-cognigno-70m/"
+],
+"timeline": [
+{
+"date": "2015-08",
+"kind": "founded",
+"text": "Founded",
+"source": "https://siliconangle.com/2019/05/29/netapp-acquires-israeli-data-protection-startup-cognigno-70m/"
+},
+{
+"date": "2019-05",
+"kind": "exit",
+"text": "Acquired by NetApp for a reported $70M (closed 2019-04)",
+"source": "https://en.globes.co.il/en/article-1001287298"
+}
 ]
 },
 {
@@ -1863,6 +2445,14 @@
 "https://complianz.io",
 "https://press.team.blue/232693-really-simple-ssl-and-complianz-join-the-team-blue-family (2026-11-24)",
 "https://complianz.io/complianz-has-joined-the-iubenda-group (2026-11-24)"
+],
+"timeline": [
+{
+"date": "2023-12",
+"kind": "exit",
+"text": "Acquired by team.blue",
+"source": "https://press.team.blue/232693-really-simple-ssl-and-complianz-join-the-team-blue-family"
+}
 ]
 },
 {
@@ -1884,6 +2474,14 @@
 "sources": [
 "https://siliconcanals.com/complycloud-raises-4-5m/",
 "https://www.complycloud.com"
+],
+"timeline": [
+{
+"date": "2021-12",
+"kind": "funding",
+"text": "Seed round of €4.5M, led by SEED Capital",
+"source": "https://pymnts.com/news/investment-tracker/2022/denmarks-complycloud-snags-4-5m-euros-to-expand-digital-software-lawyer"
+}
 ]
 },
 {
@@ -1925,6 +2523,14 @@
 "sources": [
 "https://www.concord.tech/",
 "https://www.concord.tech/about (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.concord.tech/about"
+}
 ]
 },
 {
@@ -1973,6 +2579,14 @@
 "sources": [
 "https://confident.security",
 "https://techcrunch.com/2025/07/17/confident-security-the-signal-for-ai-comes-out-of-stealth-with-4-2m (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2025-07",
+"kind": "funding",
+"text": "Seed round of $4.2M",
+"source": "https://techcrunch.com/2025/07/17/confident-security-the-signal-for-ai-comes-out-of-stealth-with-4-2m"
+}
 ]
 },
 {
@@ -2033,6 +2647,14 @@
 "sources": [
 "https://consentik.com/",
 "https://consentik.com/about-us/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://consentik.com/about-us/"
+}
 ]
 },
 {
@@ -2055,6 +2677,20 @@
 "sources": [
 "https://www.consentmanager.net",
 "https://www.consentmanager.net/en/about-us/ (2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Launched",
+"source": "https://www.consentmanager.net/en/about-us/"
+},
+{
+"date": "2022",
+"kind": "exit",
+"text": "Acquired by iubenda",
+"source": "https://www.consentmanager.net/en/about-us/"
+}
 ]
 },
 {
@@ -2076,6 +2712,14 @@
 "sources": [
 "https://www.consentmo.com",
 "https://www.consentmo.com/about-us (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.consentmo.com/legal/ai-company-info"
+}
 ]
 },
 {
@@ -2113,6 +2757,14 @@
 "body": "## Summary\n\nIndia DPDP Act consent and cookie management platform, offered as SaaS or self-hosted on AWS.",
 "sources": [
 "https://consiva.ai"
+],
+"timeline": [
+{
+"date": "2023-09",
+"kind": "founded",
+"text": "Founded",
+"source": "https://consiva.ai/about"
+}
 ]
 },
 {
@@ -2154,6 +2806,14 @@
 "sources": [
 "https://cookieinformation.com",
 "https://cookieinformation.com/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Growth round, led by Kirk Kapital",
+"source": "https://plesner.com/en/insights/highligts/2022/04/kirk-kapital-invests-in-cookie-information"
+}
 ]
 },
 {
@@ -2193,6 +2853,14 @@
 "body": "## Summary\n\nBrazilian consent management platform built for the LGPD (vendor claim: only Brazilian-native CMP).",
 "sources": [
 "https://cookiefacil.com.br"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Founded",
+"source": "https://cookiefacil.com.br/sobre"
+}
 ]
 },
 {
@@ -2216,6 +2884,20 @@
 "https://cookiefirst.com/",
 "https://press.team.blue/246127-team-blue-brand-iubenda-acquires-cookiefirst (2026-11-24)",
 "https://cookiefirst.com/legal/privacy-policy/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://press.team.blue/246127-team-blue-brand-iubenda-acquires-cookiefirst"
+},
+{
+"date": "2025-01",
+"kind": "exit",
+"text": "Acquired by iubenda (team.blue group)",
+"source": "https://press.team.blue/246127-team-blue-brand-iubenda-acquires-cookiefirst"
+}
 ]
 },
 {
@@ -2237,6 +2919,14 @@
 "sources": [
 "https://www.cookiehub.com",
 "https://www.cookiehub.com/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cookiehub.com/about"
+}
 ]
 },
 {
@@ -2340,6 +3030,14 @@
 "body": "## Summary\n\nCookie consent for SMB websites.",
 "sources": [
 "Website: https://www.cookieyes.com"
+],
+"timeline": [
+{
+"date": "2018-06",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cookieyes.com/about/"
+}
 ]
 },
 {
@@ -2390,6 +3088,20 @@
 "https://eviden.com/en/products/cybersecurity/data-protection",
 "https://www.lemondedudroit.fr/deals/101577-harlay-avocats-intervient-comme-conseil-de-la-societe-et-des-cedants-dans-le-cadre-de-lacquisition-de-la-societe-cosmian-tech-par-le-groupe-ato",
 "https://eviden.com/insights/press-releases/eviden-strengthens-its-data-protection-offering-with-cosmians-technology/"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.lemondedudroit.fr/deals/101577-harlay-avocats-intervient-comme-conseil-de-la-societe-et-des-cedants-dans-le-cadre-de-lacquisition-de-la-societe-cosmian-tech-par-le-groupe-ato"
+},
+{
+"date": "2025-11",
+"kind": "exit",
+"text": "Acquired by Atos Group (Eviden)",
+"source": "https://www.lemondedudroit.fr/deals/101577-harlay-avocats-intervient-comme-conseil-de-la-societe-et-des-cedants-dans-le-cadre-de-lacquisition-de-la-societe-cosmian-tech-par-le-groupe-ato"
+}
 ]
 },
 {
@@ -2410,7 +3122,21 @@
 "verification_note": "No official website found.",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nReal-world health data platform built on de-identified hospital data across Latin America; US$12M pre-seed (Oct 2025).",
-"sources": []
+"sources": [],
+"timeline": [
+{
+"date": "2025-01",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.iprofesional.com/management/440773-healthtech-argentina-se-asegura-ronda-de-12-millones-de-dolares"
+},
+{
+"date": "2025-10",
+"kind": "funding",
+"text": "Pre-seed round of $1.2M, led by PharmStars Ventures",
+"source": "https://www.iproup.com/startups/61116-firma-argentina-usa-ia-y-datos-medicos-para-tratamientos-invierten-roche-y-pfizer"
+}
+]
 },
 {
 "slug": "crossbeam",
@@ -2433,6 +3159,44 @@
 "body": "## Summary\n\nPartner-ecosystem platform that matches overlapping customer lists between companies without revealing the full underlying data.",
 "sources": [
 "https://www.crossbeam.com"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://technical.ly/philly/2019/01/07/heres-why-data-analytics-startup-crossbeam-just-raised-3-3m/"
+},
+{
+"date": "2019-01",
+"kind": "funding",
+"text": "Seed round of $3.4M, led by Uncork Capital and First Round Capital",
+"source": "https://technical.ly/philly/2019/01/07/heres-why-data-analytics-startup-crossbeam-just-raised-3-3m/"
+},
+{
+"date": "2019-08",
+"kind": "funding",
+"text": "Series A of $12.5M, led by FirstMark Capital",
+"source": "https://technical.ly/philly/2019/08/21/data-analytics-startup-crossbeam-just-raised-12-5-million-series-a-bob-moore-buck-ryan"
+},
+{
+"date": "2020-08",
+"kind": "funding",
+"text": "Series B of $25M, led by Redpoint Ventures",
+"source": "https://techcrunch.com/2020/08/06/crossbeam-announces-25m-series-b-to-keep-growing-partnerships-platform"
+},
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Series C of $76M, led by Andreessen Horowitz",
+"source": "https://technical.ly/2021/10/26/crossbeam-series-c-bob-moore/"
+},
+{
+"date": "2024-06",
+"kind": "exit",
+"text": "Merged with ",
+"source": "https://crossbeam.com/crossbeam-and-reveal-merger-announcement/"
+}
 ]
 },
 {
@@ -2453,6 +3217,14 @@
 "body": "## Summary\n\nEncrypted photo storage and document editor.",
 "sources": [
 "https://crypt.ee"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://crypt.ee/about"
+}
 ]
 },
 {
@@ -2478,6 +3250,26 @@
 "https://www.asiae.co.kr/en/article/2022070510320697927",
 "https://www.asiae.co.kr/en/article/2025052809374802552",
 "https://www.cryptolab.co.kr/en"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://view.asiae.co.kr/en/article/2022070510320697927"
+},
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://view.asiae.co.kr/en/article/2022070510320697927"
+},
+{
+"date": "2022-07",
+"kind": "funding",
+"text": "Series A of ₩21B, led by Stonebridge Ventures",
+"source": "https://view.asiae.co.kr/en/article/2022070510320697927"
+}
 ]
 },
 {
@@ -2518,6 +3310,14 @@
 "body": "## Summary\n\nEnd-to-end encrypted collaborative office suite.",
 "sources": [
 "https://cryptpad.org"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Launched",
+"source": "https://api.github.com/repos/cryptpad/cryptpad"
+}
 ]
 },
 {
@@ -2542,6 +3342,32 @@
 "sources": [
 "https://en.wowtale.net/2025/08/13/231893",
 "https://cubig.ai"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://itbrief.co.uk/story/cubig-expands-into-uk-to-tackle-ai-data-bottleneck"
+},
+{
+"date": "2023-07",
+"kind": "funding",
+"text": "Seed round, led by Naver D2SF",
+"source": "https://www.asiae.co.kr/en/article/2023070510323579847"
+},
+{
+"date": "2024-08",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://en.wowtale.net/2024/08/19/226513"
+},
+{
+"date": "2025-08",
+"kind": "funding",
+"text": "Series A",
+"source": "https://www.venturesquare.net/en/999590"
+}
 ]
 },
 {
@@ -2563,6 +3389,14 @@
 "sources": [
 "https://www.securityweek.com/cy4data-labs-raises-10-million-to-secure-data-in-use/",
 "https://cy4datalabs.com"
+],
+"timeline": [
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Series A of $10M, led by Pelion Venture Partners",
+"source": "https://www.securityweek.com/cy4data-labs-raises-10-million-to-secure-data-in-use/"
+}
 ]
 },
 {
@@ -2607,6 +3441,14 @@
 "body": "## Summary\n\nEstonian R&D company behind Sharemind MPC for privacy-preserving data analysis, plus e-government and identity systems.",
 "sources": [
 "https://cyber.ee/"
+],
+"timeline": [
+{
+"date": "1997-05",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://en.wikipedia.org/wiki/Cybernetica_(Estonian_company)"
+}
 ]
 },
 {
@@ -2646,6 +3488,68 @@
 "body": "## Notes\n\nHyper-growth DSPM/AI-security leader: raised a $540M Series E at a $6B valuation (June 2025), a $400M Series F at $9B (Jan 2026), and another $600M at a $12B valuation (June 2026), positioning itself as a converged data security + AI security platform.",
 "sources": [
 "Website: https://www.cyera.com"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.darkreading.com/cloud-security/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks"
+},
+{
+"date": "2021",
+"kind": "funding",
+"text": "Seed round of $5M, led by Cyberstarts",
+"source": "https://www.calcalistech.com/ctechnews/article/skfsmugqq"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Series A of $56M, led by Sequoia Capital",
+"source": "https://www.cyera.com/press-releases/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks"
+},
+{
+"date": "2023-06",
+"kind": "funding",
+"text": "Series B of $100M, led by Accel",
+"source": "https://en.globes.co.il/en/article-israeli-data-security-co-cyera-raises-100m-1001450569"
+},
+{
+"date": "2024-04",
+"kind": "funding",
+"text": "Series C of $300M, led by Coatue",
+"source": "https://www.cyera.com/blog/cheers-to-our-300-million-series-c-round-cyeras-data-security-journey-surges-on"
+},
+{
+"date": "2024-11",
+"kind": "funding",
+"text": "Series D of $300M, led by Accel and Sapphire Ventures",
+"source": "https://www.nasdaq.com/articles/data-security-startup-cyera-more-doubles-value-3b-7-months"
+},
+{
+"date": "2025-06",
+"kind": "funding",
+"text": "Series E of $540M, led by Lightspeed Venture Partners, Greenoaks and Georgian",
+"source": "https://www.cyera.com/press-releases/ai-native-security-leader-cyera-doubles-customer-base-in-six-months-reaching-6-billion-valuation"
+},
+{
+"date": "2026-01",
+"kind": "funding",
+"text": "Series F of $400M, led by Blackstone",
+"source": "https://en.globes.co.il/en/article-1001531473"
+},
+{
+"date": "2026-06",
+"kind": "funding",
+"text": "Series G of $600M, led by Evolution Equity Partners",
+"source": "https://www.securityweek.com/cyera-raises-600-million-at-12-billion-valuation/"
+},
+{
+"date": "2026-09",
+"kind": "funding",
+"text": "Series G of $400M, led by Goldman Sachs Alternatives",
+"source": "https://am.gs.com/en-int/advisors/news/press-release/2026/cyera-goldman-sachs-400m-investment-agentic-enterprise"
+}
 ]
 },
 {
@@ -2666,6 +3570,20 @@
 "body": "## Summary\n\nCyber GRC / compliance automation, including GDPR.",
 "sources": [
 "https://cypago.com"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.securityweek.com/cypago-raises-13-million-for-grc-automation-platform/"
+},
+{
+"date": "2023-08",
+"kind": "funding",
+"text": "Seed round of $13M, led by Entrée Capital, Axon Ventures and Jump Capital",
+"source": "https://www.calcalistech.com/ctechnews/article/s1mprrmah"
+}
 ]
 },
 {
@@ -2687,6 +3605,14 @@
 "sources": [
 "https://techcrunch.com/2021/10/12/cytrio-launches-with-3-5m-to-help-smes-meet-data-privacy-regulation-demands",
 "https://cytrio.com"
+],
+"timeline": [
+{
+"date": "2021-11",
+"kind": "funding",
+"text": "Seed round of $3.5M",
+"source": "https://cytrio.com/cytrio-simplifies-ccpa-compliance/"
+}
 ]
 },
 {
@@ -2711,6 +3637,20 @@
 "sources": [
 "https://coverager.com/d-id-raises-13-5-million/",
 "https://www.d-id.com"
+],
+"timeline": [
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Series A of $13.5M, led by AXA Venture Partners",
+"source": "https://techcrunch.com/?p=1993484"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Series B of $25M, led by Macquarie Capital",
+"source": "https://prnewswire.com/news-releases/d-id-closes-25-million-funding-round-bringing-total-funding-for-the-creative-reality-company-to-48-million-301507986.html"
+}
 ]
 },
 {
@@ -2755,6 +3695,14 @@
 "body": "## Summary\n\nDecentralized identity (DID/SSI) infrastructure and services, maintainers of the Universal Resolver.",
 "sources": [
 "https://danubetech.com/"
+],
+"timeline": [
+{
+"date": "2019-10",
+"kind": "funding",
+"text": "Grant of $143K, led by U.S. DHS Science and Technology Directorate (SVIP)",
+"source": "https://coingeek.com/blockchain-firm-secures-143k-grant-from-us-homeland-security/"
+}
 ]
 },
 {
@@ -2773,6 +3721,20 @@
 "body": "## Notes\n\nCash-flow positive since 2023 after a $35M Series B (2023); ~$26M revenue in 2024 with ~80 law firm customers, and launched a Portfolio Platform (May 2026) letting plaintiffs' firms manage litigation like an investment portfolio.",
 "sources": [
 "Website: https://www.darrow.ai/"
+],
+"timeline": [
+{
+"date": "2020-06",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/rkeopxvkt"
+},
+{
+"date": "2023-09",
+"kind": "funding",
+"text": "Series B of $35M, led by Georgian",
+"source": "https://www.calcalistech.com/ctechnews/article/rkeopxvkt"
+}
 ]
 },
 {
@@ -2797,6 +3759,14 @@
 "body": "## Summary\n\nData security posture and governance platform that discovered sensitive data and monitored its use across cloud data stores.",
 "sources": [
 "https://www.wilmerhale.com/en/insights/news/20241016-dasera-closes-acquisition-by-netskope"
+],
+"timeline": [
+{
+"date": "2024-10",
+"kind": "exit",
+"text": "Acquired by Netskope",
+"source": "https://www.wilmerhale.com/en/insights/news/20241016-dasera-closes-acquisition-by-netskope"
+}
 ]
 },
 {
@@ -2839,6 +3809,26 @@
 "sources": [
 "https://www.entrepreneur.com/en-in/news-and-trends/data-safeguard-bhagva-and-lets-try-raise-fresh-funding/489762",
 "https://www.datasafeguard.ai"
+],
+"timeline": [
+{
+"date": "2021-06",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.thesaasnews.com/news/data-safeguard-secures-seed-round/"
+},
+{
+"date": "2023-07",
+"kind": "funding",
+"text": "Seed round, led by FFB Bank",
+"source": "https://www.thesaasnews.com/news/data-safeguard-secures-seed-round/"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Seed round, led by Auxano Capital",
+"source": "https://india.entrepreneur.com/news-and-trends/data-safeguard-bhagva-and-lets-try-raise-fresh-funding/489762"
+}
 ]
 },
 {
@@ -2863,6 +3853,14 @@
 "sources": [
 "https://data443.com",
 "https://www.data443.com/gdpr-framework/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "1998-05",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226016943/form10-k.htm"
+}
 ]
 },
 {
@@ -2910,6 +3908,31 @@
 "sources": [
 "https://venturebeat.com/ai/datagen-emerges-from-stealth-with-18-5m-to-create-synthetic-datasets-for-computer-vision-models",
 "https://www.calcalistech.com/articles/0,7340,L-3899272,00.html"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://en.globes.co.il/en/article-israeli-simulated-data-co-datagen-raises-50m-1001406953"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Series A of $18.5M, led by Viola Ventures and TLV Partners",
+"source": "https://fortune.com/2021/03/16/artificial-intelligence-startups-datagen-ai-synthetic-data-training-israeli-companies/"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Series B of $50M, led by Scale Venture Partners",
+"source": "https://en.globes.co.il/en/article-israeli-simulated-data-co-datagen-raises-50m-1001406953"
+},
+{
+"date": "2023",
+"kind": "exit",
+"text": "Shut down"
+}
 ]
 },
 {
@@ -2952,6 +3975,14 @@
 "https://techcrunch.com/2020/03/26/dataguard-which-provides-gdpr-and-privacy-compliance-as-a-service-raises-20m/",
 "https://tech.eu/2022/09/22/as-demand-for-compliance-and-security-soar-dataguard-tops-up-with-eur61-million",
 "https://www.dataguard.com"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.dataguard.com/about-us"
+}
 ]
 },
 {
@@ -2993,6 +4024,14 @@
 "sources": [
 "https://e27.co/wavemaker-ventures-leads-us4m-round-in-new-zealand-data-privacy-startup-datamasque-20260605/",
 "https://www.datamasque.com"
+],
+"timeline": [
+{
+"date": "2026-06",
+"kind": "funding",
+"text": "Funding round of $4M, led by Wavemaker Ventures",
+"source": "https://e27.co/wavemaker-ventures-leads-us4m-round-in-new-zealand-data-privacy-startup-datamasque-20260605/"
+}
 ]
 },
 {
@@ -3105,6 +4144,13 @@
 "body": "## Summary\n\nAI data discovery and classification.",
 "sources": [
 "https://www.proofpoint.com/us/products/data-security-posture-management"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "exit",
+"text": "Acquired by Proofpoint"
+}
 ]
 },
 {
@@ -3127,6 +4173,19 @@
 "body": "## Notes\n\nRaised a $6M seed round in Feb 2021 (TPY Capital, F2) for enterprise synthetic data and shut down around 2023.",
 "sources": [
 "Website: https://www.datomize.com/"
+],
+"timeline": [
+{
+"date": "2021-02",
+"kind": "funding",
+"text": "Seed round of $6M, led by TPY Capital",
+"source": "https://en.globes.co.il/en/article-1001359510"
+},
+{
+"date": "2023",
+"kind": "exit",
+"text": "Shut down"
+}
 ]
 },
 {
@@ -3199,6 +4258,14 @@
 "sources": [
 "https://aidirectory.industry.gov.au/organisation/deidentified",
 "https://deidentified.com.au"
+],
+"timeline": [
+{
+"date": "2025-06",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://abr.business.gov.au/ABN/View?abn=38687802133"
+}
 ]
 },
 {
@@ -3220,6 +4287,14 @@
 "sources": [
 "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026",
 "https://joindeleteme.com"
+],
+"timeline": [
+{
+"date": "2010",
+"kind": "founded",
+"text": "Founded",
+"source": "https://joindeleteme.com/about/"
+}
 ]
 },
 {
@@ -3288,6 +4363,44 @@
 "sources": [
 "https://www.digitaltoday.co.kr/en/view/51406/desilo-launches-commercial-homomorphic-encryption-software-based-on-gl-scheme",
 "https://desilo.ai"
+],
+"timeline": [
+{
+"date": "2020-02",
+"kind": "founded",
+"text": "Founded",
+"source": "https://desilo.ai/about"
+},
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://desilo.ai/about"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Series A",
+"source": "https://desilo.ai/about"
+},
+{
+"date": "2023-05",
+"kind": "funding",
+"text": "Series A",
+"source": "https://desilo.ai/about"
+},
+{
+"date": "2024-03",
+"kind": "funding",
+"text": "Series A",
+"source": "https://desilo.ai/about"
+},
+{
+"date": "2026-09",
+"kind": "funding",
+"text": "Grant, led by TIPS (Korea Ministry of SMEs and Startups) deep-tech track",
+"source": "https://desilo.ai/about"
+}
 ]
 },
 {
@@ -3329,6 +4442,20 @@
 "body": "",
 "sources": [
 "https://didit.me/blog/mena-data-privacy-laws-guide-ar/"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded",
+"source": "https://didit.me/about-us"
+},
+{
+"date": "2026-05",
+"kind": "funding",
+"text": "Seed round of $6M",
+"source": "https://didit.me/blog/didit-7-5m-seed-infrastructure-identity-fraud/"
+}
 ]
 },
 {
@@ -3370,6 +4497,32 @@
 "sources": [
 "Website: https://www.dig.security",
 "https://www.paloaltonetworks.com/prisma/cloud/cloud-data-security"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.dig.security/post/2-dig-security-secures-34-million-series-a-investment-led-by-signalfire-to-deliver-real-time-data-security-for-the-cloud"
+},
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Seed round of $11M",
+"source": "https://techcrunch.com/2022/09/14/dig-scoops-up-34m-to-tackle-the-fragmented-world-of-cloud-data-security"
+},
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Series A of $34M, led by SignalFire",
+"source": "https://prnewswire.com/il/news-releases/dig-security-secures-34-million-series-a-investment-led-by-signalfire-to-deliver-real-time-data-security-for-the-cloud-301624018.html"
+},
+{
+"date": "2023-10",
+"kind": "exit",
+"text": "Acquired by Palo Alto Networks for $255M (closed 2023-12)",
+"source": "https://www.paloaltonetworks.com/company/press/2023/palo-alto-networks-completes-acquisition-of-dig-security"
+}
 ]
 },
 {
@@ -3435,6 +4588,14 @@
 "body": "## Summary\n\nVerifiable-credential platform (Truvera) for issuing and verifying reusable digital identity credentials.",
 "sources": [
 "https://www.dock.io/"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.dock.io/about"
+}
 ]
 },
 {
@@ -3478,6 +4639,20 @@
 "sources": [
 "https://www.finextra.com/pressarticle/74725/swedish-regtech-dporganizer-closes-3-million-series-a-extension-round-led-by-paladin",
 "https://www.dporganizer.com"
+],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.finextra.com/pressarticle/74725/swedish-regtech-dporganizer-closes-3-million-series-a-extension-round-led-by-paladin"
+},
+{
+"date": "2018",
+"kind": "funding",
+"text": "Series A of €3M, led by Paladin Capital Group",
+"source": "https://www.finextra.com/pressarticle/74725/swedish-regtech-dporganizer-closes-3-million-series-a-extension-round-led-by-paladin"
+}
 ]
 },
 {
@@ -3502,6 +4677,32 @@
 "body": "## Notes\n\nStill operating and expanding: after the LG Technology Ventures-led $30M Series B (2021, ~$63M total raised), it won a $6M ARPA-H health-equity award (2024), partnered with Optalysys on FHE acceleration (Jan 2026), and added NVIDIA/Google Cloud collaborations plus native Flower federated-learning support for privacy-preserving enterprise AI.",
 "sources": [
 "Website: https://dualitytech.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://dualitytech.com/blog/seriesb/"
+},
+{
+"date": "2019-10",
+"kind": "funding",
+"text": "Series A of $16M, led by Intel Capital",
+"source": "https://dualitytech.com/resource-hub/news/duality-a-security-startup-co-founded-by-the-creator-of-homomorphic-encryption-raises-16m/"
+},
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Series B of $30M, led by LG Technology Ventures",
+"source": "https://dualitytech.com/blog/seriesb/"
+},
+{
+"date": "2026-07",
+"kind": "funding",
+"text": "Funding round, led by NSSIF (UK National Security Strategic Investment Fund)",
+"source": "https://dualitytech.com/blog/nssif-invests-as-duality-technologies-accelerates-into-its-next-phase-of-growth/"
+}
 ]
 },
 {
@@ -3521,6 +4722,14 @@
 "body": "## Notes\n\nBenefiting from backlash to Google's AI-first search redesign: app installs up ~30% (May 2026) and no-AI search traffic roughly tripled, prompting launch of 'no-AI' browser extensions (June 2026) alongside its optional privacy-focused Duck.ai chat.",
 "sources": [
 "Website: https://duckduckgo.com/"
+],
+"timeline": [
+{
+"date": "2008-09",
+"kind": "founded",
+"text": "Launched",
+"source": "https://duckduckgo.com/about"
+}
 ]
 },
 {
@@ -3640,6 +4849,14 @@
 "body": "## Summary\n\nOpen-source confidential computing (Constellation, Continuum AI).",
 "sources": [
 "Website: https://www.edgeless.systems"
+],
+"timeline": [
+{
+"date": "2023-03",
+"kind": "funding",
+"text": "Seed round of €5M, led by SquareOne",
+"source": "https://www.edgeless.systems/edgeless-systems-raises-5m-to-advance-confidential-computing"
+}
 ]
 },
 {
@@ -3660,6 +4877,20 @@
 "body": "## Summary\n\nCookie consent management platform for KVKK and GDPR compliance.",
 "sources": [
 "https://efilli.com/"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://efilli.com/hakkimizda"
+},
+{
+"date": "2019",
+"kind": "funding",
+"text": "Grant, led by KOSGEB (ARGE-Inovasyon programme)",
+"source": "https://efilli.com/hakkimizda"
+}
 ]
 },
 {
@@ -3680,6 +4911,38 @@
 "body": "",
 "sources": [
 "https://element.io/en"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://element.io/about"
+},
+{
+"date": "2018-01",
+"kind": "funding",
+"text": "Funding round of $5M, led by Status",
+"source": "https://techcrunch.com/2019/10/10/new-vector-scores-8-5m-to-plug-more-users-into-its-open-decentralized-messaging-matrix/"
+},
+{
+"date": "2019-10",
+"kind": "funding",
+"text": "Series A of $8.5M, led by Notion Capital",
+"source": "https://element.io/blog/8-5m-to-accelerate-matrix/"
+},
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Series A of $4.6M, led by Automattic",
+"source": "https://www.itpro.com/marketing-comms/instant-messaging-im/355766/automattic-makes-a-46m-strategic-investment-in-new"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Series B of $30M, led by Protocol Labs and Metaplanet",
+"source": "https://element.io/blog/element-raises-30m-as-matrix-explodes/"
+}
 ]
 },
 {
@@ -3709,6 +4972,20 @@
 "sources": [
 "https://tech.eu/2026/02/03/enclaive-closes-eur41m-round-focused-on-multi-cloud-confidential-computing/",
 "https://www.enclaive.io"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techfundingnews.com/join-capital-apex-lead-e4-1m-into-berlin-confidential-compute-startup-enclaive/"
+},
+{
+"date": "2026-02",
+"kind": "funding",
+"text": "Seed round of €4.1M, led by Join Capital and Amadeus APEX Technology Fund",
+"source": "https://tech.eu/2026/02/03/enclaive-closes-eur41m-round-focused-on-multi-cloud-confidential-computing/"
+}
 ]
 },
 {
@@ -3730,6 +5007,20 @@
 "sources": [
 "https://www.remio.ai/post/enigmata-ai-encryption-raises-6-5-million-but-its-biggest-claims-still-need-proo",
 "https://enigmata.xyz"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.prnewswire.com/news-releases/enigmata-emerges-from-stealth-with-6-5-million-to-let-ai-learn-without-exposing-sensitive-data-302875807.html"
+},
+{
+"date": "2026-09",
+"kind": "funding",
+"text": "Seed round of $6.5M, led by Blockchange Ventures",
+"source": "https://www.prnewswire.com/news-releases/enigmata-emerges-from-stealth-with-6-5-million-to-let-ai-learn-without-exposing-sensitive-data-302875807.html"
+}
 ]
 },
 {
@@ -3748,6 +5039,14 @@
 "body": "## Summary\n\nEnd-to-end encrypted photo storage and two-factor authentication app.",
 "sources": [
 "https://ente.com"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.ente.io/press"
+}
 ]
 },
 {
@@ -3901,6 +5200,20 @@
 "sources": [
 "Website: https://www.eureka.security",
 "https://www.tenable.com/cloud-security/solutions/dspm"
+],
+"timeline": [
+{
+"date": "2022-01",
+"kind": "funding",
+"text": "Seed round of $8M, led by YL Ventures",
+"source": "https://www.businesswire.com/news/home/20220112005035/en/"
+},
+{
+"date": "2024-06",
+"kind": "exit",
+"text": "Acquired by Tenable",
+"source": "https://www.tenable.com/press-releases/tenable-to-acquire-eureka-security-to-add-data-security-posture-management-to-its-cloud-security-platform"
+}
 ]
 },
 {
@@ -3926,6 +5239,26 @@
 "sources": [
 "https://www.eu-startups.com/2026/03/irish-founded-startup-evervault-raises-e21-million-to-advance-encrypted-data-orchestration/",
 "https://evervault.com"
+],
+"timeline": [
+{
+"date": "2019-10",
+"kind": "funding",
+"text": "Seed round of $3.2M, led by Sequoia Capital",
+"source": "https://evervault.com/blog/evervault-announces-seed"
+},
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Series A of $16.4M, led by Index Ventures",
+"source": "https://evervault.com/blog/evervault-announces-series-a"
+},
+{
+"date": "2026-03",
+"kind": "funding",
+"text": "Series B of $25M, led by Ribbit Capital",
+"source": "https://evervault.com/blog/series-b"
+}
 ]
 },
 {
@@ -3947,6 +5280,13 @@
 "sources": [
 "https://www.globenewswire.com/press-release/saas-based-digital-experience-management-company-crownpeak-acquires-leading-digital-2228449.htm",
 "https://www.crownpeak.com/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "exit",
+"text": "Acquired by Crownpeak"
+}
 ]
 },
 {
@@ -3992,6 +5332,14 @@
 "body": "## Summary\n\nDecentralized digital identity (SSI) and verifiable-credential solutions.",
 "sources": [
 "https://extrimian.io/"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://extrimian.io/about-us/"
+}
 ]
 },
 {
@@ -4015,6 +5363,14 @@
 "body": "## Summary\n\nAI-driven video redaction software.",
 "sources": [
 "https://facit.ai"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://facit.ai/about"
+}
 ]
 },
 {
@@ -4038,6 +5394,20 @@
 "body": "## Notes\n\nFounded 2021 by Samuel Cohen (LSE PhD); ~$10.5M raised incl. $8M seed led by Maverick Ventures Israel (May 2024); partnerships with IFOP and BVA; customers incl. L'Oreal, T-Mobile.",
 "sources": [
 "Website: https://fairgen.ai"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2024/05/09/fairgen-boosts-survey-results-using-synthetic-data-and-ai-generated-responses/"
+},
+{
+"date": "2024-05",
+"kind": "funding",
+"text": "Seed round of $5.5M, led by Maverick Ventures Israel",
+"source": "https://techcrunch.com/2024/05/09/fairgen-boosts-survey-results-using-synthetic-data-and-ai-generated-responses/"
+}
 ]
 },
 {
@@ -4061,6 +5431,32 @@
 "body": "## Summary\n\nMonitors client-side scripts and trackers on websites to keep them compliant with privacy and security rules (CCPA, CIPA, HIPAA, PCI DSS).",
 "sources": [
 "https://www.feroot.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.securityweek.com/web-application-security-startup-feroot-banks-11-million-seed-funding/"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Seed round of $2.5M",
+"source": "https://www.feroot.com/news/y-combinator-backed-feroot-security-raises-2-5m-seed-funding-and-adds-new-advisors/"
+},
+{
+"date": "2022-02",
+"kind": "funding",
+"text": "Seed round of $11M, led by True Ventures",
+"source": "https://www.feroot.com/news/feroot-raises-11-million-to-protect-against-website-app-vulnerabilities"
+},
+{
+"date": "2025-11",
+"kind": "funding",
+"text": "Series A of $14M, led by True Ventures",
+"source": "https://www.feroot.com/news/feroot-security-raises-14m-series-a-to-scale-ai-powered-compliance-platform-protecting-websites-and-applications"
+}
 ]
 },
 {
@@ -4113,6 +5509,31 @@
 "https://www.prnewswire.com/news-releases/tandem-by-offchain-labs-makes-strategic-investment-in-fhenix-bringing-fhe-to-blockchain-302411501.html (Tandem strategic investment, Mar 2025, 2026-11-24)",
 "https://finbold.com/fhenix-acquires-sunscreen-and-names-founder-ravital-solomon-to-lead-research/ (Sunscreen acquisition, Jul 2026, 2026-11-24)",
 "https://www.fhenix.io/blog/what-is-fhenix (company facts: HQ, team size, founders, investors, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded"
+},
+{
+"date": "2023-09",
+"kind": "funding",
+"text": "Seed round of $7M, led by Multicoin Capital and Collider Ventures",
+"source": "https://www.calcalistech.com/ctechnews/article/hyyvm3tkp"
+},
+{
+"date": "2024-06",
+"kind": "funding",
+"text": "Series A of $15M, led by Hack VC",
+"source": "https://www.calcalistech.com/ctechnews/article/rj6kurnbc"
+},
+{
+"date": "2025-03",
+"kind": "funding",
+"text": "Funding round, led by Tandem (Offchain Labs)",
+"source": "https://www.prnewswire.com/news-releases/tandem-by-offchain-labs-makes-strategic-investment-in-fhenix-bringing-fhe-to-blockchain-302411501.html"
+}
 ]
 },
 {
@@ -4136,6 +5557,14 @@
 "body": "## Summary\n\nDecentralized identity and verifiable-credential platform for citizen and enterprise services in Thailand.",
 "sources": [
 "https://finema.co/"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://finema.co/company/our-story"
+}
 ]
 },
 {
@@ -4201,6 +5630,13 @@
 "sources": [
 "Website: https://www.flowsecurity.com",
 "https://www.crowdstrike.com/en-us/platform/data-security/cloud-data-security/"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "exit",
+"text": "Acquired by CrowdStrike"
+}
 ]
 },
 {
@@ -4224,6 +5660,20 @@
 "body": "## Summary\n\nConfidential computing and key management.",
 "sources": [
 "Website: https://www.fortanix.com"
+],
+"timeline": [
+{
+"date": "2019-01",
+"kind": "funding",
+"text": "Series B of $23M, led by Intel Capital",
+"source": "https://www.fortanix.com/company/pr/2019/01/fortanix-raises-series-b-led-by-intel-capital"
+},
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Series C of $90M, led by Goldman Sachs Asset Management (Growth Equity)",
+"source": "https://www.fortanix.com/company/pr/2022/09/fortanix-raises-90m-in-series-c-funding-led-by-goldman-sachs-asset-management-to-accelerate-leadership-in-the-data-security-market"
+}
 ]
 },
 {
@@ -4304,6 +5754,14 @@
 "body": "## Summary\n\nData compliance software for GDPR and privacy management. Founded 2018.",
 "sources": [
 "https://www.gdprregister.eu"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.gdprregister.eu/about/"
+}
 ]
 },
 {
@@ -4365,6 +5823,20 @@
 "body": "## Summary\n\nTracker blocker and private search.",
 "sources": [
 "Website: https://www.ghostery.com"
+],
+"timeline": [
+{
+"date": "2009",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.ghostery.com/faq"
+},
+{
+"date": "2010-11",
+"kind": "funding",
+"text": "Funding round of $9.5M, led by Warburg Pincus",
+"source": "https://www.mediapost.com/publications/article/140002/better-advertising-betters-industry-assurance-by.html"
+}
 ]
 },
 {
@@ -4447,6 +5919,14 @@
 "body": "## Summary\n\nConsent management platform with first-party data and identity management.",
 "sources": [
 "https://www.gravito.net/"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.gravito.net/"
+}
 ]
 },
 {
@@ -4473,6 +5953,14 @@
 "sources": [
 "Website: https://gretel.ai",
 "https://www.nvidia.com/en-us/use-cases/synthetic-data-generation-for-agentic-ai/"
+],
+"timeline": [
+{
+"date": "2025-03",
+"kind": "exit",
+"text": "Acquired by NVIDIA",
+"source": "https://techcrunch.com/2025/03/19/nvidia-reportedly-acquires-synthetic-data-startup-gretel/"
+}
 ]
 },
 {
@@ -4511,7 +5999,15 @@
 "verification_note": "Acquired by LiveRamp (2024); habu.io is for sale and no acquirer page was found.",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nData clean room software.",
-"sources": []
+"sources": [],
+"timeline": [
+{
+"date": "2024-01",
+"kind": "exit",
+"text": "Acquired by LiveRamp for $200M",
+"source": "https://www.sec.gov/Archives/edgar/data/733269/000110465924004503/tm243478d1_ex99-1.htm"
+}
+]
 },
 {
 "slug": "harbr",
@@ -4533,6 +6029,26 @@
 "sources": [
 "https://techcrunch.com/?p=2038421",
 "https://web.harbr.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Launched",
+"source": "https://techcrunch.com/2020/11/16/harbr-raises-38-5m-to-help-enterprises-exchange-and-share-big-data-troves-securely/"
+},
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Seed round of $6.5M, led by Boldstart Ventures",
+"source": "https://techcrunch.com/2020/05/07/harbr-emerges-from-stealth-to-help-build-online-data-marketplaces"
+},
+{
+"date": "2020-11",
+"kind": "funding",
+"text": "Series A of $38.5M, led by Dawn Capital and Tiger Global Management",
+"source": "https://techcrunch.com/2020/11/16/harbr-raises-38-5m-to-help-enterprises-exchange-and-share-big-data-troves-securely/"
+}
 ]
 },
 {
@@ -4601,6 +6117,20 @@
 "body": "## Notes\n\nSAS acquired London-based Hazy's synthetic data software in Nov 2024 (price undisclosed) and integrated the technology into its generative AI portfolio (SAS Data Maker); the standalone hazy.com site is gone and the domain is now parked for sale.",
 "sources": [
 "https://www.sas.com/en_us/software/data-maker.html"
+],
+"timeline": [
+{
+"date": "2017-06",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://find-and-update.company-information.service.gov.uk/company/10804708"
+},
+{
+"date": "2024-11",
+"kind": "exit",
+"text": "Acquired by SAS",
+"source": "https://www.sas.com/en_us/news/press-releases/2024/november/hazy-syntheticdata.html"
+}
 ]
 },
 {
@@ -4624,6 +6154,20 @@
 "body": "## Summary\n\nDatabase security and dynamic data masking for cloud databases.",
 "sources": [
 "https://siliconangle.com/2016/12/28/huawei-acquires-israeli-database-security-startup-hexatier-42m/"
+],
+"timeline": [
+{
+"date": "2009",
+"kind": "founded",
+"text": "Founded",
+"source": "https://siliconangle.com/2016/12/28/huawei-acquires-israeli-database-security-startup-hexatier-42m/"
+},
+{
+"date": "2016-12",
+"kind": "exit",
+"text": "Acquired by Huawei for a reported $42M",
+"source": "https://siliconangle.com/2016/12/28/huawei-acquires-israeli-database-security-startup-hexatier-42m/"
+}
 ]
 },
 {
@@ -4645,6 +6189,26 @@
 "sources": [
 "https://www.eu-startups.com/2022/09/berlin-based-heydata-welcomes-e3-3-million-investment-to-scale-its-compliance-software-solution/",
 "https://heydata.eu/en"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://heydata.eu/en/about-us"
+},
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Seed round of €3.3M, led by Ten VC",
+"source": "https://www.crowdfundinsider.com/2022/09/196052-berlins-compliance-firm-heydata-finalizes-e3-3-m-seed-round/"
+},
+{
+"date": "2026-01",
+"kind": "funding",
+"text": "Series A of $16.5M, led by Riverside Acceleration Capital",
+"source": "https://heydata.eu/en/magazine/our-series-a-milestone"
+}
 ]
 },
 {
@@ -4693,6 +6257,14 @@
 "sources": [
 "https://hounddog.ai",
 "https://hounddog.ai/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2024-05",
+"kind": "funding",
+"text": "Seed round of $3.1M, led by E14, Mozilla Ventures and ex/ante",
+"source": "https://www.prweb.com/releases/hounddogai-closes-seed-round-launches-ai-powered-code-scanner-to-identify-sensitive-data-exposures-during-development-while-slashing-compliance-costs-302152475.html"
+}
 ]
 },
 {
@@ -4714,6 +6286,14 @@
 "sources": [
 "https://hu-manity.co",
 "https://cookie-compliance.co/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://hu-manity.co"
+}
 ]
 },
 {
@@ -4740,6 +6320,26 @@
 "sources": [
 "https://globalventuring.com/university/huakong-tsingjiao-checks-off-78m-series-b/",
 "https://www.tsingj.com"
+],
+"timeline": [
+{
+"date": "2018-09",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://pitchhub.36kr.com/project/1678322155353097"
+},
+{
+"date": "2019-09",
+"kind": "funding",
+"text": "Funding round, led by Hong Kong Exchanges and Clearing",
+"source": "https://globalventuring.com/university/huakong-tsingjiao-checks-off-78m-series-b/"
+},
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Series B of CN¥500M",
+"source": "https://globalventuring.com/university/huakong-tsingjiao-checks-off-78m-series-b/"
+}
 ]
 },
 {
@@ -4764,6 +6364,26 @@
 "sources": [
 "Website: https://hubsecurity.com",
 "https://hub-technologies.com/"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://prnewswire.com/news-releases/hub-security-developer-of-confidential-computing-solutions-for-enterprises--governments-to-become-publicly-traded-on-nasdaq-through-business-combination-with-mount-rainier-acquisition-corp-301508819.html"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Growth round of $50M",
+"source": "https://en.globes.co.il/en/article-ald-raises-50m-to-support-hub-security-merger-1001373278"
+},
+{
+"date": "2022-03",
+"kind": "funding",
+"text": "Growth round of $50M",
+"source": "https://prnewswire.com/news-releases/hub-security-developer-of-confidential-computing-solutions-for-enterprises--governments-to-become-publicly-traded-on-nasdaq-through-business-combination-with-mount-rainier-acquisition-corp-301508819.html"
+}
 ]
 },
 {
@@ -4785,6 +6405,14 @@
 "sources": [
 "https://iapp.org/news/b/ai-powered-digital-privacy-company-raises-4-million-in-seed-funding",
 "https://www.gethush.ai"
+],
+"timeline": [
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Seed round of $4M, led by Greycroft",
+"source": "https://prnewswire.com/news-releases/premium-privacy-service-hush-announces-4-million-capital-raise-led-by-greycroft-301626048.html"
+}
 ]
 },
 {
@@ -4809,6 +6437,14 @@
 "body": "## Summary\n\nDigital identity, mobile ID and EUDI wallet solutions for governments and enterprises.",
 "sources": [
 "https://www.idakto.com/"
+],
+"timeline": [
+{
+"date": "2019-06",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.idakto.com/our-mission/"
+}
 ]
 },
 {
@@ -4832,6 +6468,20 @@
 "body": "## Notes\n\nAcquired by identity-verification firm Incode in June 2026 (undisclosed sum) after raising ~$50M; Incode is making the peer-to-peer, zero-data-sharing validation network the centerpiece of a $100M investment in privacy-first identity/fraud-prevention infrastructure, so the technology lives on under Incode.",
 "sources": [
 "Website: https://identiq.com"
+],
+"timeline": [
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Series A of $47M, led by Insight Partners and Entrée Capital",
+"source": "https://techcrunch.com/2021/03/03/identiq-fraud-prevention-series-a/"
+},
+{
+"date": "2026-06",
+"kind": "exit",
+"text": "Acquired by Incode",
+"source": "https://www.incode.com/blog/incode-identiq-acquisition"
+}
 ]
 },
 {
@@ -4852,6 +6502,14 @@
 "body": "## Summary\n\nAccess-policy and real-time consent/delegation platform for healthcare and public-sector data access.",
 "sources": [
 "https://www.identos.com/"
+],
+"timeline": [
+{
+"date": "2026-07",
+"kind": "funding",
+"text": "Grant of C$1M, led by Ontario Life Sciences Scale-Up Fund",
+"source": "https://www.identos.com/news"
+}
 ]
 },
 {
@@ -4873,6 +6531,38 @@
 "sources": [
 "https://m.thewire.in/article/ptiprnews/idfy-wins-meity-negd-dpdp-innovation-challenge-as-india-moves-closer-to-privacy-enforcement",
 "https://www.idfy.com"
+],
+"timeline": [
+{
+"date": "2011",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.idfy.com/idfy-story/"
+},
+{
+"date": "2015-08",
+"kind": "funding",
+"text": "Funding round of $3M",
+"source": "https://www.vccircle.com/exclusive-background-verification-firm-idfy-bags-3-mn-from-nea-others"
+},
+{
+"date": "2020-08",
+"kind": "funding",
+"text": "Funding round of $2M",
+"source": "https://inc42.com/buzz/exclusive-online-fraud-detection-platform-idfy-bags-2-mn-from-existing-investors/"
+},
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Series D of ₹860M, led by TransUnion and Blume Ventures",
+"source": "https://timesofindia.indiatimes.com/city/bengaluru/verification-co-idfy-raises-86-crore/articleshow/87192225.cms"
+},
+{
+"date": "2024-03",
+"kind": "funding",
+"text": "Growth round of $27M",
+"source": "https://entrackr.com/2024/03/id-verification-platform-idfy-raises-27-mn-in-primary-and-secondary/"
+}
 ]
 },
 {
@@ -4894,6 +6584,20 @@
 "body": "## Summary\n\nConsumer identity theft protection, privacy and data-breach response services.",
 "sources": [
 "https://idx.us"
+],
+"timeline": [
+{
+"date": "2003",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.kingswood-capital.com/kingswood-capital-management-acquires-idx-a-leading-provider-of-data-breach-response-services-and-digital-privacy-protection/"
+},
+{
+"date": "2022-08",
+"kind": "exit",
+"text": "Acquired by ZeroFox",
+"source": "https://www.zerofox.com/press-release/zerofox-goes-public/"
+}
 ]
 },
 {
@@ -4937,6 +6641,14 @@
 "body": "## Summary\n\nCookie consent platform for small businesses.",
 "sources": [
 "https://illow.freshdesk.com/support/solutions/articles/73000645014-illow-services-to-cease-as-of-january-31-2025"
+],
+"timeline": [
+{
+"date": "2024-12",
+"kind": "exit",
+"text": "Acquired by BigID",
+"source": "http://web.archive.org/web/20250202184841/https://illow.freshdesk.com/support/solutions/articles/73000645014-illow-services-to-cease-as-of-january-31-2025"
+}
 ]
 },
 {
@@ -4956,6 +6668,38 @@
 "body": "## Notes\n\nRemains independent (last raise: $100M Series E, 2022); launched Immuta AI and an AI Copilot for governance (March 2025) and new automated data provisioning capabilities plus Immuta Marketplace GA (Oct 2025).",
 "sources": [
 "Website: https://www.immuta.com/"
+],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2022/06/08/data-governance-startup-immuta-lands-100m-to-pursue-acquisitions/"
+},
+{
+"date": "2018",
+"kind": "funding",
+"text": "Series B of $20M",
+"source": "https://venturebeat.com/business/cloud-governance-and-compliance-startup-immuta-raises-90m/"
+},
+{
+"date": "2020-06",
+"kind": "funding",
+"text": "Series C of $40M",
+"source": "https://venturebeat.com/business/cloud-governance-and-compliance-startup-immuta-raises-90m/"
+},
+{
+"date": "2021-05",
+"kind": "funding",
+"text": "Series D of $90M",
+"source": "https://venturebeat.com/business/cloud-governance-and-compliance-startup-immuta-raises-90m/"
+},
+{
+"date": "2022-06",
+"kind": "funding",
+"text": "Series E of $100M, led by NightDragon",
+"source": "https://techcrunch.com/2022/06/08/data-governance-startup-immuta-lands-100m-to-pursue-acquisitions/"
+}
 ]
 },
 {
@@ -4977,6 +6721,14 @@
 "body": "## Summary\n\nData and application security, including database activity monitoring and data discovery.",
 "sources": [
 "Website: https://www.imperva.com"
+],
+"timeline": [
+{
+"date": "2023-07",
+"kind": "exit",
+"text": "Acquired by Thales for $3.6B (closed 2023-12)",
+"source": "https://www.crn.com/news/security/thales-to-focus-on-securing-apps-data-with-closing-of-imperva-acquisition"
+}
 ]
 },
 {
@@ -5002,6 +6754,26 @@
 "sources": [
 "https://www.inco.org/",
 "https://www.theblock.co/post/278316/inco-raise-testnet (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2023-08",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.theblock.co/news/deals/2024-02-21-inco-raise-testnet-278316"
+},
+{
+"date": "2024-02",
+"kind": "funding",
+"text": "Seed round of $4.5M, led by 1kx",
+"source": "https://www.theblock.co/news/deals/2024-02-21-inco-raise-testnet-278316"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Funding round of $5M, led by a16z Crypto Startup Accelerator (CSX)",
+"source": "https://www.inco.org/blog/inco-raises-5m-to-accelerate-development-of-confidentiality-layer-for-blockchains"
+}
 ]
 },
 {
@@ -5021,6 +6793,14 @@
 "body": "## Notes\n\nSurfshark-built data removal service (Nord Security family) now covering 420+ data brokers; added Custom Removals in 2025 and passed an independent Deloitte audit (Aug 2025) verifying 245M+ successful removals.",
 "sources": [
 "Website: https://incogni.com/"
+],
+"timeline": [
+{
+"date": "2021-09",
+"kind": "founded",
+"text": "Founded",
+"source": "https://incogni.com/about-us"
+}
 ]
 },
 {
@@ -5041,6 +6821,32 @@
 "body": "## Summary\n\nData residency platform that keeps regulated data in-country, including for AI applications.",
 "sources": [
 "https://incountry.com"
+],
+"timeline": [
+{
+"date": "2019-05",
+"kind": "funding",
+"text": "Seed round of $7M, led by Felicis Ventures",
+"source": "https://techcrunch.com/2019/05/02/incountry-raises-7m-to-help-multinationals-store-private-data-in-countries-of-origin"
+},
+{
+"date": "2019-07",
+"kind": "funding",
+"text": "Series A of $15M, led by Arbor Ventures, Global Founders Capital and Mubadala",
+"source": "https://siliconangle.com/2019/07/18/data-residency-compliance-firm-incountry-raises-15m/"
+},
+{
+"date": "2020-09",
+"kind": "funding",
+"text": "Funding round of $18M, led by Caffeinated Capital and Mubadala",
+"source": "https://techcrunch.com/2020/09/01/incountry-raises-18m-more-to-help-saas-companies-store-data-locally"
+},
+{
+"date": "2025-09",
+"kind": "funding",
+"text": "Funding round of $10M, led by Arbor Ventures",
+"source": "https://incountry.com/press-releases/incountry-raises-10-million-in-funding-and-launches-agentcloak-ai-agent-data-protection/"
+}
 ]
 },
 {
@@ -5062,6 +6868,38 @@
 "body": "## Summary\n\nDecentralized data clean room.",
 "sources": [
 "Website: https://www.infosum.com"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.infosum.com/blog/infosum-raises-65-million-series-b-to-build-the-next-generation-of-data-collaboration"
+},
+{
+"date": "2020-03",
+"kind": "funding",
+"text": "Funding round, led by Xandr",
+"source": "https://www.infosum.com/blog/xandr-invest-in-infosum-to-accelerate-product-rollout-and-international-expansion"
+},
+{
+"date": "2020-09",
+"kind": "funding",
+"text": "Series A of $15.1M, led by Upfront Ventures and IA Ventures",
+"source": "https://www.infosum.com/blog/infosum-raises-15-1-million-in-series-a-funding"
+},
+{
+"date": "2021-08",
+"kind": "funding",
+"text": "Series B of $65M, led by Chrysalis Investments",
+"source": "https://www.infosum.com/blog/infosum-raises-65-million-series-b-to-build-the-next-generation-of-data-collaboration"
+},
+{
+"date": "2025-04",
+"kind": "exit",
+"text": "Acquired by WPP",
+"source": "https://www.infosum.com/blog/wpp-acquires-infosum"
+}
 ]
 },
 {
@@ -5087,6 +6925,14 @@
 "sources": [
 "https://calcalistech.com/ctechnews/article/rju100ow2ml",
 "https://www.ingonyama.com"
+],
+"timeline": [
+{
+"date": "2024-01",
+"kind": "funding",
+"text": "Seed round of $21M, led by IOSG Ventures, Walden Catalyst Ventures and Geometry",
+"source": "https://www.ingonyama.com/post/ingonyama-seed-funding-announcement"
+}
 ]
 },
 {
@@ -5111,6 +6957,26 @@
 "body": "## Notes\n\nInpher's technology and core team were acquired by Arcium, a decentralized confidential-computing network, in Nov 2024; Inpher no longer operates independently and the inpher.io domain has since been taken over by unrelated third-party content.",
 "sources": [
 "https://www.arcium.com"
+],
+"timeline": [
+{
+"date": "2018-11",
+"kind": "funding",
+"text": "Series A of $10M, led by JPMorgan Chase",
+"source": "https://prnewswire.com/news-releases/jp-morgan-leads-usd-10-million-financing-in-leading-data-security-and-machine-learning-provider-inpher-300743090.html"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Funding round, led by Amazon Alexa Fund",
+"source": "https://prnewswire.com/news-releases/inpher-secures-strategic-investment-from-the-amazon-alexa-fund-for-consumer-data-protection-in-ai-301247732.html"
+},
+{
+"date": "2024-11",
+"kind": "exit",
+"text": "Team acquired by Arcium",
+"source": "https://www.arcium.com/articles/arcium-acquires-core-tech-and-team-from-inpher-supercharging-confidential-computing"
+}
 ]
 },
 {
@@ -5131,6 +6997,20 @@
 "body": "## Summary\n\nSolid personal data stores (Tim Berners-Lee).",
 "sources": [
 "Website: https://www.inrupt.com"
+],
+"timeline": [
+{
+"date": "2018-09",
+"kind": "founded",
+"text": "Launched",
+"source": "https://www.inrupt.com/blog/one-year-closer"
+},
+{
+"date": "2018-10",
+"kind": "funding",
+"text": "Funding round, led by Glasswing Ventures",
+"source": "https://www.inrupt.com/blog/inrupt-secures-glasswing-investment"
+}
 ]
 },
 {
@@ -5155,6 +7035,26 @@
 "sources": [
 "https://hitconsultant.net/2023/09/05/integral-real-time-compliance-life-sciences-funding",
 "https://www.useintegral.com"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://siliconangle.com/2023/09/05/digital-workflow-management-startup-integral-raises-6-9m/"
+},
+{
+"date": "2023-09",
+"kind": "funding",
+"text": "Seed round of $6.9M, led by Haystack, The General Partnership and Virtue Ventures",
+"source": "https://siliconangle.com/2023/09/05/digital-workflow-management-startup-integral-raises-6-9m/"
+},
+{
+"date": "2026-07",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://www.businesswire.com/news/home/20260701880811/en/Integral-Raises-to-Build-the-Independent-Privacy-Layer-for-the-Real-World-Data-Economy"
+}
 ]
 },
 {
@@ -5176,6 +7076,20 @@
 "sources": [
 "https://tech.eu/tag/privacy/",
 "https://internxt.com"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://internxt.com/about"
+},
+{
+"date": "2025-07",
+"kind": "funding",
+"text": "Funding round of €3.3M",
+"source": "https://tech.eu/2025/07/16/internxt-raises-eur33m-to-build-a-privacy-first-alternative-to-big-tech/"
+}
 ]
 },
 {
@@ -5221,6 +7135,14 @@
 "body": "## Summary\n\nData management software maker whose FieldShield/DarkShield products discover and mask PII across databases and files.",
 "sources": [
 "https://www.iri.com"
+],
+"timeline": [
+{
+"date": "1978",
+"kind": "founded",
+"text": "Founded",
+"source": "https://iri.com/company"
+}
 ]
 },
 {
@@ -5242,6 +7164,20 @@
 "sources": [
 "https://en.globes.co.il/en/article-israeli-biometric-security-co-ironvest-raises-23m-1001426713",
 "https://ironvest.com"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://ironvestcom.lovable.app/about"
+},
+{
+"date": "2022-10",
+"kind": "funding",
+"text": "Seed round of $23M, led by Accomplice",
+"source": "https://en.globes.co.il/en/article-israeli-biometric-security-co-ironvest-raises-23m-1001426713"
+}
 ]
 },
 {
@@ -5264,6 +7200,26 @@
 "sources": [
 "Website: https://www.iubenda.com",
 "https://www.iubenda.com/en/"
+],
+"timeline": [
+{
+"date": "2011-02",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.iubenda.com/var/iubenda-pr-06102011.pdf"
+},
+{
+"date": "2011-06",
+"kind": "funding",
+"text": "Seed round of $100K, led by Digital Investments SCA SICAR (advised by dPixel)",
+"source": "https://www.iubenda.com/var/iubenda-pr-06102011.pdf"
+},
+{
+"date": "2022-02",
+"kind": "exit",
+"text": "Acquired by team.blue for $67M",
+"source": "https://press.team.blue/209496-iubenda-joins-forces-with-team-blue"
+}
 ]
 },
 {
@@ -5284,6 +7240,14 @@
 "body": "## Summary\n\nPrivacy-focused VPN service.",
 "sources": [
 "https://www.ivpn.net"
+],
+"timeline": [
+{
+"date": "2009",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.ivpn.net/en/team/"
+}
 ]
 },
 {
@@ -5306,6 +7270,14 @@
 "https://en.globes.co.il/en/article-1001537099",
 "https://www.bloomberg.com/news/articles/2026-03-10/israel-s-jazz-raises-61-million-for-ai-data-loss-prevention",
 "https://jazz.security"
+],
+"timeline": [
+{
+"date": "2026-03",
+"kind": "funding",
+"text": "Series A of $61M, led by Glilot Capital Partners and Team8",
+"source": "https://en.globes.co.il/en/article-1001537099"
+}
 ]
 },
 {
@@ -5353,6 +7325,26 @@
 "body": "## Notes\n\nSecured $15M in growth capital from Trinity Capital in June 2025 to meet demand for agentic-AI data infrastructure (total ~$69M raised), and announced a strategic partnership with Rocket Software in Jan 2026 for mainframe test data management; named a Gartner Magic Quadrant Visionary for data integration for the third straight year in 2025.",
 "sources": [
 "Website: https://www.k2view.com"
+],
+"timeline": [
+{
+"date": "2009",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.k2view.com/company"
+},
+{
+"date": "2020-08",
+"kind": "funding",
+"text": "Funding round of $28M, led by Forestay Capital",
+"source": "https://www.k2view.com/news-blog/k2view-raises-28-million-to-accelerate-rapid-expansion-in-the-dataops-market"
+},
+{
+"date": "2025-06",
+"kind": "funding",
+"text": "Growth round of $15M, led by Trinity Capital",
+"source": "https://www.k2view.com/news-blog/k2view-secures-15m-to-fuel-the-next-generation-of-agentic-ai-powered-by-ai-ready-data"
+}
 ]
 },
 {
@@ -5375,6 +7367,26 @@
 "sources": [
 "https://keep.network",
 "https://keep.network/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "funding",
+"text": "Token sale of $12M",
+"source": "https://decrypt.co/24336/bitcoin-to-ethereum-bridge-raises-7-7-million-in-token-sale"
+},
+{
+"date": "2020-04",
+"kind": "funding",
+"text": "Token sale of $7.7M, led by Paradigm",
+"source": "https://www.theblock.co/post/60745/venture-production-studio-thesis-closes-a-7-7-million-funding-round-as-it-prepares-for-tbtcs-launch-in-april"
+},
+{
+"date": "2022-01",
+"kind": "exit",
+"text": "Merged with Threshold Network (merger with NuCypher)",
+"source": "https://medium.com/thresholddao/threshold-time-issue-001-january-2022-9559bf240fb9"
+}
 ]
 },
 {
@@ -5397,6 +7409,32 @@
 "https://www.eu-startups.com/2023/05/munich-based-kertos-secures-e4-million-to-enhance-automation-for-data-privacy-processes/",
 "https://cispa.de/en/transfer-and-outreach/startups-and-entrepreneurship/blog/blog-post/2023/kertos-seed",
 "https://www.kertos.io/en"
+],
+"timeline": [
+{
+"date": "2021-11",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.munich-startup.de/en/news/kertos-secures-4-million-euros-in-seed-round"
+},
+{
+"date": "2022-05",
+"kind": "funding",
+"text": "Pre-seed round of €1M, led by 10x Founders",
+"source": "https://tech.eu/2022/05/10/making-data-privacy-worries-a-thing-of-the-past-kertos-rakes-in-eur1-million-in-pre-seed-round/"
+},
+{
+"date": "2023-05",
+"kind": "funding",
+"text": "Seed round of €4M, led by Redstone / VR Ventures",
+"source": "https://www.munich-startup.de/en/news/kertos-secures-4-million-euros-in-seed-round"
+},
+{
+"date": "2025-09",
+"kind": "funding",
+"text": "Series A of €14M, led by Portage",
+"source": "https://www.munich-startup.de/en/news/kertos-secures-14-million-euros"
+}
 ]
 },
 {
@@ -5439,6 +7477,20 @@
 "sources": [
 "https://www.pingidentity.com/en/product/pingone-recognize.html",
 "https://press.pingidentity.com/2026-01-07-Ping-Identity-Marks-Digital-Trust-Milestone-with-Zero-Knowledge-Biometrics-in-the-Age-of-AI"
+],
+"timeline": [
+{
+"date": "2018-05",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://find-and-update.company-information.service.gov.uk/company/11362854"
+},
+{
+"date": "2025-12",
+"kind": "exit",
+"text": "Acquired by Ping Identity",
+"source": "https://press.pingidentity.com/2026-01-07-Ping-Identity-Marks-Digital-Trust-Milestone-with-Zero-Knowledge-Biometrics-in-the-Age-of-AI"
+}
 ]
 },
 {
@@ -5495,6 +7547,26 @@
 "body": "## Notes\n\nFounded 2023 by Gadi Evron and Sounil Yu; ~$19.3M raised incl. $11M (Mar 2025) and $5M after RSAC Innovation Sandbox top-10 finish (Apr 2025).",
 "sources": [
 "Website: https://www.knostic.ai"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.knostic.ai/blog/ending-llm-oversharing-we-raised-11-million-to-secure-enterprise-ai"
+},
+{
+"date": "2025-03",
+"kind": "funding",
+"text": "Seed round of $11M",
+"source": "https://www.knostic.ai/blog/ending-llm-oversharing-we-raised-11-million-to-secure-enterprise-ai"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Funding round of $5M",
+"source": "https://www.knostic.ai/blog/knostic-top-10-finalist-in-rsac-innovation-sandbox-contest-secures-additional-5-million-investment"
+}
 ]
 },
 {
@@ -5515,6 +7587,14 @@
 "body": "## Summary\n\nPOPIA compliance platform that shows organisations where they stand and what is missing.",
 "sources": [
 "https://www.komplyza.com"
+],
+"timeline": [
+{
+"date": "2026",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://www.komplyza.com/legal/privacy"
+}
 ]
 },
 {
@@ -5555,7 +7635,14 @@
 "verification_note": "Ceased operations (June 2023); kymeralabs.com now belongs to an unrelated firm.",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nSynthetic datasets replicating statistical properties of real data. Founded 2018.",
-"sources": []
+"sources": [],
+"timeline": [
+{
+"date": "2023",
+"kind": "exit",
+"text": "Shut down"
+}
+]
 },
 {
 "slug": "lakera",
@@ -5576,6 +7663,32 @@
 "body": "## Summary\n\nLLM security (prompt injection, data leakage).",
 "sources": [
 "Website: https://www.lakera.ai"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/"
+},
+{
+"date": "2023",
+"kind": "funding",
+"text": "Seed round of $10M, led by Redalpine",
+"source": "https://techcrunch.com/2023/10/12/lakera-launches-to-protect-large-language-models-from-malicious-prompts/"
+},
+{
+"date": "2024-07",
+"kind": "funding",
+"text": "Series A of $20M, led by Atomico",
+"source": "https://techcrunch.com/2024/07/24/lakera-which-protects-enterprises-from-llm-vulnerabilities-raises-20m/"
+},
+{
+"date": "2025-09",
+"kind": "exit",
+"text": "Acquired by Check Point",
+"source": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/"
+}
 ]
 },
 {
@@ -5596,6 +7709,13 @@
 "body": "## Notes\n\nAcquired by Rubrik in Aug 2023 for a reported $200-250M; the product no longer exists standalone but lives on as the DSPM capability inside Rubrik Security Cloud, extended in 2024-2025 to areas like DSPM for Microsoft 365 Copilot and AI data risk.",
 "sources": [
 "Website: https://www.rubrik.com"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "exit",
+"text": "Acquired by Rubrik"
+}
 ]
 },
 {
@@ -5615,6 +7735,26 @@
 "body": "## Notes\n\nFounded 2023; $6M seed led by Entrée Capital with Samsung Next (Nov 2023) plus follow-on funding.",
 "sources": [
 "Website: https://www.lasso.security"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.lasso.security/the-team"
+},
+{
+"date": "2023",
+"kind": "funding",
+"text": "Seed round of $6M, led by Entree Capital",
+"source": "https://siliconangle.com/2026/09/02/lasso-security-launches-cpu-only-ai-guardrail-raises-30m/"
+},
+{
+"date": "2026-09",
+"kind": "funding",
+"text": "Funding round of $30M, led by ClearSky",
+"source": "https://siliconangle.com/2026/09/02/lasso-security-launches-cpu-only-ai-guardrail-raises-30m/"
+}
 ]
 },
 {
@@ -5637,6 +7777,14 @@
 "body": "## Notes\n\nFounded 2019 by Omer Dror and Ofir Farchy; $12M seed led by MizMaa (2021); partnerships with Israel Ministry of Health and Clalit; 250M+ patient encounters on platform.",
 "sources": [
 "Website: https://latica.ai"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://latica.ai/about"
+}
 ]
 },
 {
@@ -5662,6 +7810,20 @@
 "https://www.securityweek.com/lattica-emerges-from-stealth-with-fhe-platform-for-ai/",
 "https://www.prnewswire.com/il/news-releases/lattica-emerges-from-stealth-to-solve-ais-biggest-privacy-challenge-with-fhe-302434825.html",
 "https://lattica.ai"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://lattica.ai/about.html"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Pre-seed round of $3.2M, led by Cyber Fund",
+"source": "https://www.prnewswire.com/il/news-releases/lattica-emerges-from-stealth-to-solve-ais-biggest-privacy-challenge-with-fhe-302434825.html"
+}
 ]
 },
 {
@@ -5682,6 +7844,14 @@
 "body": "## Summary\n\nCookie banner CMP and website legal-text generator.",
 "sources": [
 "https://lawwwing.com/"
+],
+"timeline": [
+{
+"date": "2024-07",
+"kind": "funding",
+"text": "Seed round of €360K",
+"source": "https://elreferente.es/?p=165149"
+}
 ]
 },
 {
@@ -5724,6 +7894,14 @@
 "body": "## Summary\n\nInline classification and policy enforcement for sensitive data in transit through APIs and service meshes.",
 "sources": [
 "https://www.f5.com/company/blog/strengthening-data-protection-and-governance-for-ai-applications"
+],
+"timeline": [
+{
+"date": "2025-03",
+"kind": "exit",
+"text": "Acquired by F5",
+"source": "https://www.f5.com/company/blog/strengthening-data-protection-and-governance-for-ai-applications"
+}
 ]
 },
 {
@@ -5744,6 +7922,14 @@
 "body": "## Summary\n\nPrivacy-focused security consultancy and builder of privacy-respecting tools (security audits, Tahoe-LAFS heritage).",
 "sources": [
 "https://leastauthority.com/"
+],
+"timeline": [
+{
+"date": "2011",
+"kind": "founded",
+"text": "Founded",
+"source": "https://leastauthority.com/about-us/"
+}
 ]
 },
 {
@@ -5803,6 +7989,14 @@
 "sources": [
 "https://legalweb.io",
 "https://legalweb.io/en/imprint/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019-11",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://www.evi.gv.at/f/522761t"
+}
 ]
 },
 {
@@ -5822,6 +8016,14 @@
 "body": "## Notes\n\nNamed a Major Player in the IDC MarketScape for Data Privacy Compliance Software 2025, and in March 2026 launched AI security/governance capabilities covering Microsoft Copilot, ChatGPT Enterprise, and Google Gemini; ~$27M raised to date.",
 "sources": [
 "Website: https://www.lightbeam.ai"
+],
+"timeline": [
+{
+"date": "2024-02",
+"kind": "funding",
+"text": "Series A of $17.8M, led by Vertex Ventures US",
+"source": "https://www.lightbeam.ai/resources/press-detail/lightbeam-raises-17-8m"
+}
 ]
 },
 {
@@ -5869,6 +8071,26 @@
 "body": "## Summary\n\nEUDI wallet connector software letting businesses request and verify credentials from EU digital identity wallets.",
 "sources": [
 "https://www.lissi.id/"
+],
+"timeline": [
+{
+"date": "2023-11",
+"kind": "founded",
+"text": "Founded",
+"source": "https://neosfer.de/wp-content/uploads/2023/11/2023-11-Press_Release_Spinoff_Lissi_EN.pdf"
+},
+{
+"date": "2023-11",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://neosfer.de/wp-content/uploads/2023/11/2023-11-Press_Release_Spinoff_Lissi_EN.pdf"
+},
+{
+"date": "2026-07",
+"kind": "funding",
+"text": "Seed round of €3.5M, led by Ventech",
+"source": "https://ventechvc.com/stories/independence-for-europes-financial-sector-lissi-gmbh-secures-3-5-million-euros-led-by-ventech-for-european-amlr-compliant-eudi-wallet-integration"
+}
 ]
 },
 {
@@ -5893,6 +8115,14 @@
 "body": "## Summary\n\nBrowser extension and email-forwarding service that shields users' real inbox from marketers.",
 "sources": [
 "https://lockrmail.com/"
+],
+"timeline": [
+{
+"date": "2025-03",
+"kind": "exit",
+"text": "Acquired by Viant Technology",
+"source": "https://loc.kr/viant-technology-announces-acquisition-of-lockr/"
+}
 ]
 },
 {
@@ -5961,6 +8191,14 @@
 "sources": [
 "https://lorica.ai/",
 "https://entrepreneurs.utoronto.ca/?p=46074 (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2023-05",
+"kind": "funding",
+"text": "Grant of C$2K, led by National Research Council Canada (IRAP)",
+"source": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2023-2024-Q1-1006368%2Ccurrent"
+}
 ]
 },
 {
@@ -6005,6 +8243,14 @@
 "body": "## Summary\n\nSecure, ad-free email and productivity suite (formerly mailbox.org).",
 "sources": [
 "https://mailbox.org/en/"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://mailbox.org/en/news/we-are-celebrating-10-years-mailbox/"
+}
 ]
 },
 {
@@ -6025,6 +8271,14 @@
 "body": "## Summary\n\nEncrypted email (OpenPGP).",
 "sources": [
 "https://mailfence.com/"
+],
+"timeline": [
+{
+"date": "2013-11",
+"kind": "founded",
+"text": "Launched",
+"source": "https://en.wikipedia.org/wiki/Mailfence"
+}
 ]
 },
 {
@@ -6045,6 +8299,38 @@
 "body": "## Summary\n\nMobile app that uses on-device AI to detect spyware and stalkerware and block apps from secretly recording or transmitting data.",
 "sources": [
 "https://mallocprivacy.com"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.kios.ucy.ac.cy/kios-coe-alumni-startup-malloc-secured-funding-from-american-investors-to-address-data-privacy-and-security-in-mobile-devices/"
+},
+{
+"date": "2020",
+"kind": "funding",
+"text": "Grant, led by Research and Innovation Foundation (Cyprus)",
+"source": "https://www.kios.ucy.ac.cy/kios-coe-alumni-startup-malloc-secured-funding-from-american-investors-to-address-data-privacy-and-security-in-mobile-devices/"
+},
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Funding round, led by Y Combinator",
+"source": "https://techcrunch.com/2021/09/27/y-combinator-malloc-spyware/"
+},
+{
+"date": "2022-04",
+"kind": "funding",
+"text": "Seed round of $2M",
+"source": "https://www.kios.ucy.ac.cy/kios-coe-alumni-startup-malloc-secured-funding-from-american-investors-to-address-data-privacy-and-security-in-mobile-devices/"
+},
+{
+"date": "2026-10",
+"kind": "funding",
+"text": "Grant of €120K, led by EUDIS defence accelerator",
+"source": "https://cyprus-mail.com/2026/10/27/maria-terzi-takes-malloc-from-privacy-app-to-europes-defence-frontline"
+}
 ]
 },
 {
@@ -6136,6 +8422,26 @@
 "body": "## Summary\n\nVerifiable-credential and personal-data wallet platform (SVX) for issuing, holding and verifying credentials.",
 "sources": [
 "https://www.meeco.me/"
+],
+"timeline": [
+{
+"date": "2012-08",
+"kind": "founded",
+"text": "Founded",
+"source": "https://meeco.me/about-meeco"
+},
+{
+"date": "2014-01",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://meeco.me/about-meeco"
+},
+{
+"date": "2019",
+"kind": "funding",
+"text": "Seed round of A$6.2M",
+"source": "https://fintechfutures.com/?p=15196322"
+}
 ]
 },
 {
@@ -6178,6 +8484,20 @@
 "sources": [
 "https://www.metomic.io",
 "https://www.securityweek.com/metomic-lands-20-series-a-for-data-security-platform/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Launched",
+"source": "https://www.securityweek.com/metomic-lands-20-series-a-for-data-security-platform/"
+},
+{
+"date": "2023-02",
+"kind": "funding",
+"text": "Series A of $20M, led by Evolution Equity Partners",
+"source": "https://www.metomic.io/resource-centre/metomic-raises-20-million-to-protect-sensitive-data-in-saas-applications/"
+}
 ]
 },
 {
@@ -6200,6 +8520,20 @@
 "sources": [
 "https://www.miden.xyz",
 "https://www.theblock.co/post/352342/polygon-miden-funding-blockchain (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2025-03",
+"kind": "founded",
+"text": "Founded",
+"source": "https://decrypt.co/316869/miden-spins-out-from-polygon-labs-raises-25m-to-launch-own-chain"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Seed round of $25M, led by a16z crypto, 1kx and Hack VC",
+"source": "https://polygon.technology/blog/miden-raises-25m-from-a16z-crypto-1kx-and-hackvc-to-build-the-edge-blockchain"
+}
 ]
 },
 {
@@ -6333,6 +8667,31 @@
 "sources": [
 "https://www.sentz.com",
 "https://en.wikipedia.org/wiki/MobileCoin (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018-05",
+"kind": "funding",
+"text": "Token sale of $29.7M, led by Binance Labs",
+"source": "https://techcrunch.com/2021/03/09/mobilecoin-a-cryptocurrency-involving-signal-founder-moxie-marlinspike-just-raised-venture-funding/"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Series A of $11.3M",
+"source": "https://techcrunch.com/2021/03/09/mobilecoin-a-cryptocurrency-involving-signal-founder-moxie-marlinspike-just-raised-venture-funding/"
+},
+{
+"date": "2021-08",
+"kind": "funding",
+"text": "Series B of $66M",
+"source": "https://techcrunch.com/2021/08/18/mobilecoin-closes-on-66-million-in-equity-in-series-b-round/"
+},
+{
+"date": "2025",
+"kind": "exit",
+"text": "Merged/pivoted: renamed Sentz, a stablecoin payments app"
+}
 ]
 },
 {
@@ -6382,6 +8741,32 @@
 "body": "## Summary\n\nSynthetic tabular data; open-sourced its SDK.\n\n## Update (2026-11-23)\n\nIn June 2026 Syntho acquired the MOSTLY AI trademark and related assets; the brand continues as 'MOSTLY AI, powered by Syntho'. One database lists the original company as having ceased operations in March 2026.",
 "sources": [
 "Website: https://mostly.ai"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2022/01/11/mostly-ai-raises-25-million-to-further-commercialize-synthetic-data-in-europe-and-the-u-s"
+},
+{
+"date": "2020",
+"kind": "funding",
+"text": "Series A of $5M, led by Earlybird",
+"source": "https://techcrunch.com/2022/01/11/mostly-ai-raises-25-million-to-further-commercialize-synthetic-data-in-europe-and-the-u-s"
+},
+{
+"date": "2022-01",
+"kind": "funding",
+"text": "Series B of $25M, led by Molten Ventures",
+"source": "https://www.moltenventures.com/news/molten-ventures-leads-25-million-series-b-in-synthetic-data-platform-mostly-ai"
+},
+{
+"date": "2026-06",
+"kind": "exit",
+"text": "Acquired by Syntho",
+"source": "https://www.syntho.ai/syntho-acquires-mostly-ai-trademark-and-related-assets/"
+}
 ]
 },
 {
@@ -6402,6 +8787,14 @@
 "body": "",
 "sources": [
 "https://mullvad.net/en"
+],
+"timeline": [
+{
+"date": "2009-03",
+"kind": "founded",
+"text": "Launched",
+"source": "https://mullvad.net/en/about"
+}
 ]
 },
 {
@@ -6461,6 +8854,14 @@
 "body": "## Notes\n\nRebranded to Wandz.ai in 2024, pivoting from customer-hijacking prevention to an AI adaptive customer-experience platform, then was sold to France's AB Tasty in November 2025 for an estimated $20-40M — well below the $84M it had raised. The product continues under AB Tasty for real-time personalization of anonymous visitors.",
 "sources": [
 "Website: https://wandz.ai"
+],
+"timeline": [
+{
+"date": "2025-11",
+"kind": "exit",
+"text": "Acquired by AB Tasty for $20M",
+"source": "https://en.globes.co.il/en/article-startup-namogoo-sold-at-a-loss-1001526873"
+}
 ]
 },
 {
@@ -6529,6 +8930,20 @@
 "sources": [
 "https://github.com/nucleuscloud/neosync",
 "https://www.trysignalbase.com/news/acquisitions/neosync-acquired-by-grow-therapy-acquisition (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Seed round of $500K, led by Y Combinator",
+"source": "https://startupintros.com/news/neosync-seed-2022-09"
+},
+{
+"date": "2025-09",
+"kind": "exit",
+"text": "Acquired by Grow Therapy",
+"source": "https://www.prnewswire.com/news-releases/grow-therapy-raises-the-privacy-bar-in-mental-health-302567153.html"
+}
 ]
 },
 {
@@ -6550,6 +8965,26 @@
 "sources": [
 "https://portal.gigaom.com/reprint/gigaom-radar-for-data-security-posture-management-dspm-v3-theom",
 "https://netwrix.com/en/"
+],
+"timeline": [
+{
+"date": "2006",
+"kind": "founded",
+"text": "Founded",
+"source": "https://netwrix.com/en/about/"
+},
+{
+"date": "2020-10",
+"kind": "funding",
+"text": "Growth round, led by TA Associates",
+"source": "https://netwrix.com/en/about/"
+},
+{
+"date": "2023",
+"kind": "funding",
+"text": "Growth round, led by Centerbridge Partners",
+"source": "https://netwrix.com/en/about/"
+}
 ]
 },
 {
@@ -6596,6 +9031,26 @@
 "sources": [
 "https://nillion.com/",
 "https://www.theblock.co/post/347691/nillion-network-launches-on-mainnet-providing-privacy-focused-blind-computation-for-dapps (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2021-11",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2022/12/12/nillion-raises-over-20-million-to-build-new-web3-infrastructure/"
+},
+{
+"date": "2022-12",
+"kind": "funding",
+"text": "Funding round of $20M, led by Distributed Global",
+"source": "https://techcrunch.com/2022/12/12/nillion-raises-over-20-million-to-build-new-web3-infrastructure/"
+},
+{
+"date": "2024-10",
+"kind": "funding",
+"text": "Funding round of $25M, led by Hack VC",
+"source": "https://www.coindesk.com/tech/2024/10/30/privacy-blockchain-project-nillion-raises-25m-to-expand-blind-computing/"
+}
 ]
 },
 {
@@ -6640,6 +9095,14 @@
 "body": "## Summary\n\nOpen-source engine for running AI on-device and on-premises.",
 "sources": [
 "https://www.nobodywho.ai"
+],
+"timeline": [
+{
+"date": "2025-12",
+"kind": "funding",
+"text": "Pre-seed round of €2M",
+"source": "https://tech.eu/2025/12/17/nobodywho-raises-eur2m-to-challenge-big-techs-cloud-ai-with-slms-for-local-devices/"
+}
 ]
 },
 {
@@ -6664,6 +9127,26 @@
 "sources": [
 "https://nocturne.xyz",
 "https://cointelegraph.com/news/vitalik-buterin-nocturne-labs-shuts-down (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.theblock.co/post/259359/vitalik-buterin-ethereum-nocturne-labs-funding"
+},
+{
+"date": "2023-10",
+"kind": "funding",
+"text": "Seed round of $6M, led by Bain Capital Crypto and Polychain Capital",
+"source": "https://rss.globenewswire.com/news-release/2023/10/25/2766454/0/en/Nocturne-Raises-6M-Seed-Round-to-Bring-Private-Accounts-to-Ethereum.html"
+},
+{
+"date": "2024-06",
+"kind": "exit",
+"text": "Shut down",
+"source": "https://cointelegraph.com/news/vitalik-buterin-nocturne-labs-shuts-down"
+}
 ]
 },
 {
@@ -6704,6 +9187,13 @@
 "body": "## Summary\n\nDSPM.",
 "sources": [
 "https://www.proofpoint.com/us/normalyze"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "exit",
+"text": "Acquired by Proofpoint"
+}
 ]
 },
 {
@@ -6722,6 +9212,14 @@
 "body": "## Summary\n\nOpen-source, zero-knowledge private note-taking app.",
 "sources": [
 "https://notesnook.com"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://notesnook.com/about"
+}
 ]
 },
 {
@@ -6742,6 +9240,26 @@
 "body": "## Summary\n\nPrivacy-preserving computation platform for healthcare and biotech. Founded 2019.",
 "sources": [
 "https://nvxclouds.com"
+],
+"timeline": [
+{
+"date": "2019-10",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://pitchhub.36kr.com/project/1679799260173065"
+},
+{
+"date": "2020-03",
+"kind": "funding",
+"text": "Series A, led by Qiming Venture Partners",
+"source": "https://www.36kr.com/p/5302166"
+},
+{
+"date": "2021-08",
+"kind": "funding",
+"text": "Series B",
+"source": "https://www.secrss.com/articles/33683"
+}
 ]
 },
 {
@@ -6762,6 +9280,38 @@
 "body": "## Summary\n\nMixnet for metadata privacy; consumer VPN.",
 "sources": [
 "Website: https://nym.com"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.sueddeutsche.de/wirtschaft/verschluesselung-harry-halpin-hat-einen-plan-fuer-das-internet-1.5535968"
+},
+{
+"date": "2018/20",
+"kind": "funding",
+"text": "Pre-seed round of CHF 2.5M, led by Binance Labs",
+"source": "https://nym.com/about"
+},
+{
+"date": "2021",
+"kind": "funding",
+"text": "Seed round of CHF 6M, led by Polychain Capital",
+"source": "https://nym.com/about"
+},
+{
+"date": "2021",
+"kind": "funding",
+"text": "Series A of CHF 13M, led by Andreessen Horowitz (a16z)",
+"source": "https://nym.com/about"
+},
+{
+"date": "2022",
+"kind": "funding",
+"text": "Token sale",
+"source": "https://nym.com/about"
+}
 ]
 },
 {
@@ -6831,6 +9381,20 @@
 "sources": [
 "https://e27.co/malaysias-obiguard-gets-antler-backing-to-tackle-ai-compliance-risks-20250611/",
 "https://obiguard.ai"
+],
+"timeline": [
+{
+"date": "2024-12",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://obiguard.ai/about"
+},
+{
+"date": "2025-01",
+"kind": "funding",
+"text": "Pre-seed round, led by Antler",
+"source": "https://obiguard.ai/about"
+}
 ]
 },
 {
@@ -6904,6 +9468,14 @@
 "sources": [
 "https://www.odaseva.com",
 "https://www.odaseva.com/products/salesforce-data-privacy (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2024-06",
+"kind": "funding",
+"text": "Series C of $54M, led by Silver Lake Waterman",
+"source": "https://www.prnewswire.com/news-releases/odaseva-raises-54m-series-c-round-to-expand-product-offerings-and-continue-category-leadership-302183054.html"
+}
 ]
 },
 {
@@ -6965,6 +9537,32 @@
 "sources": [
 "https://www.itweb.co.za/article/sas-top-financial-players-invest-in-data-privacy-start-up/P3gQ2MGx2JDqnRD1",
 "https://omnisient.com"
+],
+"timeline": [
+{
+"date": "2020-03",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://disrupt-africa.com/2020/03/sa-data-sharing-startup-omnisient-raises-pre-series-a-funding-round/"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Seed round of $1.4M, led by Nedbank Corporate and Investment Banking, Investec and Compass Venture Capital",
+"source": "https://disrupt-africa.com/2021/07/08/sa-secure-data-collaboration-platform-omnisient-raises-1-4m-for-global-expansion/"
+},
+{
+"date": "2022-10",
+"kind": "funding",
+"text": "Funding round, led by Buffet Investments and KLT",
+"source": "https://disrupt-africa.com/2022/10/31/cape-town-privacy-by-design-startup-omnisient-raises-funding-for-growth"
+},
+{
+"date": "2024-08",
+"kind": "funding",
+"text": "Series A of $7.5M, led by Arise",
+"source": "https://zawya.com/en/press-release/companies-news/sa-founded-fintech-omnisient-secures-75mln-investment-from-arise-tw8p86jb"
+}
 ]
 },
 {
@@ -7031,6 +9629,14 @@
 "https://securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems",
 "https://constellationr.com/insights/news/anthropic-licenses-releases-opaque-acquihire",
 "https://www.opaque.co"
+],
+"timeline": [
+{
+"date": "2026-10",
+"kind": "exit",
+"text": "Team acquired by Anthropic",
+"source": "https://opaque.co/resources/articles/from-berkeley-research-to-the-future-of-ai-opaques-next-chapter"
+}
 ]
 },
 {
@@ -7054,6 +9660,14 @@
 "body": "## Summary\n\nCloud data security platform that inventories and classifies sensitive data in data lakes and warehouses to prevent leaks and support compliance.",
 "sources": [
 "https://www.businesswire.com/news/home/20240611165409/en/Formstack-Acquires-Open-Raven"
+],
+"timeline": [
+{
+"date": "2024-06",
+"kind": "exit",
+"text": "Acquired by Formstack",
+"source": "https://www.formstack.com/press/formstack-acquires-openraven"
+}
 ]
 },
 {
@@ -7121,6 +9735,20 @@
 "body": "## Summary\n\nOptical computing for FHE acceleration.",
 "sources": [
 "Website: https://optalysys.com"
+],
+"timeline": [
+{
+"date": "2013",
+"kind": "founded",
+"text": "Founded",
+"source": "https://optalysys.com/resource/optalysys-appoints-former-intel-executive-chris-walker-as-ceo/"
+},
+{
+"date": "2026-01",
+"kind": "funding",
+"text": "Series A of £23M",
+"source": "https://optalysys.com/resource/optalysys-appoints-former-intel-executive-chris-walker-as-ceo/"
+}
 ]
 },
 {
@@ -7143,6 +9771,13 @@
 "sources": [
 "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026",
 "https://www.optery.com"
+],
+"timeline": [
+{
+"date": "2026",
+"kind": "exit",
+"text": "Majority stake acquired by Surfshark"
+}
 ]
 },
 {
@@ -7186,6 +9821,26 @@
 "https://en.globes.co.il/en/article-1001533832",
 "https://www.ynetnews.com/business/article/bkzmqsepbe",
 "https://www.orionsec.io"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.ynetnews.com/business/article/bkzmqsepbe"
+},
+{
+"date": "2025",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://www.ynetnews.com/business/article/bkzmqsepbe"
+},
+{
+"date": "2026-02",
+"kind": "funding",
+"text": "Series A of $32M, led by Norwest",
+"source": "https://en.globes.co.il/en/article-1001533832"
+}
 ]
 },
 {
@@ -7205,6 +9860,14 @@
 "body": "## Notes\n\nStill independent with ~95 employees as of mid-2026; last disclosed funding was a $25M Series B led by Baird Capital in Aug 2023 (~$44M total), focused on consent management and privacy program automation.",
 "sources": [
 "Website: https://www.osano.com"
+],
+"timeline": [
+{
+"date": "2018-10",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.osano.com/company/about"
+}
 ]
 },
 {
@@ -7228,6 +9891,14 @@
 "body": "## Summary\n\nConnected-car data marketplace with privacy-by-design consent and anonymisation of vehicle data.",
 "sources": [
 "https://www.nasdaq.com/press-release/urgently-announces-successful-closing-of-merger-with-otonomo-technologies"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "exit",
+"text": "Acquired by Urgently",
+"source": "https://www.nasdaq.com/press-release/urgently-announces-successful-closing-of-merger-with-otonomo-technologies"
+}
 ]
 },
 {
@@ -7249,6 +9920,14 @@
 "sources": [
 "https://thesaasnews.com/news/ours-privacy-raises-15m-series-a",
 "https://oursprivacy.com"
+],
+"timeline": [
+{
+"date": "2026-08",
+"kind": "funding",
+"text": "Series A of $15M, led by Lightbank and Health Velocity Capital",
+"source": "https://oursprivacy.com/blog/oursprivacy-series-a-announcement-growth-marketing-data-infrastructure-healthcare"
+}
 ]
 },
 {
@@ -7295,6 +9974,13 @@
 "sources": [
 "https://pangea.cloud",
 "https://pangea.cloud/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by CrowdStrike"
+}
 ]
 },
 {
@@ -7318,6 +10004,14 @@
 "body": "## Summary\n\nMPC products and MPC-based blockchain.",
 "sources": [
 "Website: https://partisia.com"
+],
+"timeline": [
+{
+"date": "2008",
+"kind": "founded",
+"text": "Founded",
+"source": "https://partisia.com/about"
+}
 ]
 },
 {
@@ -7381,6 +10075,14 @@
 "sources": [
 "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026",
 "https://joindeleteme.com/permission-slip"
+],
+"timeline": [
+{
+"date": "2026-05",
+"kind": "exit",
+"text": "Acquired by DeleteMe (Abine, Inc.) (closed 2026-07)",
+"source": "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026"
+}
 ]
 },
 {
@@ -7401,6 +10103,14 @@
 "body": "## Summary\n\nPrivacy-safe publisher audience platform.",
 "sources": [
 "Website: https://permutive.com"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://permutive.com/about/"
+}
 ]
 },
 {
@@ -7424,6 +10134,14 @@
 "body": "## Summary\n\nCloud data protection gateway that tokenized or encrypted sensitive data before it reached SaaS apps (data residency).",
 "sources": [
 "https://www.darkreading.com/cloud/blue-coat-acquires-perspecsys"
+],
+"timeline": [
+{
+"date": "2015-06",
+"kind": "exit",
+"text": "Acquired by Blue Coat Systems",
+"source": "https://en.wikipedia.org/wiki/Blue_Coat_Systems"
+}
 ]
 },
 {
@@ -7448,6 +10166,14 @@
 "sources": [
 "https://phala.com/",
 "https://www.businesswire.com/news/home/20250904696127/en/Hashforest-Announces-Phala-Networks-Rebrand-to-phala.com-to-Power-AI-People-Can-Trust (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://phala.com/about"
+}
 ]
 },
 {
@@ -7511,6 +10237,20 @@
 "sources": [
 "https://www.timesofisrael.com/israeli-startup-nabs-funds-to-build-defense-layer-against-evolving-ai-cyber-threats",
 "https://www.pillar.security"
+],
+"timeline": [
+{
+"date": "2023-10",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/hklv8g6cje"
+},
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Seed round of $9M, led by Shield Capital",
+"source": "https://www.calcalistech.com/ctechnews/article/hklv8g6cje"
+}
 ]
 },
 {
@@ -7530,6 +10270,14 @@
 "body": "## Summary\n\nData privacy platform Fairity; raised SEK 7M (~€600k).",
 "sources": [
 "https://oresundstartups.com/?p=17878"
+],
+"timeline": [
+{
+"date": "2023-10",
+"kind": "funding",
+"text": "Seed round of SEK 7M",
+"source": "https://oresundstartups.com/?p=17878"
+}
 ]
 },
 {
@@ -7551,6 +10299,20 @@
 "sources": [
 "https://techcrunch.com/?p=1464384",
 "https://piwik.pro"
+],
+"timeline": [
+{
+"date": "2013-09",
+"kind": "founded",
+"text": "Launched",
+"source": "https://piwik.pro/about/"
+},
+{
+"date": "2017-03",
+"kind": "funding",
+"text": "Funding round, led by Warsaw Equity Group",
+"source": "https://techcrunch.com/?p=1464384"
+}
 ]
 },
 {
@@ -7572,6 +10334,14 @@
 "sources": [
 "https://plausible.io",
 "https://plausible.io/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018-12",
+"kind": "founded",
+"text": "Founded",
+"source": "https://plausible.io/about"
+}
 ]
 },
 {
@@ -7592,6 +10362,13 @@
 "body": "## Notes\n\nFounded 2021 by Guy Shanny and Roey Yaacovi; raised $8.5M seed; acquired May 2023 for est. $60M, integrated into IBM Guardium Insights.",
 "sources": [
 "Website: https://www.polar.security"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "exit",
+"text": "Acquired by IBM"
+}
 ]
 },
 {
@@ -7611,6 +10388,14 @@
 "body": "## Summary\n\nOn-premise platform that mapped what personal data a company collects and where it is stored to support GDPR/CCPA compliance.",
 "sources": [
 "https://www.geekwire.com/2019/preclusio/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019-03",
+"kind": "founded",
+"text": "Launched",
+"source": "https://www.geekwire.com/2019/preclusio/"
+}
 ]
 },
 {
@@ -7654,6 +10439,13 @@
 "body": "## Summary\n\nGDPR compliance software for SMBs. Raised €1M from Encomenda Smart Capital and ESADE BAN.",
 "sources": [
 "https://nordic9.com/news/pridatect-raised-eur-1-million-from-encomenda-smart-capital-and-esade-ban-news8292013346"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "exit",
+"text": "Acquired by Borneo"
+}
 ]
 },
 {
@@ -7678,6 +10470,20 @@
 "body": "## Summary\n\nOpen-source privacy computing platform (MPC, federated learning, PSI, PIR). Founded 2021; ~$1.4M early round (2022).",
 "sources": [
 "https://docs.primihub.com/en/"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.secrss.com/articles/42122"
+},
+{
+"date": "2021-11",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://www.secrss.com/articles/42122"
+}
 ]
 },
 {
@@ -7747,6 +10553,19 @@
 "body": "",
 "sources": [
 "https://privacy-analytics.com"
+],
+"timeline": [
+{
+"date": "2007",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.privacy-analytics.com/"
+},
+{
+"date": "2016",
+"kind": "exit",
+"text": "Acquired by IMS Health"
+}
 ]
 },
 {
@@ -7789,6 +10608,32 @@
 "body": "## Summary\n\nVirtual payment cards that mask the user's real card details.",
 "sources": [
 "https://www.privacy.com"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.businesswire.com/news/home/20210520005197/en"
+},
+{
+"date": "2020-07",
+"kind": "funding",
+"text": "Series A of $10.2M, led by Teamworthy Ventures",
+"source": "https://prnewswire.com/news-releases/privacycom-raises-10-2-million-to-help-businesses-and-developers-create-virtual-payment-cards-301093687.html"
+},
+{
+"date": "2021-05",
+"kind": "funding",
+"text": "Series B of $43M, led by Bessemer Venture Partners",
+"source": "https://www.businesswire.com/news/home/20210520005197/en"
+},
+{
+"date": "2021-07",
+"kind": "funding",
+"text": "Series C of $60M, led by Stripes",
+"source": "https://prnewswire.com/news-releases/lithic-raises-60-million-series-c-as-demand-for-card-issuing-platform-surges-301343321.html"
+}
 ]
 },
 {
@@ -7815,6 +10660,14 @@
 "sources": [
 "https://privacydynamics.io",
 "https://xata.io/blog/xata-acquires-privacy-dynamics (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2026",
+"kind": "exit",
+"text": "Acquired by Xata",
+"source": "https://xata.io/blog/xata-acquires-privacy-dynamics"
+}
 ]
 },
 {
@@ -7856,6 +10709,20 @@
 "sources": [
 "https://tech.eu/2019/10/15/spanish-startup-privacycloud-closes-first-funding-round-led-by-bbva",
 "https://privacycloud.com"
+],
+"timeline": [
+{
+"date": "2018-03",
+"kind": "founded",
+"text": "Launched",
+"source": "https://tech.eu/2019/10/15/spanish-startup-privacycloud-closes-first-funding-round-led-by-bbva"
+},
+{
+"date": "2019-10",
+"kind": "funding",
+"text": "Funding round, led by BBVA",
+"source": "https://tech.eu/2019/10/15/spanish-startup-privacycloud-closes-first-funding-round-led-by-bbva"
+}
 ]
 },
 {
@@ -7877,6 +10744,14 @@
 "sources": [
 "https://www.globenewswire.com/news-release/2024/8/26/2935520/0/en/Personal-Data-Protection-Innovator-PrivacyHawk-Blows-Past-1-Million-Users-Announces-New-Funding-Round.html",
 "https://privacyhawk.com"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://privacyhawk.com"
+}
 ]
 },
 {
@@ -7939,6 +10814,14 @@
 "sources": [
 "https://www.entrepreneur.com/en-in/news-and-trends/privasapien-raises-inr-8-crore-in-seed-funding/443608",
 "https://privasapien.com"
+],
+"timeline": [
+{
+"date": "2023-01",
+"kind": "funding",
+"text": "Seed round of ₹80M, led by Omidyar Network India",
+"source": "https://india.entrepreneur.com/news-and-trends/privasapien-raises-inr-8-crore-in-seed-funding/443608"
+}
 ]
 },
 {
@@ -7989,6 +10872,20 @@
 "sources": [
 "Website: https://www.private-ai.com",
 "https://www.getlimina.ai/en"
+],
+"timeline": [
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Seed round of $3.1M",
+"source": "https://www.getlimina.ai/en/blog/private-ai-secures-8m-usd-series-a"
+},
+{
+"date": "2022-11",
+"kind": "funding",
+"text": "Series A of $8M, led by BDC Capital",
+"source": "https://www.getlimina.ai/en/blog/private-ai-secures-8m-usd-series-a"
+}
 ]
 },
 {
@@ -8013,6 +10910,14 @@
 "body": "## Summary\n\nOn-device, privacy-preserving biometric authentication and identity verification (IEEE 2410 biometric privacy).",
 "sources": [
 "https://privateid.com/"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://privateid.com/about/"
+}
 ]
 },
 {
@@ -8038,6 +10943,14 @@
 "body": "## Summary\n\nvCage software that encrypted server memory and attested servers to protect data in use on commodity x86 hardware.",
 "sources": [
 "https://privatecore.com"
+],
+"timeline": [
+{
+"date": "2014-08",
+"kind": "exit",
+"text": "Acquired by Facebook",
+"source": "https://techcrunch.com/2014/08/07/facebook-buys-secure-server-technology-provider-privatecore/"
+}
 ]
 },
 {
@@ -8082,6 +10995,13 @@
 "body": "## Notes\n\nAcquired by Informatica in July 2023 (once valued at ~$400M); the standalone platform was absorbed into Informatica's Intelligent Data Management Cloud (IDMC) as data access management/privacy capabilities by 2024. Informatica itself agreed to be acquired by Salesforce in a ~$8B deal announced May 2025.",
 "sources": [
 "Website: https://www.informatica.com"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "exit",
+"text": "Acquired by Informatica"
+}
 ]
 },
 {
@@ -8140,6 +11060,13 @@
 "sources": [
 "Website: https://www.prompt.security",
 "https://prompt.security/"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by SentinelOne"
+}
 ]
 },
 {
@@ -8163,6 +11090,20 @@
 "body": "## Summary\n\nPII masking for LLM/AI apps.",
 "sources": [
 "Website: https://www.protecto.ai"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.protecto.ai/about/"
+},
+{
+"date": "2023-11",
+"kind": "funding",
+"text": "Seed round of $4M, led by Together Fund",
+"source": "https://www.protecto.ai/blog/protecto-secures-4m-seed-funding-round-to-empower-enterprises-with-trusted-ai/"
+}
 ]
 },
 {
@@ -8206,6 +11147,50 @@
 "body": "## Summary\n\nHealthcare compliance analytics, including monitoring of access to patient records; its website now redirects to Bluesight.",
 "sources": [
 "https://bluesight.com/"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://biomedicalodyssey.blogs.hopkinsmedicine.org/2015/10/johns-hopkins-medical-students-create-startup-to-protect-patient-privacy/"
+},
+{
+"date": "2016-02",
+"kind": "funding",
+"text": "Series A of $4M, led by Arthur Ventures",
+"source": "https://healthcareitnews.com/news/cybersecurity-startup-protenus-raises-4-million-series-funding-round"
+},
+{
+"date": "2017-07",
+"kind": "funding",
+"text": "Series A of $3M, led by Kaiser Permanente Ventures and F-Prime Capital Partners",
+"source": "https://www.mobihealthnews.com/news/protenus-extends-series-funding-round-kaiser-permanente-ventures-and-f-prime-capital-partners"
+},
+{
+"date": "2018-01",
+"kind": "funding",
+"text": "Series B of $11M, led by Kaiser Permanente Ventures and F-Prime Capital Partners",
+"source": "https://medcitynews.com/2018/01/protenus-11-series-b/"
+},
+{
+"date": "2019-08",
+"kind": "funding",
+"text": "Series C of $17M, led by LTP",
+"source": "https://technical.ly/baltimore/2019/08/21/protenus-raises-17-million-in-series-c-funding-round"
+},
+{
+"date": "2021-06",
+"kind": "funding",
+"text": "Series D of $21M",
+"source": "https://www.protenus.com/news/protenus-raises-series-d"
+},
+{
+"date": "2025-01",
+"kind": "exit",
+"text": "Acquired by Bluesight (Thoma Bravo portfolio)",
+"source": "https://www.thomabravo.com/press-releases/bluesight-expands-compliance-capabilities-and-strengthens-platform-through-acquisition-of-protenus"
+}
 ]
 },
 {
@@ -8226,6 +11211,20 @@
 "body": "## Summary\n\nEncrypted email, VPN, drive; foundation-controlled.",
 "sources": [
 "Website: https://proton.me"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://proton.me/about"
+},
+{
+"date": "2014-07",
+"kind": "funding",
+"text": "Funding round of $500K",
+"source": "https://proton.me/about"
+}
 ]
 },
 {
@@ -8274,6 +11273,20 @@
 "body": "## Summary\n\nSecure multiparty computation platform (SecureMatch) for running analytics and ML on encrypted data across organizations.",
 "sources": [
 "https://siliconangle.com/2024/06/12/pyte-secures-5m-expand-secure-computation-regulated-industries/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://siliconangle.com/2024/06/12/pyte-secures-5m-expand-secure-computation-regulated-industries/"
+},
+{
+"date": "2024-06",
+"kind": "funding",
+"text": "Funding round of $5M, led by Myriad Venture Partners",
+"source": "https://prnewswire.com/news-releases/pyte-announces-5m-in-funding-to-advance-private-and-secure-data-utilization-and-collaboration-for-every-enterprise-302170244.html"
+}
 ]
 },
 {
@@ -8298,6 +11311,20 @@
 "sources": [
 "https://m.jpost.com/israel-news/qedit-awarded-2-mln-in-funding-part-of-126-mln-dept-of-defense-contract-642487",
 "https://qed-it.com"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://qed-it.com/about-us/"
+},
+{
+"date": "2020-09",
+"kind": "funding",
+"text": "Grant of $2M",
+"source": "https://www.jpost.com/israel-news/qedit-awarded-2-mln-in-funding-part-of-126-mln-dept-of-defense-contract-642487"
+}
 ]
 },
 {
@@ -8360,6 +11387,20 @@
 "sources": [
 "https://www.securityweek.com/ray-security-emerges-from-stealth-with-11m-to-bring-real-time-ai-driven-data-protection/",
 "https://raysecurity.io"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/bkknou8slg"
+},
+{
+"date": "2025-09",
+"kind": "funding",
+"text": "Seed round of $11M, led by Venture Guides and Ibex Investors",
+"source": "https://siliconangle.com/2025/09/16/ray-security-launches-11m-funding-advance-predictive-data-security/"
+}
 ]
 },
 {
@@ -8497,6 +11538,26 @@
 "body": "## Summary\n\nLets consumers see, control and get rewarded for the personal data companies hold about them.",
 "sources": [
 "https://reklaimyou.com"
+],
+"timeline": [
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://www.newswire.ca/news-releases/shareholders-of-freckle-approve-previously-announced-sale-of-offline-attribution-data-business-name-change-to-killi-ltd-and-closing-of-oversubscribed-non-brokered-private-placement-868433381.html"
+},
+{
+"date": "2022-02",
+"kind": "funding",
+"text": "Debt financing",
+"source": "https://www.newsfilecorp.com/release/114705/Reklaim-Completes-Issuance-of-1640000-Senior-Secured-Debentures"
+},
+{
+"date": "2025-10",
+"kind": "funding",
+"text": "Debt financing of C$500K",
+"source": "https://www.newsfilecorp.com/release/272732/Reklaim-Completes-Convertible-Debenture-Financing-to-Accelerate-Growth-of-Reklaim-Protect"
+}
 ]
 },
 {
@@ -8517,6 +11578,26 @@
 "body": "## Summary\n\nCode- and runtime-based data mapping and AI data governance.",
 "sources": [
 "Website: https://www.relyance.ai"
+],
+"timeline": [
+{
+"date": "2020-02",
+"kind": "founded",
+"text": "Launched",
+"source": "https://techcrunch.com/2021/09/15/relyance-ai-scores-25m-series-a-to-ensure-privacy-compliance-at-the-code-level/"
+},
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Series A of $25M, led by Menlo Ventures and Unusual Ventures",
+"source": "https://techcrunch.com/2021/09/15/relyance-ai-scores-25m-series-a-to-ensure-privacy-compliance-at-the-code-level/"
+},
+{
+"date": "2024-10",
+"kind": "funding",
+"text": "Series B of $32.1M, led by Thomvest Ventures",
+"source": "https://www.prnewswire.com/news-releases/relyance-ai-raises-32-million-series-b-funding-to-safeguard-ai-innovation-in-the-enterprise-302272446.html"
+}
 ]
 },
 {
@@ -8538,6 +11619,32 @@
 "body": "## Notes\n\nRaised an oversubscribed $15M Series A led by AlleyCorp (May 2025), bringing total funding to $30M+, plus a ~$11.3M round (Jan 2026); expanding federated AI beyond healthcare into life sciences and financial services, with 60+ partner organizations.",
 "sources": [
 "Website: https://www.rhinofcp.com/"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/syeu3o2wle"
+},
+{
+"date": "2021-02",
+"kind": "funding",
+"text": "Seed round of $5M, led by LionBird Ventures",
+"source": "https://www.newswire.com/news/rhino-health-raises-5-million-to-improve-ai-workflows-in-healthcare-21316712"
+},
+{
+"date": "2022-10",
+"kind": "funding",
+"text": "Seed round of $6.7M, led by Fusion Fund and LionBird Ventures",
+"source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/rhino-health-announces-a-6.7m-financing-round-to-support-its-mission-o-719382"
+},
+{
+"date": "2025-05",
+"kind": "funding",
+"text": "Series A of $15M, led by AlleyCorp",
+"source": "https://www.calcalistech.com/ctechnews/article/syeu3o2wle"
+}
 ]
 },
 {
@@ -8561,6 +11668,20 @@
 "body": "",
 "sources": [
 "https://www.rockfish.ai"
+],
+"timeline": [
+{
+"date": "2022-06",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techcrunch.com/2025/01/15/rockfish-is-helping-enterprises-leverage-synthetic-data/"
+},
+{
+"date": "2025-01",
+"kind": "funding",
+"text": "Seed round of $4M, led by Emergent Ventures",
+"source": "https://www.businesswire.com/news/home/20250115547526/en"
+}
 ]
 },
 {
@@ -8585,6 +11706,26 @@
 "sources": [
 "https://rosemanlabs.com/en/about-us",
 "https://mpc.cs.berkeley.edu/posts/Monitoring-Toddlers-with-MPC"
+],
+"timeline": [
+{
+"date": "2020-03",
+"kind": "founded",
+"text": "Founded",
+"source": "https://rosemanlabs.com/en/about-us"
+},
+{
+"date": "2022-04",
+"kind": "funding",
+"text": "Pre-seed round of €400K",
+"source": "https://rosemanlabs.com/en/about-us"
+},
+{
+"date": "2023-08",
+"kind": "funding",
+"text": "Seed round of €4M",
+"source": "https://rosemanlabs.com/en/about-us"
+}
 ]
 },
 {
@@ -8607,6 +11748,20 @@
 "sources": [
 "https://en.globes.co.il/en/article-1001540737",
 "https://www.businesswire.com/news/home/20260423988692/en/"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cyera.com/press-releases/cyera-acquires-ryft-to-extend-its-agentic-ai-security-platform"
+},
+{
+"date": "2026-04",
+"kind": "exit",
+"text": "Acquired by Cyera",
+"source": "https://www.cyera.com/press-releases/cyera-acquires-ryft-to-extend-its-agentic-ai-security-platform"
+}
 ]
 },
 {
@@ -8628,6 +11783,32 @@
 "sources": [
 "https://www.safetica.com/resources/guides/israel-s-amendment-13-what-the-new-data-protection-law-means-for-your-business",
 "https://safetica.com/"
+],
+"timeline": [
+{
+"date": "2007",
+"kind": "founded",
+"text": "Founded",
+"source": "https://safetica.com/blog/safetica-investment-ai-data-security-expansion-ai-powered-security"
+},
+{
+"date": "2016-02",
+"kind": "funding",
+"text": "Funding round of $1.5M",
+"source": "https://cc.cz/dalsi-brnenska-firma-ziskala-obrovskou-investici-ve-vysi-37-milionu-korun-a-expanduje/"
+},
+{
+"date": "2020-06",
+"kind": "funding",
+"text": "Funding round of CZK 40M, led by Impulse Capital (Ondřej Tomek)",
+"source": "https://cc.cz/brnenska-safetica-chrani-firmy-pred-unikem-dat-ted-ziskala-40-milionu-korun-a-chysta-velkou-zahranicni-expanzi/"
+},
+{
+"date": "2025-01",
+"kind": "funding",
+"text": "Funding round of $4M, led by Ondřej Tomek (Impulse Capital)",
+"source": "https://www.lupa.cz/clanky/ceska-safetica-oznamuje-skoro-100milionovou-investici-cesi-vetsinou-zbytecne-miri-na-vychod-rika-jeji-sef-a-stehuje-firmu-do-usa/"
+}
 ]
 },
 {
@@ -8646,7 +11827,21 @@
 "verification_note": "Acquired by Snowflake (2023); samooha.com belongs to an unrelated firm.",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nData clean rooms (now Snowflake Data Clean Rooms).",
-"sources": []
+"sources": [],
+"timeline": [
+{
+"date": "2023-02",
+"kind": "funding",
+"text": "Seed round of $12.5M",
+"source": "http://web.archive.org/web/20240526203843/https://www.samooha.tech/newsroom"
+},
+{
+"date": "2023-12",
+"kind": "exit",
+"text": "Acquired by Snowflake",
+"source": "http://web.archive.org/web/20240221225011/https://www.samooha.tech/post/samooha-agrees-to-be-acquired-by-snowflake-to-simplify-interoperable-clean-rooms-in-the-data-cloud"
+}
+]
 },
 {
 "slug": "sarus",
@@ -8694,6 +11889,13 @@
 "sources": [
 "https://www.commvault.com/news/commvault-announces-intent-to-acquire-data-and-ai-security-company-satori-cyber",
 "https://www.commvault.com/capabilities/commvault-data-access-manager"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by Commvault"
+}
 ]
 },
 {
@@ -8715,6 +11917,14 @@
 "sources": [
 "https://itwire.com/guest-articles/company-news/savira-launches-free-privacy-and-consent-platform-for-australian-small-businesses",
 "https://savira.com"
+],
+"timeline": [
+{
+"date": "2025-07",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://abr.business.gov.au/ABN/View?abn=53273071022"
+}
 ]
 },
 {
@@ -8738,6 +11948,14 @@
 "body": "",
 "sources": [
 "https://www.scaleoutsystems.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.scaleoutsystems.com/post/scaleout-wins-swedens-2026-security-award-presented-by-minister-of-defence-pal-jonson.html"
+}
 ]
 },
 {
@@ -8802,6 +12020,14 @@
 "body": "## Summary\n\nCompliance automation (SOC 2, ISO 27001, GDPR).",
 "sources": [
 "Website: https://scytale.ai"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://scytale.ai/about-us?view=full"
+}
 ]
 },
 {
@@ -8826,6 +12052,14 @@
 "body": "## Summary\n\nMobile identity wallets and mobile driver's licences with selective disclosure.",
 "sources": [
 "https://www.scytales.com/"
+],
+"timeline": [
+{
+"date": "2014-12",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.scytales.com/about-us"
+}
 ]
 },
 {
@@ -8849,6 +12083,14 @@
 "body": "## Summary\n\nMakes sensitive data safe for AI by replacing personal data with privacy-guaranteed synthetic replicas.",
 "sources": [
 "https://secludy.com"
+],
+"timeline": [
+{
+"date": "2024",
+"kind": "founded",
+"text": "Founded",
+"source": "https://secludy.com/about"
+}
 ]
 },
 {
@@ -8871,6 +12113,14 @@
 "body": "## Notes\n\nReleased SecuPi Data Security Platform Version 8 in Feb 2026 with expanded Kafka protection, and was named an Overall Leader in the 2025 KuppingerCole Leadership Compass for Data Security Platforms for the second consecutive year (~$40M raised to date).",
 "sources": [
 "Website: https://secupi.com"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://secupi.com/about/"
+}
 ]
 },
 {
@@ -8913,6 +12163,20 @@
 "sources": [
 "https://corestage-cdn.startupdaily.net/?p=130429",
 "https://www.securepii.cloud"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.cloudcommunications.com/podcasts/securepii-raises-us3.5m"
+},
+{
+"date": "2025-10",
+"kind": "funding",
+"text": "Seed round of A$5M, led by Tidal Ventures",
+"source": "https://startupdaily.net/topic/funding/compliance-regtech-securepii-lands-5-million-seed-for-global-push"
+}
 ]
 },
 {
@@ -8935,6 +12199,13 @@
 "sources": [
 "https://www.businesswire.com/news/home/20251211040418/en/",
 "https://securiti.ai"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by Veeam"
+}
 ]
 },
 {
@@ -8956,6 +12227,14 @@
 "sources": [
 "https://seers.ai",
 "https://cy.ico.org.uk/media2/migrated/4018590/seers-regulatory-sandbox-final-report-final.pdf (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://seers.ai/about-us/"
+}
 ]
 },
 {
@@ -9084,6 +12363,14 @@
 "body": "## Summary\n\nPrivacy-first reusable identity: self-sovereign credentials and reusable KYC shared selectively with businesses.",
 "sources": [
 "https://sharering.network/"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://sharering.network/about"
+}
 ]
 },
 {
@@ -9107,6 +12394,26 @@
 "body": "## Summary\n\nPrivacy-preserving AI platform built on federated learning.",
 "sources": [
 "https://sherpa.ai"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "funding",
+"text": "Funding round of $6.5M",
+"source": "https://cincodias.elpais.com/cincodias/2019/01/23/companias/1548259607_968970.html"
+},
+{
+"date": "2019-01",
+"kind": "funding",
+"text": "Series A of $8.5M",
+"source": "https://www.eleconomista.es/gestion-empresarial/noticias/9654732/01/19/Sherpa-cierra-una-nueva-ronda-de-financiacion-por-valor-de-85-millones-de-dolares.html"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Series A of $8.5M",
+"source": "https://techcrunch.com/2021/03/15/sherpa-raises-8-5m-to-expand-from-conversational-ai-to-b2b-privacy-first-federated-learning-services/"
+}
 ]
 },
 {
@@ -9150,6 +12457,20 @@
 "body": "## Summary\n\nNonprofit end-to-end encrypted messenger.",
 "sources": [
 "Website: https://signal.org"
+],
+"timeline": [
+{
+"date": "2018-02",
+"kind": "founded",
+"text": "Founded",
+"source": "https://signal.org/blog/signal-foundation/"
+},
+{
+"date": "2018-02",
+"kind": "funding",
+"text": "Grant of $50M, led by Brian Acton",
+"source": "https://signal.org/blog/signal-foundation/"
+}
 ]
 },
 {
@@ -9193,6 +12514,14 @@
 "body": "## Summary\n\nOpen-source email aliasing service; part of Proton.",
 "sources": [
 "https://simplelogin.io"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://simplelogin.io/blog/simplelogin-join-proton/"
+}
 ]
 },
 {
@@ -9213,6 +12542,32 @@
 "body": "## Summary\n\nPrivate, encrypted messenger without any user identifiers.",
 "sources": [
 "https://simplex.chat"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "funding",
+"text": "Pre-seed round",
+"source": "https://simplex.chat/blog/20260908-nick-rogers-why-i-backed-simplex-chat.html"
+},
+{
+"date": "2023-04",
+"kind": "funding",
+"text": "Pre-seed round",
+"source": "https://simplex.chat/blog/20240814-simplex-chat-vision-funding-v6-private-routing-new-user-experience.html"
+},
+{
+"date": "2024-08",
+"kind": "funding",
+"text": "Pre-seed round of $1.3M, led by Jack Dorsey",
+"source": "https://simplex.chat/blog/20240814-simplex-chat-vision-funding-v6-private-routing-new-user-experience.html"
+},
+{
+"date": "2026-08",
+"kind": "funding",
+"text": "Funding round",
+"source": "https://simplex.chat/blog/20260819-simplex-chat-crowdfunding.html"
+}
 ]
 },
 {
@@ -9234,6 +12589,14 @@
 "sources": [
 "https://sitetrust.com/",
 "https://sitetrust.com/privacy (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Founded",
+"source": "https://sitetrust.com/"
+}
 ]
 },
 {
@@ -9257,6 +12620,14 @@
 "body": "## Summary\n\nData privacy vault (API for storing PII), including LLM privacy vault.",
 "sources": [
 "Website: https://www.skyflow.com"
+],
+"timeline": [
+{
+"date": "2024-03",
+"kind": "funding",
+"text": "Funding round of $30M, led by Khosla Ventures",
+"source": "https://www.skyflow.com/press"
+}
 ]
 },
 {
@@ -9278,6 +12649,20 @@
 "sources": [
 "https://ecosistemastartup.com/?p=85050",
 "https://www.snap-compliance.com"
+],
+"timeline": [
+{
+"date": "2010",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.elfinancierocr.com/tecnologia/startup-tica-acelera-proceso-en-silicon-valley-con/KLO7DCNBURCAPHHOXEVTK6GIJU/story/"
+},
+{
+"date": "2024",
+"kind": "funding",
+"text": "Pre-seed round of $800K",
+"source": "https://www.elfinancierocr.com/tecnologia/startup-tica-acelera-proceso-en-silicon-valley-con/KLO7DCNBURCAPHHOXEVTK6GIJU/story/"
+}
 ]
 },
 {
@@ -9318,6 +12703,26 @@
 "sources": [
 "https://sourcedefense.com",
 "https://sourcedefense.com/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2018-09",
+"kind": "funding",
+"text": "Series A of $10M, led by AllegisCyber",
+"source": "https://en.globes.co.il/en/article-israeli-cybersecurity-co-source-defense-raises-10m-1001254435"
+},
+{
+"date": "2020-05",
+"kind": "funding",
+"text": "Series A of $10.5M",
+"source": "https://www.prnewswire.com/il/news-releases/source-defense-the-market-leader-of-client-side-web-security-raises-10-5-million-to-prevent-magecart-attacks-and-support-growing-demand-301061602.html"
+},
+{
+"date": "2022-04",
+"kind": "funding",
+"text": "Series B of $27M, led by Springtide Ventures",
+"source": "https://www.globenewswire.com/news-release/2022/04/26/2429012/0/en/Source-Defense-Secures-27-Million-in-Growth-Funding-to-Accelerate-Prevention-of-Web-Client-Side-Cyber-Risks.html"
+}
 ]
 },
 {
@@ -9338,6 +12743,14 @@
 "body": "## Summary\n\nConsent management for publishers.",
 "sources": [
 "Website: https://sourcepoint.com"
+],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://sourcepoint.com/about-us/"
+}
 ]
 },
 {
@@ -9359,6 +12772,20 @@
 "sources": [
 "https://nordic9.com/news/soveren-announced-65-million-in-a-seed-funding-round-led-by-firstminute-capital/",
 "https://soveren.io"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://techintelpro.com/news/ai/enterprise-ai/securesky-acquires-soveren-adding-real-time-dspm-to-platform"
+},
+{
+"date": "2021-11",
+"kind": "funding",
+"text": "Seed round of $6.5M, led by firstminute capital",
+"source": "https://www.businesswire.com/news/home/20211130005450/en"
+}
 ]
 },
 {
@@ -9381,6 +12808,14 @@
 "https://latamlist.com/soyio-raises-1m-pre-seed-round",
 "https://www.biometricupdate.com/202504/chilean-digital-identity-startup-soyio-announces-1m-investment",
 "https://soyio.id/en"
+],
+"timeline": [
+{
+"date": "2025-04",
+"kind": "funding",
+"text": "Pre-seed round of $1M, led by Consorcio",
+"source": "https://forbes.cl/negocios/2025-04-02/consorcio-lidera-inversion-de-1-millon-de-dolares-en-startup-chilena-soyio-de-proteccion-de-datos-personales"
+}
 ]
 },
 {
@@ -9468,6 +12903,14 @@
 "body": "## Summary\n\nEnd-to-end encrypted notes app; part of Proton.",
 "sources": [
 "https://standardnotes.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://proton.me/blog/proton-standard-notes-join-forces"
+}
 ]
 },
 {
@@ -9490,6 +12933,38 @@
 "body": "## Notes\n\nStill developing STARK/ZK tech (Starknet L2, S-two next-gen prover, a trust-minimized Bitcoin-Starknet bridge targeted for 2026), but underwent layoffs and reorganization in April 2026 as Starknet revenue fell sharply from its peak; last raise was $100M at an $8B valuation (May 2022), with ~198 employees as of April 2026.",
 "sources": [
 "Website: https://starkware.co"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.calcalistech.com/ctechnews/article/hyms9oiw5"
+},
+{
+"date": "2018-10",
+"kind": "funding",
+"text": "Series A of $36M, led by Paradigm",
+"source": "https://www.calcalistech.com/ctechnews/article/hyms9oiw5"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Series B of $75M, led by Paradigm",
+"source": "https://www.calcalistech.com/ctechnews/article/hyms9oiw5"
+},
+{
+"date": "2021-11",
+"kind": "funding",
+"text": "Series C of $50M, led by Sequoia Capital",
+"source": "https://www.calcalistech.com/ctechnews/article/hyms9oiw5"
+},
+{
+"date": "2022-05",
+"kind": "funding",
+"text": "Series D of $100M, led by Greenoaks Capital and Coatue",
+"source": "https://techcrunch.com/2022/05/25/starkware-quadruples-valuation-to-8b-in-6-months-closing-round-in-choppy-market"
+}
 ]
 },
 {
@@ -9510,6 +12985,14 @@
 "body": "## Summary\n\nPrivate search engine that does not track or profile users.",
 "sources": [
 "https://www.startpage.com"
+],
+"timeline": [
+{
+"date": "1998",
+"kind": "founded",
+"text": "Launched",
+"source": "https://en.wikipedia.org/wiki/Startpage"
+}
 ]
 },
 {
@@ -9534,6 +13017,26 @@
 "body": "## Summary\n\nSynthetic data.",
 "sources": [
 "https://anonos.com"
+],
+"timeline": [
+{
+"date": "2019-04",
+"kind": "funding",
+"text": "Seed round, led by Capnamic Ventures",
+"source": "https://tech.eu/2019/04/16/german-data-anonymisation-startup-statice-raises-millions-in-funding/"
+},
+{
+"date": "2021-03",
+"kind": "funding",
+"text": "Funding round, led by PwC Germany",
+"source": "https://medium.com/statice/the-future-of-statice-what-our-partnership-with-pwc-germany-means-for-our-company-ae5bad34ce80"
+},
+{
+"date": "2022-11",
+"kind": "exit",
+"text": "Acquired by Anonos",
+"source": "https://www.businesswire.com/news/home/20221102005005/en"
+}
 ]
 },
 {
@@ -9643,6 +13146,26 @@
 "https://www.romania-insider.com/sypher-financing-local-fund-2018",
 "https://seedblink.com/press-room/2021-09-07-sypher-the-romanian-startup-that-developed-the-gdpr-virtual-assistant-launches-a-campaign-on-seedblink",
 "https://www.sypher.eu"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://seedblink.com/press-room/2021-09-07-sypher-the-romanian-startup-that-developed-the-gdpr-virtual-assistant-launches-a-campaign-on-seedblink"
+},
+{
+"date": "2018-11",
+"kind": "funding",
+"text": "Seed round of €300K",
+"source": "https://seedblink.com/press-room/2021-09-07-sypher-the-romanian-startup-that-developed-the-gdpr-virtual-assistant-launches-a-campaign-on-seedblink"
+},
+{
+"date": "2021-09",
+"kind": "funding",
+"text": "Funding round of €325K, led by Sparking Capital",
+"source": "https://seedblink.com/press-room/2021-09-07-sypher-the-romanian-startup-that-developed-the-gdpr-virtual-assistant-launches-a-campaign-on-seedblink"
+}
 ]
 },
 {
@@ -9689,6 +13212,20 @@
 "sources": [
 "https://tech.eu/2025/07/31/taceo-raises-55m-seed-to-scale-encrypted-data-collaboration-platform/",
 "https://taceo.io"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.taceo.io/about"
+},
+{
+"date": "2025-07",
+"kind": "funding",
+"text": "Seed round of $5.5M, led by Archetype",
+"source": "https://tech.eu/2025/07/31/taceo-raises-55m-seed-to-scale-encrypted-data-collaboration-platform/"
+}
 ]
 },
 {
@@ -9730,6 +13267,26 @@
 "body": "## Summary\n\nData discovery, classification and remediation.",
 "sources": [
 "Website: https://www.teleskope.ai"
+],
+"timeline": [
+{
+"date": "2022",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.teleskope.ai/company/about"
+},
+{
+"date": "2022",
+"kind": "funding",
+"text": "Pre-seed round",
+"source": "https://fortune.com/2025/11/03/former-airbnb-engineer-raises-25-million-for-ai-security-platform-teleskope/"
+},
+{
+"date": "2025-11",
+"kind": "funding",
+"text": "Series A of $25M, led by M13",
+"source": "https://fortune.com/2025/11/03/former-airbnb-engineer-raises-25-million-for-ai-security-platform-teleskope/"
+}
 ]
 },
 {
@@ -9854,6 +13411,20 @@
 "body": "## Summary\n\nEmail security that used machine learning to stop misdirected emails and data exfiltration (email DLP).",
 "sources": [
 "https://www.proofpoint.com/us/tessian-is-now-proofpoint"
+],
+"timeline": [
+{
+"date": "2013",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-signs-definitive-agreement-acquire-tessian"
+},
+{
+"date": "2023-10",
+"kind": "exit",
+"text": "Acquired by Proofpoint",
+"source": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-signs-definitive-agreement-acquire-tessian"
+}
 ]
 },
 {
@@ -9893,6 +13464,26 @@
 "body": "## Summary\n\nData security in data warehouses / lakes.",
 "sources": [
 "https://theom.ai"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://theom.ai/seed-funding-and-our-vision-to-solve-data-security-for-the-cloud/"
+},
+{
+"date": "2022-09",
+"kind": "funding",
+"text": "Seed round of $16.4M, led by Ridge Ventures",
+"source": "https://theom.ai/seed-funding-and-our-vision-to-solve-data-security-for-the-cloud/"
+},
+{
+"date": "2025-05",
+"kind": "funding",
+"text": "Series A of $20M, led by Wing Ventures",
+"source": "https://theom.ai/ai-data-becomes-mission-critical-theom-raises-20-million-series-a-to-launch-the-first-data-operations-center/"
+}
 ]
 },
 {
@@ -9960,6 +13551,32 @@
 "body": "## Summary\n\nTest data de-identification and synthesis.",
 "sources": [
 "Website: https://www.tonic.ai"
+],
+"timeline": [
+{
+"date": "2018",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.tonic.ai/about"
+},
+{
+"date": "2018",
+"kind": "funding",
+"text": "Seed round",
+"source": "https://www.tonic.ai/about"
+},
+{
+"date": "2020",
+"kind": "funding",
+"text": "Series A of $8M",
+"source": "https://www.tonic.ai/about"
+},
+{
+"date": "2021",
+"kind": "funding",
+"text": "Series B of $35M",
+"source": "https://www.tonic.ai/about"
+}
 ]
 },
 {
@@ -9983,6 +13600,20 @@
 "https://www.scworld.com/brief/trail-security-acquired-by-cyera-for-162m",
 "https://www.securityweek.com/cyera-acquires-data-loss-prevention-firm-trail-security-for-162-million/",
 "https://www.cyera.com/platform/data-loss-prevention"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded",
+"source": "https://en.globes.co.il/en/article-1001492078"
+},
+{
+"date": "2024-10",
+"kind": "exit",
+"text": "Acquired by Cyera for $162M",
+"source": "https://www.cyera.com/press-releases/cyera-acquires-trail-security-for-162m-redefining-ai-powered-data-security-with-comprehensive-data-loss-prevention"
+}
 ]
 },
 {
@@ -10002,6 +13633,26 @@
 "body": "## Notes\n\nRaised a $40M Series B led by StepStone Group in May 2024 (~$90M total) and has expanded from DSR automation into a broader privacy + AI governance suite of a dozen products.",
 "sources": [
 "Website: https://transcend.io"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://transcend.io/about"
+},
+{
+"date": "2020-06",
+"kind": "funding",
+"text": "Funding round of $25M, led by Index Ventures",
+"source": "https://www.forbes.com/sites/davidjeans/2020/06/09/index-ventures-leads-25-million-investment-in-transcend/"
+},
+{
+"date": "2024-05",
+"kind": "funding",
+"text": "Series B of $40M",
+"source": "https://www.axios.com/2024/05/28/transcend-data-privacy-series-b-funding"
+}
 ]
 },
 {
@@ -10088,6 +13739,14 @@
 "sources": [
 "https://truendo.com/",
 "https://www.truendo.com/en/imprint (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://truendo.com/en/about"
+}
 ]
 },
 {
@@ -10131,6 +13790,14 @@
 "body": "## Summary\n\nIdentity verification and biometric authentication that converts biometrics into irreversible tokens to protect privacy.",
 "sources": [
 "https://truststamp.ai"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://investors.truststamp.ai/"
+}
 ]
 },
 {
@@ -10151,6 +13818,13 @@
 "body": "## Notes\n\nBregal Sagemount sold TrustArc to Dutch PE firm Main Capital Partners (announced Oct 2025); the product continues under its own brand, launching the AI-powered 'Arc' privacy management platform (GA Dec 2025) with ongoing releases into 2026.",
 "sources": [
 "Website: https://trustarc.com/"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "exit",
+"text": "Acquired by Main Capital Partners"
+}
 ]
 },
 {
@@ -10201,6 +13875,14 @@
 "sources": [
 "https://portal.gigaom.com/reprint/gigaom-radar-for-data-security-posture-management-dspm-v3-theom",
 "https://www.trustlogix.ai"
+],
+"timeline": [
+{
+"date": "2025-01",
+"kind": "funding",
+"text": "Seed round, led by Westwave Capital and Alter Venture Partners",
+"source": "https://www.trustlogix.ai/press-release/funding-round"
+}
 ]
 },
 {
@@ -10289,6 +13971,20 @@
 "sources": [
 "https://tech.eu/2023/09/28/swiss-startup-tune-insight-secures-funding/",
 "https://tuneinsight.com/en/"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://tuneinsight.com/en/about-us/"
+},
+{
+"date": "2023-09",
+"kind": "funding",
+"text": "Seed round of $3.4M, led by 14Peaks Capital",
+"source": "https://tech.eu/2023/09/28/swiss-startup-tune-insight-secures-funding/"
+}
 ]
 },
 {
@@ -10309,6 +14005,20 @@
 "body": "## Summary\n\nEncrypted email and calendar.",
 "sources": [
 "Website: https://tuta.com"
+],
+"timeline": [
+{
+"date": "2011-11",
+"kind": "founded",
+"text": "Incorporated",
+"source": "https://en.wikipedia.org/wiki/Tuta_(email)"
+},
+{
+"date": "2023-07",
+"kind": "funding",
+"text": "Grant of €1.5M, led by German Federal Government (KMU-innovativ programme)",
+"source": "https://cyberinsider.com/german-state-grants-tutanota-e1-5m-for-post-quantum-secure-cloud/"
+}
 ]
 },
 {
@@ -10353,7 +14063,33 @@
 "verification_note": "Acquired by Coinbase (2021); no site or acquirer page found.",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nMPC-based key management and cryptographic protection.",
-"sources": []
+"sources": [],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://en.globes.co.il/en/article-coinbase-to-set-up-israel-rd-center-buys-unbound-security-1001392736"
+},
+{
+"date": "2018-02",
+"kind": "funding",
+"text": "Series B of $12M, led by Goldman Sachs Principal Strategic Investments, Citi Ventures and Innovation Endeavors",
+"source": "https://devopsdigest.com/dyadic-rebrands-as-unbound"
+},
+{
+"date": "2020-11",
+"kind": "funding",
+"text": "Series B of $20M, led by Evolution Equity Partners",
+"source": "https://www.darkreading.com/cyber-risk/unbound-tech-raises-20m-in-series-b-funding-to-support-global-growth"
+},
+{
+"date": "2021-11",
+"kind": "exit",
+"text": "Acquired by Coinbase for $258M (closed 2022-01)",
+"source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm"
+}
+]
 },
 {
 "slug": "uniconsent",
@@ -10395,6 +14131,26 @@
 "sources": [
 "https://captaincompliance.com/?p=10276",
 "https://usercentrics.com"
+],
+"timeline": [
+{
+"date": "2017",
+"kind": "founded",
+"text": "Founded",
+"source": "https://tech.eu/2019/07/08/usercentrics-series-a-funding/"
+},
+{
+"date": "2019-07",
+"kind": "funding",
+"text": "Series A of €4M, led by Alstin Capital",
+"source": "https://tech.eu/2019/07/08/usercentrics-series-a-funding/"
+},
+{
+"date": "2020-12",
+"kind": "funding",
+"text": "Series B of €17M, led by Full In Partners",
+"source": "https://tech.eu/2020/12/17/usercentrics-series-b/"
+}
 ]
 },
 {
@@ -10464,6 +14220,20 @@
 "sources": [
 "https://www.vaultree.com",
 "https://techcrunch.com/2022/12/07/vaultree-raises-12-8m-to-let-companies-more-easily-work-with-encrypted-data (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2021-10",
+"kind": "funding",
+"text": "Seed round of $3.3M",
+"source": "https://techcrunch.com/2022/12/07/vaultree-raises-12-8m-to-let-companies-more-easily-work-with-encrypted-data"
+},
+{
+"date": "2022-12",
+"kind": "funding",
+"text": "Series A of $12.8M, led by Molten Ventures and Ten Eleven Ventures",
+"source": "https://techcrunch.com/2022/12/07/vaultree-raises-12-8m-to-let-companies-more-easily-work-with-encrypted-data"
+}
 ]
 },
 {
@@ -10488,6 +14258,20 @@
 "sources": [
 "https://veil.ai",
 "https://www.helsinki.fi/en/helsinki-innovation-services/industry-and-investors/commercialisation-projects/veilai-enables-safe-use-sensitive-health-data (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.helsinki.fi/en/helsinki-innovation-services/industry-and-investors/commercialisation-projects/veilai-enables-safe-use-sensitive-health-data"
+},
+{
+"date": "2022-08",
+"kind": "funding",
+"text": "Funding round of €1.3M",
+"source": "https://www.helsinki.fi/en/helsinki-innovation-services/news-archive/university-helsinki-spinout-receives-million-dollar-international-investment"
+}
 ]
 },
 {
@@ -10506,6 +14290,20 @@
 "body": "## Notes\n\nStill operating on its $10M seed (2022, Capri Ventures with Barclays; no new rounds since); named a representative DSP vendor in Gartner's Market Guide (2024) and has since launched Velotix Gen AI (conversational data access) and Velotix One entry-level governance, with site activity through 2025.",
 "sources": [
 "Website: https://www.velotix.ai/"
+],
+"timeline": [
+{
+"date": "2020",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.velotix.ai/resources/news-events/news/velotix-announces-launch-from-stealth-with-10m-seed-round/"
+},
+{
+"date": "2022-10",
+"kind": "funding",
+"text": "Seed round of $10M, led by Capri Ventures",
+"source": "https://www.velotix.ai/resources/news-events/news/velotix-announces-launch-from-stealth-with-10m-seed-round/"
+}
 ]
 },
 {
@@ -10550,6 +14348,38 @@
 "body": "## Summary\n\nData-centric security that encrypted files and enforced access policies wherever they were shared.",
 "sources": [
 "https://www.fortra.com/platform/secure-collaboration"
+],
+"timeline": [
+{
+"date": "2014-11",
+"kind": "funding",
+"text": "Series A of $14M",
+"source": "https://en.wikipedia.org/wiki/Vera_Security"
+},
+{
+"date": "2016-02",
+"kind": "funding",
+"text": "Series B of $17M, led by Sutter Hill Ventures",
+"source": "https://www.globenewswire.com/news-release/2016/02/18/1310855/0/en/Vera-Secures-17-Million-Series-B-Financing-to-Protect-Enterprise-Information-Everywhere.html"
+},
+{
+"date": "2016-05",
+"kind": "funding",
+"text": "Series B, led by Capital One Growth Ventures",
+"source": "https://www.globenewswire.com/news-release/2016/05/10/1310861/0/en/Vera-Announces-Capital-One-Investment-and-Welcomes-Mark-Leslie-to-Board-of-Directors.html"
+},
+{
+"date": "2017-05",
+"kind": "funding",
+"text": "Funding round of $15M, led by Hasso Plattner Ventures",
+"source": "https://rss.globenewswire.com/news-release/2017/05/09/1310915/0/en/Hasso-Plattner-Ventures-Leads-15M-Strategic-Investment-in-Vera.html"
+},
+{
+"date": "2020-12",
+"kind": "exit",
+"text": "Acquired by HelpSystems (now Fortra)",
+"source": "https://www.fortra.com/resources/press-releases/helpsystems-acquires-vera-broaden-data-security-portfolio"
+}
 ]
 },
 {
@@ -10571,6 +14401,20 @@
 "sources": [
 "https://www.ynetnews.com/business/article/sjhlifnamg",
 "https://www.vero.security"
+],
+"timeline": [
+{
+"date": "2025",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.prnewswire.com/il/news-releases/vero-security-raises-11m-to-shape-how-ai-security-engineering-is-done-302943685.html"
+},
+{
+"date": "2026-11",
+"kind": "funding",
+"text": "Seed round of $11M, led by TLV Partners",
+"source": "https://www.prnewswire.com/il/news-releases/vero-security-raises-11m-to-shape-how-ai-security-engineering-is-done-302943685.html"
+}
 ]
 },
 {
@@ -10616,6 +14460,14 @@
 "body": "## Summary\n\nData vault / tokenization, payments focus.",
 "sources": [
 "Website: https://www.verygoodsecurity.com"
+],
+"timeline": [
+{
+"date": "2015",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.verygoodsecurity.com/about"
+}
 ]
 },
 {
@@ -10640,6 +14492,14 @@
 "body": "## Summary\n\nStartup building DID/verifiable-credential products and consulting on decentralized identity.",
 "sources": [
 "https://www.vess.id/en-us/"
+],
+"timeline": [
+{
+"date": "2021-10",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.vess.id/en-us/company"
+}
 ]
 },
 {
@@ -10660,6 +14520,38 @@
 "body": "## Summary\n\nEnd-to-end encryption and access control for email, files and collaboration.",
 "sources": [
 "https://www.virtru.com"
+],
+"timeline": [
+{
+"date": "2012-11",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.virtru.com/about"
+},
+{
+"date": "2014-06",
+"kind": "funding",
+"text": "Funding round of $6M, led by Bessemer Venture Partners",
+"source": "http://upstart.bizjournals.com/entrepreneurs/hot-shots/2014/06/17/ex-nsa-engineer-raises-6m-to-protect-users-from.html?page=all"
+},
+{
+"date": "2016-08",
+"kind": "funding",
+"text": "Series A of $29M, led by Bessemer Venture Partners",
+"source": "https://techcrunch.com/2016/08/22/email-and-file-encryption-service-virtru-built-by-ex-nsa-engineer-raises-29-million/"
+},
+{
+"date": "2018-05",
+"kind": "funding",
+"text": "Series B of $37.5M, led by ICONIQ Capital",
+"source": "https://techcrunch.com/2018/05/31/virtru-secures-37-million-series-b-led-by-iconiq/"
+},
+{
+"date": "2022-01",
+"kind": "funding",
+"text": "Series C of $60M, led by ICONIQ Growth and Foundry",
+"source": "https://venturebeat.com/2022/01/20/virtru-raises-60m-to-bring-zero-trust-security-to-data-sharing/"
+}
 ]
 },
 {
@@ -10690,6 +14582,13 @@
 "sources": [
 "https://wald.ai",
 "https://www.securityweek.com/wald-ai-raises-4m-in-seed-funding-to-protect-data-in-conversations-with-ai-assistants/ (seed round, HQ, founding year, Dec 2024, 2026-11-30)"
+],
+"timeline": [
+{
+"date": "2023",
+"kind": "founded",
+"text": "Founded"
+}
 ]
 },
 {
@@ -10733,6 +14632,38 @@
 "sources": [
 "https://iapp.org/news/a/recent-privacy-tech-vendor-acquisitions-may-signal-renewed-investor-interest",
 "https://www.osano.com"
+],
+"timeline": [
+{
+"date": "2016",
+"kind": "founded",
+"text": "Founded",
+"source": "https://umiacs.umd.edu/news-events/news/startup-co-founded-deshpande-receives-31m-seed-funding"
+},
+{
+"date": "2018-01",
+"kind": "funding",
+"text": "Seed round of $3.1M, led by PSP Capital and New Enterprise Associates",
+"source": "https://umiacs.umd.edu/news-events/news/startup-co-founded-deshpande-receives-31m-seed-funding"
+},
+{
+"date": "2018-10",
+"kind": "funding",
+"text": "Series A of $10M, led by New Enterprise Associates and PSP Growth",
+"source": "https://prnewswire.com/news-releases/privacy-protection-platform-wirewheel-closes-10-million-in-financing-300737392.html"
+},
+{
+"date": "2021-02",
+"kind": "funding",
+"text": "Series B of $20M, led by ForgePoint Capital",
+"source": "https://www.securityweek.com/data-privacy-management-firm-wirewheel-raises-20-million"
+},
+{
+"date": "2023-12",
+"kind": "exit",
+"text": "Acquired by Osano",
+"source": "https://prnewswire.com/news-releases/osano-makes-strategic-acquisition-of-wirewheel-expanding-enterprise-grade-capabilities-of-industrys-leading-data-privacy-platform-302005022.html"
+}
 ]
 },
 {
@@ -10778,6 +14709,14 @@
 "sources": [
 "https://wpconsent.com/",
 "https://wpconsent.com/about/ (evidence, 2026-11-24)"
+],
+"timeline": [
+{
+"date": "2025-02",
+"kind": "founded",
+"text": "Launched",
+"source": "https://wpconsent.com/changelog/"
+}
 ]
 },
 {
@@ -10845,6 +14784,14 @@
 "body": "",
 "sources": [
 "https://ydata.ai"
+],
+"timeline": [
+{
+"date": "2019",
+"kind": "founded",
+"text": "Founded",
+"source": "https://kpmg.com/us/en/media/news/kpmg-accelerates-ai-strategy-with-ydata.html"
+}
 ]
 },
 {
@@ -10865,6 +14812,14 @@
 "body": "## Summary\n\nDigital identity and privacy-preserving age estimation.",
 "sources": [
 "Website: https://www.yoti.com"
+],
+"timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.yoti.com/about/"
+}
 ]
 },
 {
@@ -10983,6 +14938,38 @@
 "body": "## Summary\n\nSecurity and governance for AI agents and low-code apps.",
 "sources": [
 "Website: https://www.zenity.io"
+],
+"timeline": [
+{
+"date": "2021",
+"kind": "founded",
+"text": "Founded",
+"source": "https://siliconangle.com/2026/08/03/israeli-startup-zenity-bags-125m-funding-build-security-layer-ai-agents/"
+},
+{
+"date": "2021-11",
+"kind": "funding",
+"text": "Seed round of $5M, led by Vertex Ventures and UpWest",
+"source": "https://zenity.io/company-overview/newsroom/company-news/zenity-comes-out-of-stealth-with-usd5-million-seed-round-to-secure-low-code-no-code-applications"
+},
+{
+"date": "2023-09",
+"kind": "funding",
+"text": "Series A of $16.5M, led by Intel Capital",
+"source": "https://www.intelcapital.com/?p=9913"
+},
+{
+"date": "2024-10",
+"kind": "funding",
+"text": "Series B of $38M, led by Third Point Ventures and DTCP",
+"source": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-38m-series-b-funding-round-to-secure-agentic-ai"
+},
+{
+"date": "2026-08",
+"kind": "funding",
+"text": "Series C of $125M, led by Norwest",
+"source": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/"
+}
 ]
 },
 {
@@ -11008,6 +14995,20 @@
 "https://www.theblock.co/post/312235/zkme-a-decentralized-identity-startup-closed-4-million-seed-round-to-build-its-zk-network",
 "https://investhk.gov.hk/en/client-profiles/zkme-technology-limited",
 "https://www.zk.me"
+],
+"timeline": [
+{
+"date": "2022-12",
+"kind": "founded",
+"text": "Founded",
+"source": "https://www.zk.me/company/about/"
+},
+{
+"date": "2024-08",
+"kind": "funding",
+"text": "Seed round of $4M, led by Multicoin Capital",
+"source": "https://blog.zk.me/zkme-secures-4m-from-multicoin-capital-to-build-fatf-and-mica-compliant-identity-solution-for-web3-applications/"
+}
 ]
 },
 {
@@ -11032,6 +15033,20 @@
 "sources": [
 "https://www.theblock.co/post/321723/zkpass-funding-token-valuation",
 "https://zkpass.org"
+],
+"timeline": [
+{
+"date": "2023-08",
+"kind": "funding",
+"text": "Seed round of $2.5M",
+"source": "https://www.theblock.co/post/321723/zkpass-funding-token-valuation"
+},
+{
+"date": "2024-10",
+"kind": "funding",
+"text": "Series A of $12.5M",
+"source": "https://www.theblock.co/post/321723/zkpass-funding-token-valuation"
+}
 ]
 }
 ]

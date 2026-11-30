@@ -112,6 +112,37 @@ h1,h2,h3{font-family:var(--head)}
 .p.cat-p{color:#141414}
 .empty{grid-column:1/-1;padding:60px 16px;text-align:center;font-family:var(--head);font-size:22px;border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
 
+/* ---------- detail dialog ---------- */
+dialog{border:2px solid var(--line);border-radius:20px;padding:0;max-width:780px;width:calc(100% - 24px);background:var(--panel);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:rgba(20,20,20,.55)}
+.dlg{max-height:88vh;overflow:auto}
+.dhead{position:relative;padding:26px 24px 20px;border-bottom:2px solid var(--line);color:#141414}
+.dhead .mono{position:absolute;right:22px;top:6px;font-size:96px;opacity:.25}
+.dhead h2{margin:0;font-size:clamp(28px,5vw,40px);letter-spacing:-.03em;line-height:1.05;font-weight:800;position:relative}
+.dhead .where{color:#141414;opacity:.7;margin-bottom:6px;position:relative}
+.dhead .pills{padding-top:12px;position:relative}
+.close{position:absolute;right:14px;top:12px;z-index:2;width:36px;height:36px;border-radius:50%;border:2px solid #141414;background:#fff;
+  font-size:20px;line-height:1;cursor:pointer;color:#141414}
+.dcontent{padding:18px 24px 22px}
+.notice{background:#141414;color:var(--hi);padding:10px 14px;border-radius:12px;font-size:13.5px;margin:0 0 14px;font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 6px;font-size:14px}
+.facts dt{color:var(--muted);font-weight:500}
+.facts dd{margin:0;overflow-wrap:anywhere}
+.facts a{text-decoration-thickness:2px;text-underline-offset:3px}
+.body h3,.dcontent h3{font-size:18px;margin:20px 0 6px;letter-spacing:-.01em}
+.body p{margin:6px 0}
+.src{font-size:13px;padding-left:18px;overflow-wrap:anywhere;color:var(--muted)}
+.actions{margin-top:20px;padding-top:12px;border-top:1px solid var(--soft-line);font-size:13px;color:var(--muted)}
+.fix-link{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.fix-link:hover{color:var(--ink)}
+.hint{color:var(--muted);font-size:12px}
+
+.fullpage{display:inline-flex;align-items:center;gap:6px;margin-top:14px;position:relative;background:#141414;color:var(--hi)!important;
+  border-radius:999px;padding:7px 14px;font:600 13.5px var(--body);text-decoration:none}
+.fullpage:hover{background:#fff;color:#141414!important}
+.more-link{margin-top:16px;font-size:14px}
+.more-link a{font-weight:600;text-decoration-thickness:2px;text-underline-offset:3px}
+
 /* ---------- browse links (filled by build_pages.py) ---------- */
 .browse{max-width:1280px;margin:0 auto;padding:0 16px 48px}
 .browse h2{font-size:22px;letter-spacing:-.02em;margin:24px 0 10px}
@@ -170,6 +201,8 @@ footer b{color:var(--ink);font-family:var(--head)}
   <div><span class="p" style="background:#141414;color:var(--hi)">✱ unverified</span> startups are ones for which we could not find a website matching the description. They are hidden unless you tick “Show unverified”.</div>
 </div></footer>
 
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+
 <script>
 const CATS = {
   program_mgmt:"Privacy program & compliance", consent:"Consent management",
@@ -209,6 +242,24 @@ function logo(c){
   const d = domain(c.website || "");
   // DuckDuckGo icon service: no cookies; hidden on error
   return d ? `<span class="logo"><img loading="lazy" alt="" src="https://icons.duckduckgo.com/ip3/${esc(d)}.ico" onerror="this.parentNode.remove()"></span>` : "";
+}
+function md(text){
+  return esc(text).split(/\n{2,}/).map(block => {
+    let b = block.trim();
+    if (!b) return "";
+    const h = b.match(/^(#{1,3})\s+(.*)$/);
+    if (h) return h[1].length === 1 ? "" : `<h3>${h[2]}</h3>`;
+    b = b.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+         .replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
+         .replace(/\n/g, "<br>");
+    return `<p>${b}</p>`;
+  }).join("");
+}
+function srcItem(s){
+  const m = s.match(/(https?:\/\/\S+)/);
+  if (!m) return `<li>${esc(s)}</li>`;
+  const url = m[1], [pre, post] = s.split(url).map(x => x.trim());
+  return `<li>${esc(pre)} <a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a> ${esc(post)}</li>`;
 }
 function statusPill(c){
   const k = c.status_code || "unclear";
@@ -254,7 +305,7 @@ function render(){
   $("count").textContent = `Showing ${list.length} of ${state.unv ? ALL.length : nv} startups`;
   $("unv-n").textContent = `(${ALL.length - nv})`;
   $("grid").innerHTML = list.length ? list.map(c => `
-    <a class="tile" href="startups/${esc(c.slug)}/">
+    <a class="tile" href="startups/${esc(c.slug)}/" data-slug="${esc(c.slug)}">
       <div class="art" style="background:${fam(c.primary_category)}">
         ${logo(c)}<span class="mono">${esc(initials(c.name))}</span>
         ${c.website_verified ? "" : '<span class="sticker">✱ unverified</span>'}
@@ -281,10 +332,53 @@ function renderStats(){
   $("stats").innerHTML = items.map(([v, l, h]) => `<div class="stat"><a href="${h}"><b>${v}</b><span>${l}</span></a></div>`).join("");
 }
 
+const pageUrl = c => `startups/${encodeURIComponent(c.slug)}/`;
+function openCompany(slug){
+  const c = ALL.find(x => x.slug === slug);
+  if (!c) return;
+  const row = (k, v) => v && (!Array.isArray(v) || v.length) ? `<dt>${k}</dt><dd>${Array.isArray(v) ? esc(v.join(", ")) : v}</dd>` : "";
+  $("dlgBody").innerHTML = `
+    <div class="dhead" style="background:${fam(c.primary_category)}">
+      <button class="close" type="button" aria-label="Close">×</button>
+      <span class="mono">${esc(initials(c.name))}</span>
+      <div class="where">${esc(c.hq || country(c))}</div>
+      <h2>${esc(c.name)}</h2>
+      <div class="pills">${statusPill(c)}<span class="p" style="background:#fff;color:#141414">${esc(CATS[c.primary_category]||"")}</span>
+        ${c.privacy_relevance === "adjacent" ? '<span class="p" style="background:#fff;color:#141414">adjacent to privacy</span>' : ""}</div>
+      <a class="fullpage" href="${pageUrl(c)}">Full page →</a>
+    </div>
+    <div class="dcontent">
+      ${c.website_verified ? "" : `<div class="notice">✱ Unverified: we could not find a website that matches this description.${c.verification_note ? " " + esc(c.verification_note) : ""}</div>`}
+      <dl class="facts">
+        ${row("Formerly", c.former_names)}
+        ${row("Website", c.website ? `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website)}</a>` : "")}
+        ${row("Status", esc(c.status))}
+        ${row("Acquirer", esc(c.acquirer))}
+        ${row("Techniques", c.techniques)}
+        ${row("Type", esc(c.company_type))}
+        ${row("Founded", esc(c.founded_year))}
+        ${row("Funding (USD)", esc(typeof c.total_funding_usd === "number" ? "$" + c.total_funding_usd.toLocaleString("en-US") : c.total_funding_usd))}
+        ${row("Investors", c.key_investors)}
+        ${c.website_verified && c.verified_url && c.verified_url !== c.website ? row("Confirmed via", `<a href="${esc(c.verified_url)}" target="_blank" rel="noopener">${esc(domain(c.verified_url) || c.verified_url)}</a>`) : ""}
+        ${c.website_verified && c.verification_note ? row("Note", esc(c.verification_note)) : ""}
+        ${row("Website checked", esc(c.website_checked))}
+      </dl>
+      <div class="body">${md(c.body)}</div>
+      ${c.sources?.length ? `<h3>Sources</h3><ul class="src">${c.sources.map(srcItem).join("")}</ul>` : ""}
+      <p class="more-link"><a href="${pageUrl(c)}">${c.timeline?.length ? "Timeline, similar startups and more" : "Similar startups and more"} on ${esc(c.name)}’s page →</a></p>
+      <div class="actions">Something wrong or outdated? <a class="fix-link" target="_blank" rel="noopener"
+        href="${esc(issueUrl("correction.yml", {title: "[Correction] " + c.name, company: c.name, slug: c.slug}))}">Suggest a correction</a>
+        <span class="hint">(GitHub account required)</span></div>
+    </div>`;
+  $("dlg").showModal();
+  state.open = slug; writeHash();
+}
+
 function writeHash(){
   const p = new URLSearchParams();
   for (const k of ["q","cat","isr","status","rel","unv"]) if (state[k]) p.set(k === "isr" ? "country" : k, state[k]);
   if (state.sort !== "name") p.set("sort", state.sort);
+  if (state.open) p.set("c", state.open);
   const h = p.toString();
   history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
 }
@@ -314,10 +408,9 @@ async function init(){
     .map(k => `<option value="${k}">${STATUS[k]}</option>`).join("");
   renderStats();
   const open = readHash();
-  // old links of the form #c=<slug> now go to the startup's own page
-  if (open) { location.replace(`startups/${encodeURIComponent(open)}/`); return; }
   render();
-  addEventListener("hashchange", () => { readHash(); render(); });
+  if (open) openCompany(open);
+  addEventListener("hashchange", () => { if (!location.hash.includes("c=")) { readHash(); render(); } });
 
   let t;
   $("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 120); });
@@ -328,6 +421,14 @@ async function init(){
     const b = e.target.closest(".cat"); if (!b) return;
     state.cat = (b.dataset.cat && state.cat !== b.dataset.cat) ? b.dataset.cat : ""; render();
   });
+  // tiles are real links (crawlable, cmd/ctrl-click opens the full page); a plain click opens the quick view
+  $("grid").addEventListener("click", e => {
+    const t = e.target.closest(".tile");
+    if (!t || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault(); openCompany(t.dataset.slug);
+  });
+  $("dlg").addEventListener("click", e => { if (e.target.id === "dlg" || e.target.closest(".close")) $("dlg").close(); });
+  $("dlg").addEventListener("close", () => { state.open = ""; writeHash(); });
   $("reset").addEventListener("click", () => { location.hash = ""; readHash(); render(); });
 }
 init().catch(err => { $("grid").innerHTML = `<div class="empty">Could not load companies.json (${esc(err.message)}).</div>`; });
