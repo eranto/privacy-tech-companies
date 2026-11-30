@@ -1,6 +1,34 @@
 {
-"generated": "2026-11-24",
+"generated": "2026-11-30",
 "companies": [
+{
+"slug": "0xbow",
+"name": "0xbow",
+"website": "https://0xbow.io",
+"company_type": "startup",
+"description": "Builds Privacy Pools, a zero-knowledge protocol for private transactions on Ethereum, with an Association Set Provider tool for compliance.",
+"primary_category": "privacy_chain",
+"privacy_relevance": "core",
+"techniques": [
+"ZK proofs"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 3500000,
+"key_investors": [
+"Starbloom Capital",
+"Coinbase Ventures",
+"BOOST VC"
+],
+"website_verified": true,
+"verified_url": "https://0xbow.io",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nBuilds Privacy Pools, a zero-knowledge protocol for private transactions on Ethereum, with an Association Set Provider tool for compliance.\n\nRaised a $3.5M seed round led by Starbloom Capital in November 2025. An earlier 2024 pre-seed was of undisclosed size and is not counted in the total. Its headquarters are not stated.",
+"sources": [
+"https://0xbow.io",
+"https://theblock.co/post/379395/0xbow-raises-3-5-million-seed-round-ethereum-foundation-backed-privacy-pools (seed round, Nov 2025, 2026-11-30)"
+]
+},
 {
 "slug": "1touch-io",
 "name": "1touch.io",
@@ -590,6 +618,33 @@
 "sources": [
 "https://www.zawya.com/en/press-release/companies-news/appknox-launches-privacy-shield-gpw6mqxf",
 "https://www.appknox.com"
+]
+},
+{
+"slug": "arcium",
+"name": "Arcium",
+"website": "https://www.arcium.com",
+"company_type": "startup",
+"description": "Confidential computing network that runs computations on encrypted data with secure multi-party computation across independent nodes, built on Solana.",
+"primary_category": "pec",
+"privacy_relevance": "core",
+"techniques": [
+"MPC"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 9000000,
+"key_investors": [
+"Greenfield Capital",
+"Coinbase Ventures"
+],
+"website_verified": true,
+"verified_url": "https://www.arcium.com",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nConfidential computing network that runs computations on encrypted data with secure multi-party computation across independent nodes, built on Solana.\n\nA $5.5M strategic round led by Greenfield Capital in May 2024 brought its total funding to $9M. Arcium acquired Inpher in 2024. Its headquarters are not stated.",
+"sources": [
+"https://www.arcium.com",
+"https://www.theblock.co/news/deals/2024-05-09-arcium-raises-5-5-million-in-strategic-round-to-develop-confidential-computing-network-293411 (strategic round and total, May 2024, 2026-11-30)"
 ]
 },
 {
@@ -1607,12 +1662,18 @@
 "privacy_relevance": "core",
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 400000000,
+"key_investors": [
+"General Catalyst",
+"Liberty City Ventures"
+],
 "website_verified": true,
 "verified_url": "https://www.cloaked.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConsumer identity masking (aliases for email/phone) and data removal.",
+"body": "## Summary\n\nConsumer identity masking (aliases for email/phone) and data removal.\n\n## Update (2026-11-30)\n\nRaised a $375M Series B in March 2026, led by General Catalyst and Liberty City Ventures, bringing total funding to more than $400M.",
 "sources": [
-"https://www.cloaked.com"
+"https://www.cloaked.com",
+"https://www.securityweek.com/privacy-platform-cloaked-raises-375m-to-expand-consumer-tools-and-enterprise-reach/ (Series B and total, Mar 2026, 2026-11-30)"
 ]
 },
 {
@@ -3377,6 +3438,27 @@
 ]
 },
 {
+"slug": "doxx-net",
+"name": "doxx.net",
+"website": "https://www.doxx.net/",
+"company_type": "startup",
+"description": "Private networking with zero-log infrastructure, DNS filtering and peer-to-peer encrypted communications, for people and AI agents.",
+"primary_category": "consumer",
+"privacy_relevance": "adjacent",
+"techniques": [
+"encryption"
+],
+"status": "Active",
+"status_code": "active",
+"website_verified": true,
+"verified_url": "https://www.doxx.net/",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nPrivate networking with zero-log infrastructure, DNS filtering and peer-to-peer encrypted communications, for people and AI agents.\n\nIts headquarters are not stated.",
+"sources": [
+"https://www.doxx.net/"
+]
+},
+{
 "slug": "dporganizer",
 "name": "DPOrganizer",
 "website": "https://www.dporganizer.com",
@@ -3439,6 +3521,35 @@
 "body": "## Notes\n\nBenefiting from backlash to Google's AI-first search redesign: app installs up ~30% (May 2026) and no-AI search traffic roughly tripled, prompting launch of 'no-AI' browser extensions (June 2026) alongside its optional privacy-focused Duck.ai chat.",
 "sources": [
 "Website: https://duckduckgo.com/"
+]
+},
+{
+"slug": "dymium",
+"name": "Dymium",
+"website": "https://dymium.io/",
+"hq": "Los Gatos, USA",
+"hq_country": "USA",
+"company_type": "startup",
+"description": "Secure AI gateway (GhostAI) and data-security platform that masks sensitive fields and tokenizes personal data in real time as people and AI tools access enterprise data.",
+"primary_category": "ai_privacy",
+"privacy_relevance": "adjacent",
+"techniques": [
+"masking",
+"tokenization"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 7000000,
+"key_investors": [
+"Two Bear Capital"
+],
+"website_verified": true,
+"verified_url": "https://dymium.io/",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nSecure AI gateway (GhostAI) and data-security platform that masks sensitive fields and tokenizes personal data in real time as people and AI tools access enterprise data.\n\nRaised $7M in early-stage funding in March 2024: a $5M seed led by Two Bear Capital and $2M from angel investors.",
+"sources": [
+"https://dymium.io/",
+"https://www.securityweek.com/dymium-snags-7m-to-build-data-security-platform-with-secure-ai-chat/ (funding and HQ, Mar 2024, 2026-11-30)"
 ]
 },
 {
@@ -3586,10 +3697,15 @@
 ],
 "status": "Active",
 "status_code": "active",
+"key_investors": [
+"Join Capital",
+"Amadeus APEX Technology Fund",
+"Auriga Cyber Ventures"
+],
 "website_verified": true,
 "verified_url": "https://www.enclaive.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nMulti-cloud confidential computing. €4.1M round (Feb 2026).",
+"body": "## Summary\n\nMulti-cloud confidential computing. €4.1M round (Feb 2026).\n\n## Update (2026-11-30)\n\nRaised a €4.1M seed round in February 2026, co-led by Join Capital and the Amadeus APEX Technology Fund. The funding field is left empty because the round was in euros.",
 "sources": [
 "https://tech.eu/2026/02/03/enclaive-closes-eur41m-round-focused-on-multi-cloud-confidential-computing/",
 "https://www.enclaive.io"
@@ -4629,7 +4745,7 @@
 {
 "slug": "hub-cyber-security",
 "name": "HUB Cyber Security",
-"website": "https://hubsecurity.com",
+"website": "https://hub-technologies.com",
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
 "company_type": "public",
@@ -4644,7 +4760,7 @@
 "website_verified": true,
 "verified_url": "https://hub-technologies.com/",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential computing hardware/software; Nasdaq-listed. Status and financial health not checked.",
+"body": "## Summary\n\nConfidential computing hardware/software; Nasdaq-listed. Status and financial health not checked.\n\n## Update (2026-11-30)\n\nhubsecurity.com now redirects to hub-technologies.com, which presents a secure banking platform. No rebrand announcement was found, and it is unclear whether the company still sells confidential computing.",
 "sources": [
 "Website: https://hubsecurity.com",
 "https://hub-technologies.com/"
@@ -6173,7 +6289,8 @@
 "body": "## Notes\n\nAfter its $30M Series B (Battery Ventures + PayPal Ventures, Dec 2023, ~$42M total), Mine sold its consumer SayMine app to McAfee in November 2025 for an estimated tens of millions; the consumer app is being shut down and folded into McAfee products. The company is now fully B2B as MineOS, focused on enterprise privacy and AI-governance automation (launched a RoPA-building AI Agent in April 2025).",
 "sources": [
 "Website: https://www.mineos.ai",
-"https://mineos.ai/"
+"https://mineos.ai/",
+"https://mineos.ai/hub-articles/mineos-completes-strategic-sale-of-its-consumer-privacy-app-to-mcafee-accelerating-our-shift-to-enterprise-autonomy (consumer app sold to McAfee, Nov 2025, 2026-11-30)"
 ]
 },
 {
@@ -6230,10 +6347,14 @@
 "privacy_relevance": "adjacent",
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 17000000,
+"key_investors": [
+"OlivTree"
+],
 "website_verified": true,
 "verified_url": "https://modelyo.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nLets organizations use cloud infrastructure while keeping control of their data and encryption keys (data sovereignty). ~$17M round led by OlivTree.",
+"body": "## Summary\n\nLets organizations use cloud infrastructure while keeping control of their data and encryption keys (data sovereignty). ~$17M round led by OlivTree.\n\n## Update (2026-11-30)\n\nRaised approximately $17M in October 2026 in a round led by OlivTree, its first outside funding; until then it was funded by its founders.",
 "sources": [
 "https://calcalistech.com/ctechnews/article/rju100ow2ml",
 "https://modelyo.com"
@@ -7646,7 +7767,8 @@
 "body": "## Summary\n\nPersonal data removal for consumers and employees. Acquired EraseMe.app (Aug 2026).",
 "sources": [
 "https://www.yorba.co/yorblog/who-owns-your-privacy-tool-in-2026",
-"https://privacybee.com"
+"https://privacybee.com",
+"https://pulse2.com/privacy-bee-acquires-eraseme-app-to-expand-data-removal-technology-and-ongoing-privacy-monitoring/ (acquisition of EraseMe.app, Aug 2026, 2026-11-30)"
 ]
 },
 {
@@ -8285,6 +8407,34 @@
 ]
 },
 {
+"slug": "redactable",
+"name": "Redactable",
+"website": "https://www.redactable.com",
+"hq": "New York, USA",
+"hq_country": "USA",
+"company_type": "startup",
+"description": "AI-based redaction that finds and permanently removes personal data, health data and other sensitive information from documents and images.",
+"primary_category": "deid_vault",
+"privacy_relevance": "core",
+"techniques": [
+"redaction"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 5500000,
+"key_investors": [
+"Gradient Ventures"
+],
+"website_verified": true,
+"verified_url": "https://www.redactable.com",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nAI-based redaction that finds and permanently removes personal data, health data and other sensitive information from documents and images.\n\nRaised $5.5M in seed funding led by Gradient Ventures in December 2023.",
+"sources": [
+"https://www.redactable.com",
+"https://news.bloomberglaw.com/artificial-intelligence/redactable-raises-5-5-million-in-seed-funding-for-ai-redaction-app (seed round, Dec 2023, 2026-11-30)"
+]
+},
+{
 "slug": "redacto",
 "name": "Redacto",
 "website": "https://redacto.ai",
@@ -8889,6 +9039,27 @@
 "body": "## Summary\n\nAgentless data protection that fragments and distributes data across storage locations.",
 "sources": [
 "https://shardsecure.com"
+]
+},
+{
+"slug": "shareid",
+"name": "ShareID",
+"website": "https://shareid.ai",
+"hq": "Paris, France",
+"hq_country": "France",
+"company_type": "startup",
+"description": "Identity verification and authentication for eIDAS 2.0 and EU digital identity wallets; the company says it stores no personal data.",
+"primary_category": "identity",
+"privacy_relevance": "adjacent",
+"status": "Active",
+"status_code": "active",
+"website_verified": true,
+"verified_url": "https://shareid.ai",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nIdentity verification and authentication for eIDAS 2.0 and EU digital identity wallets; the company says it stores no personal data.\n\nIts seed round was in euros and is not recorded in the funding field.",
+"sources": [
+"https://shareid.ai",
+"https://techcrunch.com/2023/09/27/this-startup-wants-to-verify-your-id-without-storing-your-personal-data/ (product and no-storage claim, Sep 2023, 2026-11-30)"
 ]
 },
 {
@@ -9983,6 +10154,35 @@
 ]
 },
 {
+"slug": "trustedrouter",
+"name": "TrustedRouter",
+"website": "https://trustedrouter.com",
+"hq": "Miami, USA",
+"hq_country": "USA",
+"company_type": "startup",
+"description": "Confidential AI model gateway: routes requests to hundreds of language models through an OpenAI-compatible API from inside a trusted execution environment with remote attestation.",
+"primary_category": "ai_privacy",
+"privacy_relevance": "core",
+"techniques": [
+"TEE",
+"remote attestation"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 6000000,
+"key_investors": [
+"Sierra Ventures"
+],
+"website_verified": true,
+"verified_url": "https://trustedrouter.com",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nConfidential AI model gateway: routes requests to hundreds of language models through an OpenAI-compatible API from inside a trusted execution environment with remote attestation.\n\nClosed a $6M seed round led by Sierra Ventures in October 2026.",
+"sources": [
+"https://trustedrouter.com",
+"https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round (seed round, Oct 2026, 2026-11-30)"
+]
+},
+{
 "slug": "trustlogix",
 "name": "TrustLogix",
 "website": "https://www.trustlogix.ai",
@@ -10463,6 +10663,36 @@
 ]
 },
 {
+"slug": "wald-ai",
+"name": "Wald.ai",
+"website": "https://wald.ai",
+"hq": "Palo Alto, USA",
+"hq_country": "USA",
+"founded_year": 2023,
+"company_type": "startup",
+"description": "Data loss prevention for employee use of generative AI: detects and masks sensitive and personal data in prompts before they reach AI assistants.",
+"primary_category": "ai_privacy",
+"privacy_relevance": "adjacent",
+"techniques": [
+"redaction"
+],
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 4000000,
+"key_investors": [
+"Inventus Capital",
+"Entrada Ventures"
+],
+"website_verified": true,
+"verified_url": "https://wald.ai",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nData loss prevention for employee use of generative AI: detects and masks sensitive and personal data in prompts before they reach AI assistants.\n\nRaised a $4M seed round from Inventus Capital and Entrada Ventures in December 2024.",
+"sources": [
+"https://wald.ai",
+"https://www.securityweek.com/wald-ai-raises-4m-in-seed-funding-to-protect-data-in-conversations-with-ai-assistants/ (seed round, HQ, founding year, Dec 2024, 2026-11-30)"
+]
+},
+{
 "slug": "waqi-ai",
 "name": "Waqi.ai",
 "website": "https://waqi.ai",
@@ -10705,6 +10935,34 @@
 "body": "## Summary\n\nDevelops the Zcash privacy protocol and the Zodl private mobile wallet.",
 "sources": [
 "https://zodl.com"
+]
+},
+{
+"slug": "zendata",
+"name": "Zendata",
+"website": "https://www.zendata.dev/",
+"hq": "San Francisco, USA",
+"hq_country": "USA",
+"company_type": "startup",
+"description": "Shows how personal and sensitive data is collected, flows and is exposed across applications and AI systems; launched in 2024 with PII mapping, cookie and tracker scanning, and DSAR management.",
+"primary_category": "privacy_eng",
+"privacy_relevance": "core",
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 2000000,
+"key_investors": [
+"PayPal Ventures",
+"First-hand Alliance",
+"Geek Ventures",
+"Altari Ventures"
+],
+"website_verified": true,
+"verified_url": "https://www.zendata.dev/",
+"website_checked": "2026-11-30",
+"body": "## Summary\n\nShows how personal and sensitive data is collected, flows and is exposed across applications and AI systems; launched in 2024 with PII mapping, cookie and tracker scanning, and DSAR management.\n\nEmerged from stealth in May 2024 with $2M in seed funding. Its website now focuses on AI data-exposure analysis rather than the DSAR and cookie tools it launched with.",
+"sources": [
+"https://www.zendata.dev/",
+"https://www.securityweek.com/zendata-emerges-from-stealth-with-data-security-ai-governance-solutions/ (seed round, HQ, 2024 products, 2026-11-30)"
 ]
 },
 {
